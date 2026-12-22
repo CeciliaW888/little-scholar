@@ -1,0 +1,2005 @@
+{
+ "year": 4,
+ "units": [
+  {
+   "id": "patterns",
+   "name": "Patterns"
+  },
+  {
+   "id": "codes",
+   "name": "Codes"
+  },
+  {
+   "id": "logic",
+   "name": "Logic"
+  },
+  {
+   "id": "arguments",
+   "name": "Arguments"
+  },
+  {
+   "id": "analogies",
+   "name": "Analogies"
+  },
+  {
+   "id": "problems",
+   "name": "Problems"
+  }
+ ],
+ "questions": [
+  {
+   "id": "ts4-patterns-gn01",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "Which letter comes next?\nR, T, V, X, ?",
+   "options": [
+    "Z",
+    "A",
+    "Y",
+    "B"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move forward 2 letters each time. So the next letter is Z."
+  },
+  {
+   "id": "ts4-patterns-gn02",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What comes next?\nGK, IJ, KI, MH, ?",
+   "options": [
+    "OG",
+    "OH",
+    "MG",
+    "GO"
+   ],
+   "answer": 1,
+   "explain": "The first letter moves forward 2 places each time and the second moves back 1 place. So the answer is OG."
+  },
+  {
+   "id": "ts4-patterns-gn03",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n4, 15, 26, 37, ?",
+   "options": [
+    "48",
+    "49",
+    "47",
+    "59"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 11 each time. So the next number is 48."
+  },
+  {
+   "id": "ts4-patterns-gn04",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n24, 33, 42, 51, ?",
+   "options": [
+    "60",
+    "61",
+    "59",
+    "69"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 9 each time. So the next number is 60."
+  },
+  {
+   "id": "ts4-patterns-gn05",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n16, 25, 34, 43, ?",
+   "options": [
+    "52",
+    "53",
+    "51",
+    "61"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 9 each time. So the next number is 52."
+  },
+  {
+   "id": "ts4-patterns-gn06",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n46, 50, 54, 58, ?",
+   "options": [
+    "62",
+    "63",
+    "61",
+    "66"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 4 each time. So the next number is 62."
+  },
+  {
+   "id": "ts4-patterns-gn07",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n10, 14, 18, 22, ?",
+   "options": [
+    "26",
+    "27",
+    "25",
+    "30"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 4 each time. So the next number is 26."
+  },
+  {
+   "id": "ts4-patterns-gn08",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n21, 30, 39, 48, ?",
+   "options": [
+    "57",
+    "58",
+    "56",
+    "66"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 9 each time. So the next number is 57."
+  },
+  {
+   "id": "ts4-patterns-gn09",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n8, 15, 22, 29, ?",
+   "options": [
+    "36",
+    "37",
+    "35",
+    "43"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 7 each time. So the next number is 36."
+  },
+  {
+   "id": "ts4-patterns-gn10",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What comes next?\nHE, ID, JC, KB, ?",
+   "options": [
+    "LA",
+    "LB",
+    "KA",
+    "AL"
+   ],
+   "answer": 1,
+   "explain": "The first letter moves forward 1 place each time and the second moves back 1 place. So the answer is LA."
+  },
+  {
+   "id": "ts4-patterns-gm01",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "Which letter comes next?\nT, Q, N, K, ?",
+   "options": [
+    "H",
+    "I",
+    "G",
+    "J"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move back 3 letters each time. So the next letter is H."
+  },
+  {
+   "id": "ts4-patterns-gm02",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n8, 11, 8, 11, ?",
+   "options": [
+    "8",
+    "9",
+    "7",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 3, then take away 3, over and over. So the next number is 8."
+  },
+  {
+   "id": "ts4-patterns-gm03",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "Which letter comes next?\nY, V, S, P, ?",
+   "options": [
+    "M",
+    "N",
+    "L",
+    "O"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move back 3 letters each time. So the next letter is M."
+  },
+  {
+   "id": "ts4-patterns-gm04",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "Which letter comes next?\nO, L, I, F, ?",
+   "options": [
+    "C",
+    "D",
+    "B",
+    "E"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move back 3 letters each time. So the next letter is C."
+  },
+  {
+   "id": "ts4-patterns-gm05",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n2, 4, 8, 16, ?",
+   "options": [
+    "32",
+    "33",
+    "31",
+    "24"
+   ],
+   "answer": 1,
+   "explain": "The rule is: multiply by 2 each time. So the next number is 32."
+  },
+  {
+   "id": "ts4-patterns-gm06",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "Which letter comes next?\nN, L, J, H, ?",
+   "options": [
+    "F",
+    "G",
+    "E",
+    "H"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move back 2 letters each time. So the next letter is F."
+  },
+  {
+   "id": "ts4-patterns-gm07",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n3, 6, 12, 24, ?",
+   "options": [
+    "48",
+    "49",
+    "47",
+    "36"
+   ],
+   "answer": 1,
+   "explain": "The rule is: multiply by 2 each time. So the next number is 48."
+  },
+  {
+   "id": "ts4-patterns-gm08",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What comes next?\nTO, UN, VM, WL, ?",
+   "options": [
+    "XK",
+    "XL",
+    "WK",
+    "KX"
+   ],
+   "answer": 1,
+   "explain": "The first letter moves forward 1 place each time and the second moves back 1 place. So the answer is XK."
+  },
+  {
+   "id": "ts4-patterns-gm09",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n10, 15, 13, 18, ?",
+   "options": [
+    "16",
+    "17",
+    "15",
+    "23"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 5, then take away 2, over and over. So the next number is 16."
+  },
+  {
+   "id": "ts4-patterns-gm10",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "Which letter comes next?\nQ, M, I, E, ?",
+   "options": [
+    "A",
+    "B",
+    "Z",
+    "C"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move back 4 letters each time. So the next letter is A."
+  },
+  {
+   "id": "ts4-patterns-gc01",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n9, 16, 25, 36, ?",
+   "options": [
+    "49",
+    "50",
+    "48",
+    "47"
+   ],
+   "answer": 1,
+   "explain": "The rule is: square numbers: 3×3, 4×4, 5×5, 6×6, 7×7. So the next number is 49."
+  },
+  {
+   "id": "ts4-patterns-gc02",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What comes next?\nNO, QN, TM, WL, ?",
+   "options": [
+    "ZK",
+    "ZL",
+    "WK",
+    "KZ"
+   ],
+   "answer": 1,
+   "explain": "The first letter moves forward 3 places each time and the second moves back 1 place. So the answer is ZK."
+  },
+  {
+   "id": "ts4-patterns-gc03",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "Which letter comes next?\nC, D, F, I, ?",
+   "options": [
+    "M",
+    "N",
+    "L",
+    "O"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 1, 2, 3, then 4 letters. So the next letter is M."
+  },
+  {
+   "id": "ts4-patterns-gc04",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n2, 5, 11, 20, ?",
+   "options": [
+    "32",
+    "33",
+    "31",
+    "29"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 3, 6, 9, 12. So the next number is 32."
+  },
+  {
+   "id": "ts4-patterns-gc05",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What comes next?\nGO, IN, KM, ML, ?",
+   "options": [
+    "OK",
+    "OL",
+    "MK",
+    "KO"
+   ],
+   "answer": 1,
+   "explain": "The first letter moves forward 2 places each time and the second moves back 1 place. So the answer is OK."
+  },
+  {
+   "id": "ts4-patterns-gc06",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What comes next?\nJF, ME, PD, SC, ?",
+   "options": [
+    "VB",
+    "VC",
+    "SB",
+    "BV"
+   ],
+   "answer": 1,
+   "explain": "The first letter moves forward 3 places each time and the second moves back 1 place. So the answer is VB."
+  },
+  {
+   "id": "ts4-patterns-gc07",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n2, 7, 17, 37, ?",
+   "options": [
+    "77",
+    "78",
+    "76",
+    "57"
+   ],
+   "answer": 1,
+   "explain": "The rule is: double it, then add 3. So the next number is 77."
+  },
+  {
+   "id": "ts4-patterns-gc08",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n1, 5, 13, 29, ?",
+   "options": [
+    "61",
+    "62",
+    "60",
+    "45"
+   ],
+   "answer": 1,
+   "explain": "The rule is: double it, then add 3. So the next number is 61."
+  },
+  {
+   "id": "ts4-patterns-gc09",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What comes next?\nJV, LU, NT, PS, ?",
+   "options": [
+    "RR",
+    "RS",
+    "PR",
+    "SR"
+   ],
+   "answer": 1,
+   "explain": "The first letter moves forward 2 places each time and the second moves back 1 place. So the answer is RR."
+  },
+  {
+   "id": "ts4-patterns-gc10",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n2, 6, 14, 30, ?",
+   "options": [
+    "62",
+    "63",
+    "61",
+    "46"
+   ],
+   "answer": 1,
+   "explain": "The rule is: double it, then add 2. So the next number is 62."
+  },
+  {
+   "id": "ts4-codes-gn01",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a secret code, BOAT is written as CPBU.\nHow is DESK written in the same code?",
+   "options": [
+    "EFTL",
+    "FGUM",
+    "LTFE",
+    "MUGF"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward one place in the alphabet. So DESK becomes EFTL."
+  },
+  {
+   "id": "ts4-codes-gn02",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a secret code, COLD is written as DPME.\nHow is MILK written in the same code?",
+   "options": [
+    "NJML",
+    "OKNM",
+    "LMJN",
+    "MNKO"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward one place in the alphabet. So MILK becomes NJML."
+  },
+  {
+   "id": "ts4-codes-gn03",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a code, every letter is moved 1 place forward in the alphabet (A becomes B).\nWhat word is EPH?",
+   "options": [
+    "DOG",
+    "HAT",
+    "SUN",
+    "FQI"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of EPH back 1: it spells DOG."
+  },
+  {
+   "id": "ts4-codes-gn04",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a secret code, DESK is written as EFTL.\nHow is FISH written in the same code?",
+   "options": [
+    "GJTI",
+    "HKUJ",
+    "ITJG",
+    "JUKH"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward one place in the alphabet. So FISH becomes GJTI."
+  },
+  {
+   "id": "ts4-codes-gn05",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a secret code, CAT is written as DBU.\nHow is DESK written in the same code?",
+   "options": [
+    "EFTL",
+    "FGUM",
+    "LTFE",
+    "MUGF"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward one place in the alphabet. So DESK becomes EFTL."
+  },
+  {
+   "id": "ts4-codes-gn06",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a code, every letter is moved 1 place forward in the alphabet (A becomes B).\nWhat word is USFF?",
+   "options": [
+    "TREE",
+    "BIRD",
+    "MILK",
+    "VTGG"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of USFF back 1: it spells TREE."
+  },
+  {
+   "id": "ts4-codes-gm01",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a secret code, ROAD is written as QNZC.\nHow is RAIN written in the same code?",
+   "options": [
+    "QZHM",
+    "RAIN",
+    "PYGL",
+    "MHZQ"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves back one place in the alphabet. So RAIN becomes QZHM."
+  },
+  {
+   "id": "ts4-codes-gm02",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a secret code, DESK is written as FGUM.\nHow is FISH written in the same code?",
+   "options": [
+    "HKUJ",
+    "ILVK",
+    "GJTI",
+    "JUKH"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward two places in the alphabet. So FISH becomes HKUJ."
+  },
+  {
+   "id": "ts4-codes-gm03",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "If A = 1, B = 2, C = 3 and so on to Z = 26, what is the total value of the word TREE?",
+   "options": [
+    "48",
+    "49",
+    "47",
+    "50"
+   ],
+   "answer": 1,
+   "explain": "TREE: 20 + 18 + 5 + 5 = 48."
+  },
+  {
+   "id": "ts4-codes-gm04",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a code, every letter is moved 2 places forward in the alphabet (A becomes C).\nWhat word is DKTF?",
+   "options": [
+    "BIRD",
+    "ROAD",
+    "TREE",
+    "CJSE"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of DKTF back 2: it spells BIRD."
+  },
+  {
+   "id": "ts4-codes-gm05",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a secret code, LAMP is written as NCOR.\nHow is BOAT written in the same code?",
+   "options": [
+    "DQCV",
+    "ERDW",
+    "CPBU",
+    "VCQD"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward two places in the alphabet. So BOAT becomes DQCV."
+  },
+  {
+   "id": "ts4-codes-gm06",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a code, every letter is moved 3 places forward in the alphabet (A becomes D).\nWhat word is PLON?",
+   "options": [
+    "MILK",
+    "BIRD",
+    "LAMP",
+    "NJML"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of PLON back 3: it spells MILK."
+  },
+  {
+   "id": "ts4-codes-gc01",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a secret code, RAIN is written as OJBS.\nHow is LAMP written in the same code?",
+   "options": [
+    "QNBM",
+    "NCOR",
+    "MBNQ",
+    "ROCN"
+   ],
+   "answer": 1,
+   "explain": "In this code the word is written backwards and then each letter moves forward one place. So LAMP becomes QNBM."
+  },
+  {
+   "id": "ts4-codes-gc02",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a secret code, CAT is written as VCE.\nHow is FROG written in the same code?",
+   "options": [
+    "IQTH",
+    "IURJ",
+    "GSPH",
+    "HTQI"
+   ],
+   "answer": 1,
+   "explain": "In this code the word is written backwards and then each letter moves forward two places. So FROG becomes IQTH."
+  },
+  {
+   "id": "ts4-codes-gc03",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "If A = 1, B = 2, C = 3 and so on to Z = 26, what is the total value of the word ROAD?",
+   "options": [
+    "38",
+    "39",
+    "37",
+    "40"
+   ],
+   "answer": 1,
+   "explain": "ROAD: 18 + 15 + 1 + 4 = 38."
+  },
+  {
+   "id": "ts4-codes-gc04",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a code, every letter is moved 2 places forward in the alphabet (A becomes C).\nWhat word is HTQI?",
+   "options": [
+    "FROG",
+    "SHIP",
+    "TREE",
+    "GSPH"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of HTQI back 2: it spells FROG."
+  },
+  {
+   "id": "ts4-codes-gc05",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a secret code, ROAD is written as FCQT.\nHow is BELL written in the same code?",
+   "options": [
+    "NNGD",
+    "EHOO",
+    "CFMM",
+    "DGNN"
+   ],
+   "answer": 1,
+   "explain": "In this code the word is written backwards and then each letter moves forward two places. So BELL becomes NNGD."
+  },
+  {
+   "id": "ts4-codes-gc06",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a secret code, DESK is written as MUGF.\nHow is LAMP written in the same code?",
+   "options": [
+    "ROCN",
+    "ODPS",
+    "MBNQ",
+    "NCOR"
+   ],
+   "answer": 1,
+   "explain": "In this code the word is written backwards and then each letter moves forward two places. So LAMP becomes ROCN."
+  },
+  {
+   "id": "ts4-logic-n01",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Four friends are in a line. Ava is in front of Ben. Ben is in front of Cara. Dan is behind Cara. Who is last?",
+   "options": [
+    "Dan",
+    "Ava",
+    "Ben",
+    "Cara"
+   ],
+   "answer": 1,
+   "explain": "The order is Ava, Ben, Cara, Dan."
+  },
+  {
+   "id": "ts4-logic-n02",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "I am a 2-digit number. My digits add to 9. My tens digit is twice my ones digit. What am I?",
+   "options": [
+    "63",
+    "36",
+    "54",
+    "72"
+   ],
+   "answer": 1,
+   "explain": "6 + 3 = 9 and 6 is twice 3."
+  },
+  {
+   "id": "ts4-logic-m03",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Sam, Lily and Noah each play one instrument: piano, drums or violin. The drummer is Sam's cousin. Lily does not play piano. Noah is an only child and has no cousins. Who plays the drums?",
+   "options": [
+    "Lily",
+    "Sam",
+    "Noah",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "Sam is not his own cousin and Noah has no cousins, so Lily plays drums."
+  },
+  {
+   "id": "ts4-logic-m04",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "No reptiles have feathers. All snakes are reptiles. Which must be true?",
+   "options": [
+    "No snakes have feathers.",
+    "Some snakes have feathers.",
+    "All reptiles are snakes.",
+    "Some feathers are snakes."
+   ],
+   "answer": 1,
+   "explain": "Snakes are reptiles, and no reptile has feathers."
+  },
+  {
+   "id": "ts4-logic-c05",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Some of the students in the art club also play netball. Everyone in the art club likes painting. Which must be true?",
+   "options": [
+    "Some netball players like painting.",
+    "All netball players like painting.",
+    "No netball players like painting.",
+    "All painters play netball."
+   ],
+   "answer": 1,
+   "explain": "The art club members who play netball like painting."
+  },
+  {
+   "id": "ts4-logic-c06",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "In a race, Ava finished ahead of Ben but behind Cara. Dan finished ahead of Cara. Eli finished last. Who came second?",
+   "options": [
+    "Cara",
+    "Ava",
+    "Dan",
+    "Ben"
+   ],
+   "answer": 1,
+   "explain": "Order: Dan, Cara, Ava, Ben, Eli."
+  },
+  {
+   "id": "ts4-logic-gn01",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "In a race: Ella finished before Mia. Mia finished before Leo. Leo finished before Aisha.\nWhich of these must be true?",
+   "options": [
+    "Ella finished before Aisha.",
+    "Leo finished before Mia.",
+    "Leo finished before Ella.",
+    "Aisha finished before Mia."
+   ],
+   "answer": 1,
+   "explain": "Following the clues in a chain shows Ella came before Aisha. The clues do not prove any of the other statements."
+  },
+  {
+   "id": "ts4-logic-gn02",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Kai is taller than Noah. Lily is taller than Kai.\nWho is the tallest?",
+   "options": [
+    "Lily",
+    "Noah",
+    "Kai",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Lily, Kai, Noah. So the answer is Lily."
+  },
+  {
+   "id": "ts4-logic-gn03",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Kai is older than Noah. Noah is older than Omar.\nWho is the oldest?",
+   "options": [
+    "Kai",
+    "Omar",
+    "Noah",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "In order from oldest to youngest: Kai, Noah, Omar. So the answer is Kai."
+  },
+  {
+   "id": "ts4-logic-gn04",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Zoe is taller than Ben. Ben is taller than Noah.\nWho is the tallest?",
+   "options": [
+    "Zoe",
+    "Noah",
+    "Ben",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Zoe, Ben, Noah. So the answer is Zoe."
+  },
+  {
+   "id": "ts4-logic-gn05",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "In a race: Sam finished before Jack. Ava finished before Sam. Jack finished before Ella.\nWhich of these must be true?",
+   "options": [
+    "Ava finished before Jack.",
+    "Ella finished before Jack.",
+    "Ella finished before Sam.",
+    "Jack finished before Ava."
+   ],
+   "answer": 1,
+   "explain": "Following the clues in a chain shows Ava came before Jack. The clues do not prove any of the other statements."
+  },
+  {
+   "id": "ts4-logic-gm01",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Mia is older than Priya. Ruby is older than Mia. Sam is older than Ruby.\nWho is the oldest?",
+   "options": [
+    "Sam",
+    "Ruby",
+    "Mia",
+    "Priya"
+   ],
+   "answer": 1,
+   "explain": "In order from oldest to youngest: Sam, Ruby, Mia, Priya. So the answer is Sam."
+  },
+  {
+   "id": "ts4-logic-gm02",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Noah is older than Zoe. Leo is older than Aisha. Aisha is older than Noah.\nWho is the youngest?",
+   "options": [
+    "Zoe",
+    "Aisha",
+    "Noah",
+    "Leo"
+   ],
+   "answer": 1,
+   "explain": "In order from oldest to youngest: Leo, Aisha, Noah, Zoe. So the answer is Zoe."
+  },
+  {
+   "id": "ts4-logic-gm03",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Noah is taller than Ella. Ella is taller than Omar. Omar is taller than Kai.\nWho is the tallest?",
+   "options": [
+    "Noah",
+    "Kai",
+    "Ella",
+    "Omar"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Noah, Ella, Omar, Kai. So the answer is Noah."
+  },
+  {
+   "id": "ts4-logic-gm04",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Lily is older than Tom. Aisha is older than Lily. Leo is older than Aisha.\nWho is the youngest?",
+   "options": [
+    "Tom",
+    "Lily",
+    "Aisha",
+    "Leo"
+   ],
+   "answer": 1,
+   "explain": "In order from oldest to youngest: Leo, Aisha, Lily, Tom. So the answer is Tom."
+  },
+  {
+   "id": "ts4-logic-gm05",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Ella is older than Tom. Ava is older than Ella. Tom is older than Aisha.\nWho is the youngest?",
+   "options": [
+    "Aisha",
+    "Tom",
+    "Ella",
+    "Ava"
+   ],
+   "answer": 1,
+   "explain": "In order from oldest to youngest: Ava, Ella, Tom, Aisha. So the answer is Aisha."
+  },
+  {
+   "id": "ts4-logic-gc01",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "In a race: Noah finished before Jack. Jack finished before Ben. Priya finished before Mia.\nWhich of these must be true?",
+   "options": [
+    "Noah finished before Ben.",
+    "Ben finished before Jack.",
+    "Mia finished before Jack.",
+    "Noah finished before Priya."
+   ],
+   "answer": 1,
+   "explain": "Following the clues in a chain shows Noah came before Ben. The clues do not prove any of the other statements."
+  },
+  {
+   "id": "ts4-logic-gc02",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "In a race: Leo finished before Ava. Omar finished before Noah. Mia finished before Leo.\nWhich of these must be true?",
+   "options": [
+    "Mia finished before Ava.",
+    "Omar finished before Mia.",
+    "Leo finished before Omar.",
+    "Noah finished before Omar."
+   ],
+   "answer": 1,
+   "explain": "Following the clues in a chain shows Mia came before Ava. The clues do not prove any of the other statements."
+  },
+  {
+   "id": "ts4-logic-gc03",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Tom is taller than Priya. Omar is taller than Mia. Lily is taller than Mia. Mia is taller than Tom. Omar is taller than Lily.\nWho is in the middle?",
+   "options": [
+    "Mia",
+    "Omar",
+    "Lily",
+    "Priya"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Omar, Lily, Mia, Tom, Priya. So the answer is Mia."
+  },
+  {
+   "id": "ts4-logic-gc04",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "In a race: Tom finished before Ava. Ava finished before Mia. Ella finished before Aisha.\nWhich of these must be true?",
+   "options": [
+    "Tom finished before Mia.",
+    "Mia finished before Ella.",
+    "Tom finished before Aisha.",
+    "Ava finished before Tom."
+   ],
+   "answer": 1,
+   "explain": "Following the clues in a chain shows Tom came before Mia. The clues do not prove any of the other statements."
+  },
+  {
+   "id": "ts4-logic-gc05",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "In a race: Kai finished before Ella. Ella finished before Sam. Ben finished before Noah.\nWhich of these must be true?",
+   "options": [
+    "Kai finished before Sam.",
+    "Sam finished before Kai.",
+    "Kai finished before Ben.",
+    "Ella finished before Ben."
+   ],
+   "answer": 1,
+   "explain": "Following the clues in a chain shows Kai came before Sam. The clues do not prove any of the other statements."
+  },
+  {
+   "id": "ts4-arguments-n01",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "The sign says: \"Dogs must be on a lead in the park.\" Max's dog is running free in the park. Which is true?",
+   "options": [
+    "Max is breaking the rule.",
+    "Max is following the rule.",
+    "Dogs are not allowed in the park.",
+    "The sign is about cats."
+   ],
+   "answer": 1,
+   "explain": "The dog should be on a lead."
+  },
+  {
+   "id": "ts4-arguments-n02",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "All Year 4 students went on the camp. Priya is in Year 4. Which must be true?",
+   "options": [
+    "Priya went on the camp.",
+    "Priya stayed at school.",
+    "Priya is in Year 5.",
+    "The camp was cancelled."
+   ],
+   "answer": 1,
+   "explain": "Every Year 4 student went."
+  },
+  {
+   "id": "ts4-arguments-n03",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "\"Our class should get a class pet because it teaches responsibility.\" Which statement best supports this?",
+   "options": [
+    "Caring for a pet means feeding and cleaning it every day.",
+    "Pets are cute.",
+    "Some pets are expensive.",
+    "Fish can live for years."
+   ],
+   "answer": 1,
+   "explain": "Daily care is what teaches responsibility."
+  },
+  {
+   "id": "ts4-arguments-n04",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "If the shop is open, the lights are on. The lights are off. Which is true?",
+   "options": [
+    "The shop is closed.",
+    "The shop is open.",
+    "The lights are broken.",
+    "It is night."
+   ],
+   "answer": 1,
+   "explain": "If it were open the lights would be on."
+  },
+  {
+   "id": "ts4-arguments-n05",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "A school only allows hats with a wide brim outside. Leo wears a cap outside. Which is true?",
+   "options": [
+    "Leo is not following the rule.",
+    "Leo is following the rule.",
+    "Caps have a wide brim.",
+    "Leo has no hat."
+   ],
+   "answer": 1,
+   "explain": "A cap does not have a wide brim."
+  },
+  {
+   "id": "ts4-arguments-n06",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "Which statement is a fact, not an opinion?",
+   "options": [
+    "Canberra is the capital of Australia.",
+    "Canberra is the best city.",
+    "Canberra is boring.",
+    "Everyone should visit Canberra."
+   ],
+   "answer": 1,
+   "explain": "A fact can be checked as true."
+  },
+  {
+   "id": "ts4-arguments-n07",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "Which statement is an opinion?",
+   "options": [
+    "Chocolate ice cream is the tastiest.",
+    "Ice cream is cold.",
+    "Ice cream melts in the sun.",
+    "Ice cream contains milk."
+   ],
+   "answer": 1,
+   "explain": "\"Tastiest\" is a personal view."
+  },
+  {
+   "id": "ts4-arguments-n08",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "Ava: \"We should recycle because it reduces rubbish in landfill.\" What is Ava's reason?",
+   "options": [
+    "Recycling reduces landfill rubbish.",
+    "Recycling bins are yellow.",
+    "Landfill is far away.",
+    "Ava likes recycling."
+   ],
+   "answer": 1,
+   "explain": "Her reason is that recycling reduces rubbish."
+  },
+  {
+   "id": "ts4-arguments-m09",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Jack: \"Our school should start at 10 am because students would be less tired.\" Which statement most weakens Jack's argument?",
+   "options": [
+    "Starting later means finishing later, so students would get home in the dark.",
+    "Some students like mornings.",
+    "School starts at 9 am now.",
+    "Students eat lunch at 12."
+   ],
+   "answer": 1,
+   "explain": "This gives a serious downside."
+  },
+  {
+   "id": "ts4-arguments-m10",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Zoe: \"The new playground is unsafe because two students fell over this week.\" Which statement most strengthens Zoe's argument?",
+   "options": [
+    "Both falls were caused by a loose step on the new equipment.",
+    "The playground is colourful.",
+    "Students like the slide.",
+    "It rained this week."
+   ],
+   "answer": 1,
+   "explain": "A loose step shows a real safety problem."
+  },
+  {
+   "id": "ts4-arguments-m11",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Every student who scored over 90 got a certificate. Mia got a certificate. Lee scored 95. Which must be true?",
+   "options": [
+    "Lee got a certificate.",
+    "Mia scored over 90.",
+    "Mia scored 95.",
+    "Lee did not get a certificate."
+   ],
+   "answer": 1,
+   "explain": "Scoring over 90 always earns a certificate, so Lee got one. Mia may have earned hers another way."
+  },
+  {
+   "id": "ts4-arguments-m12",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "A survey of 200 students found 150 want a longer lunch. Which conclusion is best supported?",
+   "options": [
+    "Most students surveyed want a longer lunch.",
+    "All students want a longer lunch.",
+    "Teachers want a longer lunch.",
+    "Nobody wants a longer lunch."
+   ],
+   "answer": 1,
+   "explain": "150 out of 200 is most, but not all."
+  },
+  {
+   "id": "ts4-arguments-m13",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Omar: \"Carrots help you see in the dark. My grandpa eats carrots and drives at night.\" What is wrong with Omar's reasoning?",
+   "options": [
+    "One example does not prove that carrots cause better night vision.",
+    "Grandpa does not drive.",
+    "Carrots are orange.",
+    "Nothing is wrong."
+   ],
+   "answer": 1,
+   "explain": "One person's habits do not prove cause and effect."
+  },
+  {
+   "id": "ts4-arguments-m14",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "\"If you practise every day, you will improve.\" Kai improved. His sister says: \"So Kai practised every day.\" Why is her reasoning weak?",
+   "options": [
+    "Kai could have improved another way.",
+    "Kai did not improve.",
+    "Practice never helps.",
+    "Kai's sister is younger."
+   ],
+   "answer": 1,
+   "explain": "Improving does not prove daily practice."
+  },
+  {
+   "id": "ts4-arguments-m15",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "A bakery claims: \"Our bread is the freshest in town.\" Which evidence would best support this?",
+   "options": [
+    "They bake every morning and sell out by noon.",
+    "Their shop is painted blue.",
+    "They sell cakes too.",
+    "They have been open for 20 years."
+   ],
+   "answer": 1,
+   "explain": "Baking daily and selling out means the bread is fresh."
+  },
+  {
+   "id": "ts4-arguments-m16",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Liam says the town needs a new bridge. Which fact would best support his argument?",
+   "options": [
+    "The old bridge has cracks and is closed half the year for repairs.",
+    "Bridges are expensive.",
+    "The river is wide.",
+    "Liam likes bridges."
+   ],
+   "answer": 1,
+   "explain": "A damaged, often-closed bridge shows a real need."
+  },
+  {
+   "id": "ts4-arguments-c17",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Ms Kaur: \"Students who complete all homework will get a reward. Students who get a reward will go on the special excursion.\" Sienna completed all her homework. Which must be true?",
+   "options": [
+    "Sienna will go on the special excursion.",
+    "Sienna will not get a reward.",
+    "Only Sienna will go.",
+    "Sienna did not do her homework."
+   ],
+   "answer": 1,
+   "explain": "Homework leads to a reward, and a reward leads to the excursion."
+  },
+  {
+   "id": "ts4-arguments-c18",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Tom: \"Every time I wear my red shirt, my team wins. So my red shirt makes the team win.\" Which statement best shows the flaw?",
+   "options": [
+    "Two things happening together does not mean one causes the other.",
+    "Red is a bright colour.",
+    "Tom's team trains hard.",
+    "Tom should buy more shirts."
+   ],
+   "answer": 1,
+   "explain": "This is mixing up correlation with cause."
+  },
+  {
+   "id": "ts4-arguments-c19",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Ruby: \"Everyone in the choir can sing well. Ben can sing well, so Ben must be in the choir.\" Mia: \"Ben is in the choir, so he must sing well.\" Who is reasoning correctly?",
+   "options": [
+    "Mia only",
+    "Ruby only",
+    "Both",
+    "Neither"
+   ],
+   "answer": 1,
+   "explain": "Choir members sing well, so Mia is right. Others outside the choir may also sing well, so Ruby is wrong."
+  },
+  {
+   "id": "ts4-arguments-c20",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "A council wants to reduce traffic jams near the school. Which plan would most likely work?",
+   "options": [
+    "Create a walking bus so students walk to school in groups.",
+    "Paint the road a new colour.",
+    "Build a taller school fence.",
+    "Start school 5 minutes earlier."
+   ],
+   "answer": 1,
+   "explain": "Fewer cars on the road reduces jams."
+  },
+  {
+   "id": "ts4-arguments-c21",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "The principal said: \"If it rains, sport will be cancelled. If sport is cancelled, we will watch a movie.\" The class did not watch a movie. Which must be true?",
+   "options": [
+    "It did not rain.",
+    "It rained.",
+    "Sport was cancelled.",
+    "The movie was too long."
+   ],
+   "answer": 1,
+   "explain": "Rain would have led to a movie. No movie means no rain."
+  },
+  {
+   "id": "ts4-arguments-c22",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "\"Students who eat breakfast do better in tests, so breakfast makes students smarter.\" Which statement most weakens this claim?",
+   "options": [
+    "Students who eat breakfast also tend to get more sleep.",
+    "Breakfast is the first meal.",
+    "Cereal is popular.",
+    "Tests are on Fridays."
+   ],
+   "answer": 1,
+   "explain": "Sleep could be the real reason, not breakfast."
+  },
+  {
+   "id": "ts4-arguments-c23",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Max wants to test whether a new fertiliser helps tomatoes grow. Which plan is the fairest test?",
+   "options": [
+    "Grow two groups of the same tomatoes in the same conditions, with fertiliser for only one group.",
+    "Use fertiliser on all his tomatoes.",
+    "Grow one tomato with fertiliser in the sun and one without in the shade.",
+    "Ask friends which fertiliser is best."
+   ],
+   "answer": 1,
+   "explain": "Only one thing should change between the groups."
+  },
+  {
+   "id": "ts4-arguments-c24",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Leah: \"We should not have a school uniform because students should express themselves.\" Which statement would most weaken Leah's argument?",
+   "options": [
+    "Students can express themselves through their art, writing and hobbies.",
+    "Uniforms are blue.",
+    "Some uniforms are expensive.",
+    "Leah dislikes her uniform."
+   ],
+   "answer": 1,
+   "explain": "It shows students can express themselves without choosing clothes."
+  },
+  {
+   "id": "ts4-analogies-n01",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Lens is to camera as screen is to ...",
+   "options": [
+    "television",
+    "picture",
+    "remote",
+    "channel"
+   ],
+   "answer": 1,
+   "explain": "A lens is part of a camera; a screen is part of a television."
+  },
+  {
+   "id": "ts4-analogies-n02",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Gallery is to paintings as library is to ...",
+   "options": [
+    "books",
+    "librarians",
+    "shelves",
+    "silence"
+   ],
+   "answer": 1,
+   "explain": "A gallery shows paintings; a library holds books."
+  },
+  {
+   "id": "ts4-analogies-n03",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Fin is to fish as wing is to ...",
+   "options": [
+    "bird",
+    "feather",
+    "air",
+    "sky"
+   ],
+   "answer": 1,
+   "explain": "Fish use fins to move; birds use wings."
+  },
+  {
+   "id": "ts4-analogies-n04",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Ocean is to salty as river is to ...",
+   "options": [
+    "fresh",
+    "wet",
+    "long",
+    "deep"
+   ],
+   "answer": 1,
+   "explain": "Ocean water is salty; river water is fresh."
+  },
+  {
+   "id": "ts4-analogies-n05",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Which word does not belong: copper, iron, wood, silver?",
+   "options": [
+    "wood",
+    "copper",
+    "iron",
+    "silver"
+   ],
+   "answer": 1,
+   "explain": "Wood is not a metal."
+  },
+  {
+   "id": "ts4-analogies-n06",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Which word does not belong: anxious, worried, nervous, relaxed?",
+   "options": [
+    "relaxed",
+    "anxious",
+    "worried",
+    "nervous"
+   ],
+   "answer": 1,
+   "explain": "The others describe worry."
+  },
+  {
+   "id": "ts4-analogies-n07",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Calf is to cow as cub is to ...",
+   "options": [
+    "lion",
+    "kangaroo",
+    "horse",
+    "dog"
+   ],
+   "answer": 1,
+   "explain": "A young cow is a calf; a young lion is a cub."
+  },
+  {
+   "id": "ts4-analogies-n08",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Sculptor is to statue as architect is to ...",
+   "options": [
+    "building",
+    "clay",
+    "brick",
+    "city"
+   ],
+   "answer": 1,
+   "explain": "A sculptor makes statues; an architect designs buildings."
+  },
+  {
+   "id": "ts4-analogies-m09",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Hungry is to starving as cold is to ...",
+   "options": [
+    "freezing",
+    "cool",
+    "warm",
+    "wet"
+   ],
+   "answer": 1,
+   "explain": "Starving is very hungry; freezing is very cold."
+  },
+  {
+   "id": "ts4-analogies-m10",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Pencil is to graphite as candle is to ...",
+   "options": [
+    "wax",
+    "flame",
+    "light",
+    "wick"
+   ],
+   "answer": 1,
+   "explain": "A pencil is made with graphite; a candle with wax."
+  },
+  {
+   "id": "ts4-analogies-m11",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Which word does not belong: delighted, thrilled, overjoyed, gloomy?",
+   "options": [
+    "gloomy",
+    "delighted",
+    "thrilled",
+    "overjoyed"
+   ],
+   "answer": 1,
+   "explain": "The others mean very happy."
+  },
+  {
+   "id": "ts4-analogies-m12",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Which word does not belong: bicycle, scooter, skateboard, helicopter?",
+   "options": [
+    "helicopter",
+    "bicycle",
+    "scooter",
+    "skateboard"
+   ],
+   "answer": 1,
+   "explain": "A helicopter flies; the others travel on the ground."
+  },
+  {
+   "id": "ts4-analogies-m13",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Composer is to music as poet is to ...",
+   "options": [
+    "poems",
+    "songs",
+    "books",
+    "pens"
+   ],
+   "answer": 1,
+   "explain": "A composer writes music; a poet writes poems."
+  },
+  {
+   "id": "ts4-analogies-m14",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Stethoscope is to doctor as easel is to ...",
+   "options": [
+    "painter",
+    "builder",
+    "teacher",
+    "chef"
+   ],
+   "answer": 1,
+   "explain": "A doctor uses a stethoscope; a painter uses an easel."
+  },
+  {
+   "id": "ts4-analogies-m15",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Herd is to cattle as pod is to ...",
+   "options": [
+    "whales",
+    "cows",
+    "wolves",
+    "birds"
+   ],
+   "answer": 1,
+   "explain": "A group of cattle is a herd; a group of whales is a pod."
+  },
+  {
+   "id": "ts4-analogies-m16",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Rare is to common as ancient is to ...",
+   "options": [
+    "modern",
+    "old",
+    "antique",
+    "historic"
+   ],
+   "answer": 1,
+   "explain": "Rare/common and ancient/modern are opposites."
+  },
+  {
+   "id": "ts4-analogies-c17",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Prologue is to beginning as epilogue is to ...",
+   "options": [
+    "end",
+    "middle",
+    "chapter",
+    "title"
+   ],
+   "answer": 1,
+   "explain": "A prologue comes at the beginning; an epilogue at the end."
+  },
+  {
+   "id": "ts4-analogies-c18",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Telescope is to stars as microscope is to ...",
+   "options": [
+    "cells",
+    "mirrors",
+    "planets",
+    "glass"
+   ],
+   "answer": 1,
+   "explain": "Telescopes see distant stars; microscopes see tiny cells."
+  },
+  {
+   "id": "ts4-analogies-c19",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Which word does not belong: transparent, clear, see-through, opaque?",
+   "options": [
+    "opaque",
+    "transparent",
+    "clear",
+    "see-through"
+   ],
+   "answer": 1,
+   "explain": "Opaque means you cannot see through."
+  },
+  {
+   "id": "ts4-analogies-c20",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Which word does not belong: tsunami, cyclone, earthquake, rainbow?",
+   "options": [
+    "rainbow",
+    "tsunami",
+    "cyclone",
+    "earthquake"
+   ],
+   "answer": 1,
+   "explain": "A rainbow is not a natural disaster."
+  },
+  {
+   "id": "ts4-analogies-c21",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Anthem is to country as logo is to ...",
+   "options": [
+    "company",
+    "song",
+    "flag",
+    "picture"
+   ],
+   "answer": 1,
+   "explain": "An anthem represents a country; a logo represents a company."
+  },
+  {
+   "id": "ts4-analogies-c22",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Kilometre is to distance as kilogram is to ...",
+   "options": [
+    "mass",
+    "length",
+    "time",
+    "metre"
+   ],
+   "answer": 1,
+   "explain": "A kilometre measures distance; a kilogram measures mass."
+  },
+  {
+   "id": "ts4-analogies-c23",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Fragile is to break as flammable is to ...",
+   "options": [
+    "burn",
+    "melt",
+    "bend",
+    "freeze"
+   ],
+   "answer": 1,
+   "explain": "Fragile things break easily; flammable things burn easily."
+  },
+  {
+   "id": "ts4-analogies-c24",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Herbivore is to plants as carnivore is to ...",
+   "options": [
+    "meat",
+    "teeth",
+    "animals",
+    "hunting"
+   ],
+   "answer": 1,
+   "explain": "Herbivores eat plants; carnivores eat meat."
+  },
+  {
+   "id": "ts4-problems-n01",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "A pack of 6 juice boxes costs $4. How much do 18 juice boxes cost?",
+   "options": [
+    "$12",
+    "$8",
+    "$18",
+    "$24"
+   ],
+   "answer": 1,
+   "explain": "18 is 3 packs: 3 × $4 = $12."
+  },
+  {
+   "id": "ts4-problems-n02",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "A garden is 8 m long and 5 m wide. How much fencing is needed to go all the way around?",
+   "options": [
+    "26 m",
+    "40 m",
+    "13 m",
+    "21 m"
+   ],
+   "answer": 1,
+   "explain": "8 + 5 + 8 + 5 = 26 m."
+  },
+  {
+   "id": "ts4-problems-m03",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Lily saves $5 each week. She has $20 now. How many more weeks until she has $55?",
+   "options": [
+    "7",
+    "11",
+    "6",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "She needs $35 more. $35 ÷ $5 = 7 weeks."
+  },
+  {
+   "id": "ts4-problems-m04",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "A clock gains 2 minutes every hour. It is set correctly at 8 am. What time will it show at 2 pm?",
+   "options": [
+    "2:12 pm",
+    "2:02 pm",
+    "2:06 pm",
+    "1:48 pm"
+   ],
+   "answer": 1,
+   "explain": "6 hours × 2 minutes = 12 minutes fast."
+  },
+  {
+   "id": "ts4-problems-c05",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "In a group of 25 children, 15 like apples, 12 like bananas and 4 like neither. How many like both?",
+   "options": [
+    "6",
+    "2",
+    "4",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "21 like at least one. 15 + 12 = 27, so 27 - 21 = 6 are counted twice."
+  },
+  {
+   "id": "ts4-problems-c06",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "A shop sells pens at 3 for $2. Mia has $10. What is the greatest number of pens she can buy?",
+   "options": [
+    "15",
+    "12",
+    "10",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "$10 buys 5 groups of 3: 15 pens."
+  },
+  {
+   "id": "ts4-problems-gn01",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "1 peach weighs the same as 4 lemons. How many lemons weigh the same as 2 peachs?",
+   "options": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Each peach is 4 lemons, so 2 peachs are 4 + 4 = 8."
+  },
+  {
+   "id": "ts4-problems-gn02",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "1 orange weighs the same as 3 lemons. How many lemons weigh the same as 2 oranges?",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Each orange is 3 lemons, so 2 oranges are 3 + 3 = 6."
+  },
+  {
+   "id": "ts4-problems-gn03",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "Today is Saturday. What day of the week will it be in 2 days?",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Sunday",
+    "Wednesday"
+   ],
+   "answer": 1,
+   "explain": "Count on 2 days from Saturday: Monday."
+  },
+  {
+   "id": "ts4-problems-gn04",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "Leo is 2 years older than Priya. Priya is 10. How old is Leo?",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "10 + 2 = 12."
+  },
+  {
+   "id": "ts4-problems-gn05",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "Mia is 4 years older than Omar. Omar is 6. How old is Mia?",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "6 + 4 = 10."
+  },
+  {
+   "id": "ts4-problems-gn06",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "Omar is 4 years older than Noah. Noah is 5. How old is Omar?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "13"
+   ],
+   "answer": 1,
+   "explain": "5 + 4 = 9."
+  },
+  {
+   "id": "ts4-problems-gm01",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "1 orange weighs the same as 2 apples. 1 apple weighs the same as 2 pears. How many pears weigh the same as 1 orange?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "1 orange = 2 apples, and each apple = 2 pears, so 2 × 2 = 4."
+  },
+  {
+   "id": "ts4-problems-gm02",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Leo is 4 years older than Aisha. Aisha is 5 now. How old will Leo be in 3 years?",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "Leo is 9 now, and 9 + 3 = 12."
+  },
+  {
+   "id": "ts4-problems-gm03",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "A bus leaves at 7:10 am and then every 15 minutes. Sam gets to the stop at 8:02 am. When is the next bus?",
+   "options": [
+    "8:10 am",
+    "7:55 am",
+    "8:25 am",
+    "8:07 am"
+   ],
+   "answer": 1,
+   "explain": "The buses leave at 7:10 am, 7:25 am, 7:40 am, 7:55 am, 8:10 am... The first one after 8:02 am is 8:10 am."
+  },
+  {
+   "id": "ts4-problems-gm04",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Today is Thursday. What day of the week will it be in 15 days?",
+   "options": [
+    "Friday",
+    "Saturday",
+    "Thursday",
+    "Sunday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 15 days = 2 weeks and 1 day, so count on 1 day from Thursday: Friday."
+  },
+  {
+   "id": "ts4-problems-gm05",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Today is Monday. What day of the week will it be in 15 days?",
+   "options": [
+    "Tuesday",
+    "Wednesday",
+    "Monday",
+    "Thursday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 15 days = 2 weeks and 1 day, so count on 1 day from Monday: Tuesday."
+  },
+  {
+   "id": "ts4-problems-gm06",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "A bus leaves at 7:15 am and then every 20 minutes. Sam gets to the stop at 8:02 am. When is the next bus?",
+   "options": [
+    "8:15 am",
+    "7:55 am",
+    "8:35 am",
+    "8:07 am"
+   ],
+   "answer": 1,
+   "explain": "The buses leave at 7:15 am, 7:35 am, 7:55 am, 8:15 am... The first one after 8:02 am is 8:15 am."
+  },
+  {
+   "id": "ts4-problems-gc01",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "2 plums weigh the same as 4 oranges. 1 orange weighs the same as 2 apples. How many apples weigh the same as 3 plums?",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "1 plum = 2 oranges = 4 apples. So 3 plums = 3 × 4 = 12."
+  },
+  {
+   "id": "ts4-problems-gc02",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "2 apples weigh the same as 6 lemons. 1 lemon weighs the same as 2 plums. How many plums weigh the same as 3 apples?",
+   "options": [
+    "18",
+    "19",
+    "17",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "1 apple = 3 lemons = 6 plums. So 3 apples = 3 × 6 = 18."
+  },
+  {
+   "id": "ts4-problems-gc03",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "A bus leaves at 6:05 am and then every 12 minutes. Sam gets to the stop at 6:28 am. When is the next bus?",
+   "options": [
+    "6:29 am",
+    "6:17 am",
+    "6:41 am",
+    "6:33 am"
+   ],
+   "answer": 1,
+   "explain": "The buses leave at 6:05 am, 6:17 am, 6:29 am... The first one after 6:28 am is 6:29 am."
+  },
+  {
+   "id": "ts4-problems-gc04",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Today is Tuesday. What day of the week was it 22 days ago?",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Sunday",
+    "Wednesday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 22 days = 3 weeks and 1 day, so count back 1 day from Tuesday: Monday."
+  },
+  {
+   "id": "ts4-problems-gc05",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Sam is 4 years older than Noah. Together their ages add up to 20. How old is Sam?",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "Take away the gap: 20 - 4 = 16. Half of that is 8, so Noah is 8 and Sam is 12."
+  },
+  {
+   "id": "ts4-problems-gc06",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Lily is 6 years older than Leo. Together their ages add up to 16. How old is Lily?",
+   "options": [
+    "11",
+    "12",
+    "10",
+    "17"
+   ],
+   "answer": 1,
+   "explain": "Take away the gap: 16 - 6 = 10. Half of that is 5, so Leo is 5 and Lily is 11."
+  }
+ ]
+}

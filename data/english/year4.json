@@ -1,0 +1,2610 @@
+{
+ "year": 4,
+ "units": [
+  {
+   "id": "sounds",
+   "name": "Sounds"
+  },
+  {
+   "id": "spelling",
+   "name": "Spelling"
+  },
+  {
+   "id": "words",
+   "name": "Words"
+  },
+  {
+   "id": "grammar",
+   "name": "Grammar"
+  },
+  {
+   "id": "reading",
+   "name": "Reading"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en4-sounds-01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has a silent \"h\"?",
+   "options": [
+    "honest",
+    "happy",
+    "hungry",
+    "hotel"
+   ],
+   "answer": 1,
+   "explain": "We say \"on-est\". The h is silent."
+  },
+  {
+   "id": "en4-sounds-02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "How many syllables are in \"information\"?",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "In-for-ma-tion has 4 syllables."
+  },
+  {
+   "id": "en4-sounds-03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word ends with the same sound as \"station\"?",
+   "options": [
+    "ocean",
+    "statue",
+    "steak",
+    "stair"
+   ],
+   "answer": 1,
+   "explain": "Both end with a \"shun\" sound."
+  },
+  {
+   "id": "en4-sounds-04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word sounds exactly the same as \"piece\"?",
+   "options": [
+    "peace",
+    "pies",
+    "pace",
+    "press"
+   ],
+   "answer": 1,
+   "explain": "Peace and piece are homophones."
+  },
+  {
+   "id": "en4-sounds-05",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a silent \"g\"?",
+   "options": [
+    "gnome",
+    "grape",
+    "finger",
+    "goal"
+   ],
+   "answer": 1,
+   "explain": "We say \"nome\". The g is silent."
+  },
+  {
+   "id": "en4-sounds-06",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "In which word does \"y\" sound like a short \"i\"?",
+   "options": [
+    "gym",
+    "sky",
+    "yellow",
+    "baby"
+   ],
+   "answer": 1,
+   "explain": "Gym sounds like \"jim\"."
+  },
+  {
+   "id": "en4-sounds-07",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word rhymes with \"though\"?",
+   "options": [
+    "snow",
+    "through",
+    "tough",
+    "cow"
+   ],
+   "answer": 1,
+   "explain": "Though rhymes with snow."
+  },
+  {
+   "id": "en4-sounds-08",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has the same vowel sound as \"caught\"?",
+   "options": [
+    "port",
+    "cat",
+    "coat",
+    "count"
+   ],
+   "answer": 1,
+   "explain": "Caught and port have the same \"or\" sound."
+  },
+  {
+   "id": "en4-sounds-09",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "In which word does \"ch\" sound like \"sh\"?",
+   "options": [
+    "chef",
+    "chest",
+    "chorus",
+    "cheese"
+   ],
+   "answer": 1,
+   "explain": "Chef sounds like \"shef\"."
+  },
+  {
+   "id": "en4-sounds-10",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has the stress on the second syllable?",
+   "options": [
+    "today",
+    "table",
+    "summer",
+    "kitchen"
+   ],
+   "answer": 1,
+   "explain": "We say to-DAY."
+  },
+  {
+   "id": "en4-sounds-11",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has a silent \"b\"?",
+   "options": [
+    "doubt",
+    "double",
+    "robot",
+    "bubble"
+   ],
+   "answer": 1,
+   "explain": "We say \"dowt\". The b is silent."
+  },
+  {
+   "id": "en4-sounds-12",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word does NOT have the \"ur\" sound in \"nurse\"?",
+   "options": [
+    "beard",
+    "earth",
+    "word",
+    "bird"
+   ],
+   "answer": 1,
+   "explain": "Beard sounds like \"beerd\"."
+  },
+  {
+   "id": "en4-sounds-n01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does the prefix \"dis-\" mean in \"dislike\"?",
+   "options": [
+    "not",
+    "again",
+    "very",
+    "before"
+   ],
+   "answer": 1,
+   "explain": "Dislike means not like."
+  },
+  {
+   "id": "en4-sounds-n02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the suffix \"-ment\"?",
+   "options": [
+    "enjoyment",
+    "mention",
+    "moment",
+    "cement"
+   ],
+   "answer": 1,
+   "explain": "Enjoy + ment = enjoyment."
+  },
+  {
+   "id": "en4-sounds-n03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does the suffix \"-able\" mean in \"washable\"?",
+   "options": [
+    "can be",
+    "full of",
+    "without",
+    "before"
+   ],
+   "answer": 1,
+   "explain": "Washable means it can be washed."
+  },
+  {
+   "id": "en4-sounds-n04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has four syllables?",
+   "options": [
+    "caterpillar",
+    "butterfly",
+    "ladybird",
+    "dragonfly"
+   ],
+   "answer": 1,
+   "explain": "Cat-er-pil-lar has four syllables. The others have three."
+  },
+  {
+   "id": "en4-sounds-n05",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"sub\" mean in \"submarine\"?",
+   "options": [
+    "under",
+    "over",
+    "across",
+    "around"
+   ],
+   "answer": 1,
+   "explain": "Sub- means under: a submarine goes under the sea."
+  },
+  {
+   "id": "en4-sounds-n06",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"inter\" mean in \"international\"?",
+   "options": [
+    "between",
+    "inside",
+    "against",
+    "after"
+   ],
+   "answer": 1,
+   "explain": "International means between nations."
+  },
+  {
+   "id": "en4-sounds-n07",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does the suffix \"-ish\" mean in \"greenish\"?",
+   "options": [
+    "a bit",
+    "very",
+    "not",
+    "too"
+   ],
+   "answer": 1,
+   "explain": "Greenish means a bit green."
+  },
+  {
+   "id": "en4-sounds-n08",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word is made from \"happy\" with a suffix?",
+   "options": [
+    "happiness",
+    "unhappy",
+    "happen",
+    "chapter"
+   ],
+   "answer": 1,
+   "explain": "Happy + ness = happiness (y changes to i)."
+  },
+  {
+   "id": "en4-sounds-m09",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"tele\" mean in \"telescope\" and \"telephone\"?",
+   "options": [
+    "far",
+    "small",
+    "loud",
+    "close"
+   ],
+   "answer": 1,
+   "explain": "Tele- means far."
+  },
+  {
+   "id": "en4-sounds-m10",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"micro\" mean in \"microscope\"?",
+   "options": [
+    "very small",
+    "very big",
+    "very old",
+    "very bright"
+   ],
+   "answer": 1,
+   "explain": "A microscope lets you see very small things."
+  },
+  {
+   "id": "en4-sounds-m11",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does the root \"graph\" mean?",
+   "options": [
+    "write or draw",
+    "hear",
+    "see",
+    "carry"
+   ],
+   "answer": 1,
+   "explain": "Graph means write: autograph, paragraph."
+  },
+  {
+   "id": "en4-sounds-m12",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word means \"the opposite of legal\"?",
+   "options": [
+    "illegal",
+    "unlegal",
+    "dislegal",
+    "inlegal"
+   ],
+   "answer": 1,
+   "explain": "Il- is used before l: illegal."
+  },
+  {
+   "id": "en4-sounds-m13",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word means \"not responsible\"?",
+   "options": [
+    "irresponsible",
+    "unresponsible",
+    "disresponsible",
+    "imresponsible"
+   ],
+   "answer": 1,
+   "explain": "Ir- is used before r."
+  },
+  {
+   "id": "en4-sounds-m14",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"aqua\" mean in \"aquarium\"?",
+   "options": [
+    "water",
+    "fish",
+    "glass",
+    "blue"
+   ],
+   "answer": 1,
+   "explain": "Aqua means water."
+  },
+  {
+   "id": "en4-sounds-m15",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"geo\" mean in \"geography\"?",
+   "options": [
+    "earth",
+    "stone",
+    "map",
+    "sea"
+   ],
+   "answer": 1,
+   "explain": "Geo means earth."
+  },
+  {
+   "id": "en4-sounds-m16",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"-ology\" mean in \"biology\"?",
+   "options": [
+    "the study of",
+    "fear of",
+    "a lover of",
+    "against"
+   ],
+   "answer": 1,
+   "explain": "Biology is the study of living things."
+  },
+  {
+   "id": "en4-sounds-c17",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"chrono\" mean in \"chronological\"?",
+   "options": [
+    "time",
+    "colour",
+    "order",
+    "story"
+   ],
+   "answer": 1,
+   "explain": "Chrono means time: in time order."
+  },
+  {
+   "id": "en4-sounds-c18",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"bene\" mean in \"benefit\" and \"benevolent\"?",
+   "options": [
+    "good",
+    "bad",
+    "many",
+    "before"
+   ],
+   "answer": 1,
+   "explain": "Bene means good."
+  },
+  {
+   "id": "en4-sounds-c19",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"mal\" mean in \"malfunction\"?",
+   "options": [
+    "badly",
+    "again",
+    "many",
+    "half"
+   ],
+   "answer": 1,
+   "explain": "A malfunction is when something works badly."
+  },
+  {
+   "id": "en4-sounds-c20",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"phobia\" mean in \"arachnophobia\"?",
+   "options": [
+    "fear of",
+    "love of",
+    "study of",
+    "food of"
+   ],
+   "answer": 1,
+   "explain": "Arachnophobia is a fear of spiders."
+  },
+  {
+   "id": "en4-sounds-c21",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"omni\" mean in \"omnivore\"?",
+   "options": [
+    "all",
+    "meat",
+    "plants",
+    "one"
+   ],
+   "answer": 1,
+   "explain": "An omnivore eats all kinds of food."
+  },
+  {
+   "id": "en4-sounds-c22",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"spect\" mean in \"inspect\" and \"spectator\"?",
+   "options": [
+    "look",
+    "hear",
+    "speak",
+    "carry"
+   ],
+   "answer": 1,
+   "explain": "Spect means look."
+  },
+  {
+   "id": "en4-sounds-c23",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has the root \"dict\", meaning \"say\"?",
+   "options": [
+    "predict",
+    "direct",
+    "district",
+    "addict"
+   ],
+   "answer": 1,
+   "explain": "To predict is to say before it happens."
+  },
+  {
+   "id": "en4-sounds-c24",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"circum\" mean in \"circumference\"?",
+   "options": [
+    "around",
+    "across",
+    "half",
+    "through"
+   ],
+   "answer": 1,
+   "explain": "The circumference is the distance around a circle."
+  },
+  {
+   "id": "en4-spelling-01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "weird",
+    "wierd",
+    "weard",
+    "weerd"
+   ],
+   "answer": 1,
+   "explain": "weird: That is a weird noise."
+  },
+  {
+   "id": "en4-spelling-02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "height",
+    "hight",
+    "heigth",
+    "hieght"
+   ],
+   "answer": 1,
+   "explain": "height: Measure your height."
+  },
+  {
+   "id": "en4-spelling-03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "business",
+    "buisness",
+    "busness",
+    "bussiness"
+   ],
+   "answer": 1,
+   "explain": "business: She runs a small business."
+  },
+  {
+   "id": "en4-spelling-04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "knowledge",
+    "knowlege",
+    "nowledge",
+    "knowladge"
+   ],
+   "answer": 1,
+   "explain": "knowledge: Reading builds knowledge."
+  },
+  {
+   "id": "en4-spelling-05",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "disappear",
+    "dissappear",
+    "disapear",
+    "dissapear"
+   ],
+   "answer": 1,
+   "explain": "disappear: Watch the coin disappear."
+  },
+  {
+   "id": "en4-spelling-06",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "environment",
+    "enviroment",
+    "enviornment",
+    "envirenment"
+   ],
+   "answer": 1,
+   "explain": "environment: Look after the environment."
+  },
+  {
+   "id": "en4-spelling-07",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "receive",
+    "recieve",
+    "receeve",
+    "reseive"
+   ],
+   "answer": 1,
+   "explain": "receive: Did you receive my letter?"
+  },
+  {
+   "id": "en4-spelling-08",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "centimetre",
+    "centermetre",
+    "centimeater",
+    "sentimetre"
+   ],
+   "answer": 1,
+   "explain": "centimetre: It is one centimetre long."
+  },
+  {
+   "id": "en4-spelling-09",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "difficult",
+    "dificult",
+    "difficalt",
+    "diffacult"
+   ],
+   "answer": 1,
+   "explain": "difficult: The puzzle was difficult."
+  },
+  {
+   "id": "en4-spelling-10",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "experience",
+    "experiance",
+    "expirience",
+    "exsperience"
+   ],
+   "answer": 1,
+   "explain": "experience: It was a great experience."
+  },
+  {
+   "id": "en4-spelling-11",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "necessary",
+    "neccessary",
+    "necesary",
+    "neccesary"
+   ],
+   "answer": 1,
+   "explain": "necessary: Is it necessary to shout?"
+  },
+  {
+   "id": "en4-spelling-12",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "government",
+    "goverment",
+    "govermant",
+    "governmant"
+   ],
+   "answer": 1,
+   "explain": "government: The government makes laws."
+  },
+  {
+   "id": "en4-spelling-n01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "actually",
+    "actualy",
+    "acctually",
+    "actully"
+   ],
+   "answer": 1,
+   "explain": "Actual + ly = actually."
+  },
+  {
+   "id": "en4-spelling-n02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "probably",
+    "probly",
+    "probabley",
+    "probaly"
+   ],
+   "answer": 1,
+   "explain": "Probable + ly = probably."
+  },
+  {
+   "id": "en4-spelling-n03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "library",
+    "libary",
+    "liberry",
+    "librery"
+   ],
+   "answer": 1,
+   "explain": "Say all the sounds: li-brar-y."
+  },
+  {
+   "id": "en4-spelling-n04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "imagine",
+    "imagin",
+    "immagine",
+    "imajine"
+   ],
+   "answer": 1,
+   "explain": "Imagine ends in -ine."
+  },
+  {
+   "id": "en4-spelling-n05",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "important",
+    "importent",
+    "inportant",
+    "importint"
+   ],
+   "answer": 1,
+   "explain": "Important ends in -ant."
+  },
+  {
+   "id": "en4-spelling-n06",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "minute",
+    "minit",
+    "minnute",
+    "minite"
+   ],
+   "answer": 1,
+   "explain": "A minute is 60 seconds."
+  },
+  {
+   "id": "en4-spelling-n07",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "forward",
+    "foward",
+    "forword",
+    "fourward"
+   ],
+   "answer": 1,
+   "explain": "Forward has two r's."
+  },
+  {
+   "id": "en4-spelling-n08",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "natural",
+    "nateral",
+    "naturel",
+    "natral"
+   ],
+   "answer": 1,
+   "explain": "Nature + al = natural."
+  },
+  {
+   "id": "en4-spelling-m09",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "occasion",
+    "ocasion",
+    "occassion",
+    "ocassion"
+   ],
+   "answer": 1,
+   "explain": "Occasion has two c's and one s."
+  },
+  {
+   "id": "en4-spelling-m10",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "disappoint",
+    "dissapoint",
+    "disapoint",
+    "dissappoint"
+   ],
+   "answer": 1,
+   "explain": "Dis + appoint = disappoint."
+  },
+  {
+   "id": "en4-spelling-m11",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "beginning",
+    "begining",
+    "beggining",
+    "beginnig"
+   ],
+   "answer": 1,
+   "explain": "Double the n before -ing: beginning."
+  },
+  {
+   "id": "en4-spelling-m12",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "definitely",
+    "definately",
+    "definitly",
+    "defenitely"
+   ],
+   "answer": 1,
+   "explain": "Think of \"finite\" inside definitely."
+  },
+  {
+   "id": "en4-spelling-m13",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "embarrass",
+    "embarass",
+    "embaress",
+    "embbarass"
+   ],
+   "answer": 1,
+   "explain": "Embarrass has double r and double s."
+  },
+  {
+   "id": "en4-spelling-m14",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "tomorrow",
+    "tommorow",
+    "tomorow",
+    "tommorrow"
+   ],
+   "answer": 1,
+   "explain": "Tomorrow has one m and two r's."
+  },
+  {
+   "id": "en4-spelling-m15",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "seize",
+    "sieze",
+    "seeze",
+    "seaze"
+   ],
+   "answer": 1,
+   "explain": "Seize breaks the \"i before e\" rule."
+  },
+  {
+   "id": "en4-spelling-m16",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "grammar",
+    "grammer",
+    "gramar",
+    "grammor"
+   ],
+   "answer": 1,
+   "explain": "Grammar ends in -ar."
+  },
+  {
+   "id": "en4-spelling-m17",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "address",
+    "adress",
+    "addres",
+    "adres"
+   ],
+   "answer": 1,
+   "explain": "Address has double d and double s."
+  },
+  {
+   "id": "en4-spelling-c18",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "accommodation",
+    "accomodation",
+    "acommodation",
+    "accommodasion"
+   ],
+   "answer": 1,
+   "explain": "Accommodation has double c and double m."
+  },
+  {
+   "id": "en4-spelling-c19",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "conscience",
+    "conshience",
+    "concience",
+    "consience"
+   ],
+   "answer": 1,
+   "explain": "Con + science = conscience."
+  },
+  {
+   "id": "en4-spelling-c20",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "mischievous",
+    "mischievious",
+    "mischevous",
+    "mischeivous"
+   ],
+   "answer": 1,
+   "explain": "It has three syllables: mis-chie-vous."
+  },
+  {
+   "id": "en4-spelling-c21",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "privilege",
+    "priviledge",
+    "privelege",
+    "privilige"
+   ],
+   "answer": 1,
+   "explain": "There is no d in privilege."
+  },
+  {
+   "id": "en4-spelling-c22",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "occurrence",
+    "occurence",
+    "ocurrence",
+    "occurrance"
+   ],
+   "answer": 1,
+   "explain": "Occurrence has double c and double r."
+  },
+  {
+   "id": "en4-spelling-c23",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "parliament",
+    "parliment",
+    "parlament",
+    "parlaiment"
+   ],
+   "answer": 1,
+   "explain": "Parliament has a silent i."
+  },
+  {
+   "id": "en4-spelling-c24",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "recommend",
+    "reccommend",
+    "recomend",
+    "reccomend"
+   ],
+   "answer": 1,
+   "explain": "One c, two m's."
+  },
+  {
+   "id": "en4-spelling-c25",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled incorrectly?",
+   "options": [
+    "reccieve",
+    "believe",
+    "achieve",
+    "ceiling"
+   ],
+   "answer": 1,
+   "explain": "It should be receive: e before i after c."
+  },
+  {
+   "id": "en4-words-01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means nearly the same as \"exhausted\"?",
+   "options": [
+    "very tired",
+    "very hungry",
+    "excited",
+    "early"
+   ],
+   "answer": 1,
+   "explain": "Exhausted means very tired."
+  },
+  {
+   "id": "en4-words-02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"generous\"?",
+   "options": [
+    "selfish",
+    "kind",
+    "rich",
+    "careful"
+   ],
+   "answer": 1,
+   "explain": "Generous people share. Selfish people do not."
+  },
+  {
+   "id": "en4-words-03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What does \"mis-\" mean in \"misunderstand\"?",
+   "options": [
+    "wrongly",
+    "again",
+    "before",
+    "fully"
+   ],
+   "answer": 1,
+   "explain": "To misunderstand is to understand wrongly."
+  },
+  {
+   "id": "en4-words-04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word fits?\nThe cold weather will ___ our plans.",
+   "options": [
+    "affect",
+    "effect",
+    "infect",
+    "reflect"
+   ],
+   "answer": 1,
+   "explain": "Affect is the verb. Effect is usually the noun."
+  },
+  {
+   "id": "en4-words-05",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word fits?\n___ going to be late!",
+   "options": [
+    "You're",
+    "Your",
+    "Yore",
+    "You"
+   ],
+   "answer": 1,
+   "explain": "You're is short for you are."
+  },
+  {
+   "id": "en4-words-06",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"reluctant\" mean?",
+   "options": [
+    "not wanting to",
+    "very happy to",
+    "able to",
+    "about to"
+   ],
+   "answer": 1,
+   "explain": "If you are reluctant, you do not really want to do it."
+  },
+  {
+   "id": "en4-words-07",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which sentence uses a metaphor?",
+   "options": [
+    "The classroom was a zoo.",
+    "The classroom was noisy.",
+    "The class visited a zoo.",
+    "The room was like a zoo."
+   ],
+   "answer": 1,
+   "explain": "A metaphor says one thing is another, without like or as."
+  },
+  {
+   "id": "en4-words-08",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which phrase uses alliteration?",
+   "options": [
+    "seven silly snakes",
+    "a long snake",
+    "the snake slept",
+    "snakes and lizards"
+   ],
+   "answer": 1,
+   "explain": "Alliteration repeats the first sound."
+  },
+  {
+   "id": "en4-words-09",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "To \"break the ice\" means to ___",
+   "options": [
+    "help people start talking",
+    "smash something",
+    "feel cold",
+    "make a mistake"
+   ],
+   "answer": 1,
+   "explain": "It means to help people feel relaxed with each other."
+  },
+  {
+   "id": "en4-words-10",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word comes from \"sign\"?",
+   "options": [
+    "signature",
+    "singer",
+    "sight",
+    "single"
+   ],
+   "answer": 1,
+   "explain": "A signature is the way you sign your name."
+  },
+  {
+   "id": "en4-words-11",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word means \"happening once a year\"?",
+   "options": [
+    "annual",
+    "daily",
+    "monthly",
+    "rare"
+   ],
+   "answer": 1,
+   "explain": "An annual event happens every year."
+  },
+  {
+   "id": "en4-words-12",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word is strongest?",
+   "options": [
+    "furious",
+    "annoyed",
+    "cross",
+    "grumpy"
+   ],
+   "answer": 1,
+   "explain": "Furious means extremely angry."
+  },
+  {
+   "id": "en4-words-n01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"victory\"?",
+   "options": [
+    "defeat",
+    "win",
+    "prize",
+    "race"
+   ],
+   "answer": 1,
+   "explain": "A defeat is a loss."
+  },
+  {
+   "id": "en4-words-n02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"expand\"?",
+   "options": [
+    "shrink",
+    "grow",
+    "stretch",
+    "spread"
+   ],
+   "answer": 1,
+   "explain": "To shrink is to get smaller."
+  },
+  {
+   "id": "en4-words-n03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"purchase\"?",
+   "options": [
+    "buy",
+    "sell",
+    "borrow",
+    "lend"
+   ],
+   "answer": 1,
+   "explain": "To purchase is to buy."
+  },
+  {
+   "id": "en4-words-n04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"rapid\"?",
+   "options": [
+    "fast",
+    "slow",
+    "steady",
+    "calm"
+   ],
+   "answer": 1,
+   "explain": "Rapid means fast."
+  },
+  {
+   "id": "en4-words-n05",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"assist\"?",
+   "options": [
+    "help",
+    "ask",
+    "stop",
+    "watch"
+   ],
+   "answer": 1,
+   "explain": "To assist is to help."
+  },
+  {
+   "id": "en4-words-n06",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"permanent\"?",
+   "options": [
+    "temporary",
+    "lasting",
+    "stable",
+    "forever"
+   ],
+   "answer": 1,
+   "explain": "Temporary means for a short time."
+  },
+  {
+   "id": "en4-words-n07",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"accept\"?",
+   "options": [
+    "refuse",
+    "agree",
+    "receive",
+    "allow"
+   ],
+   "answer": 1,
+   "explain": "To refuse is to say no."
+  },
+  {
+   "id": "en4-words-n08",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means \"a person who writes books\"?",
+   "options": [
+    "author",
+    "editor",
+    "reader",
+    "printer"
+   ],
+   "answer": 1,
+   "explain": "An author writes books."
+  },
+  {
+   "id": "en4-words-m09",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"anxious\" mean?",
+   "options": [
+    "worried",
+    "excited",
+    "bored",
+    "calm"
+   ],
+   "answer": 1,
+   "explain": "Anxious means worried."
+  },
+  {
+   "id": "en4-words-m10",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"hesitate\" mean?",
+   "options": [
+    "pause before doing something",
+    "rush ahead",
+    "give up",
+    "forget"
+   ],
+   "answer": 1,
+   "explain": "To hesitate is to pause because you are unsure."
+  },
+  {
+   "id": "en4-words-m11",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"eager\" mean?",
+   "options": [
+    "keen",
+    "tired",
+    "nervous",
+    "lazy"
+   ],
+   "answer": 1,
+   "explain": "An eager person really wants to do something."
+  },
+  {
+   "id": "en4-words-m12",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"drought\" mean?",
+   "options": [
+    "a long time without rain",
+    "a big flood",
+    "a strong wind",
+    "a cold winter"
+   ],
+   "answer": 1,
+   "explain": "A drought is a long dry spell."
+  },
+  {
+   "id": "en4-words-m13",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"inspect\" mean?",
+   "options": [
+    "look at closely",
+    "walk past",
+    "throw out",
+    "paint over"
+   ],
+   "answer": 1,
+   "explain": "To inspect is to look carefully."
+  },
+  {
+   "id": "en4-words-m14",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"gigantic\" mean?",
+   "options": [
+    "extremely large",
+    "very small",
+    "very fast",
+    "very loud"
+   ],
+   "answer": 1,
+   "explain": "Gigantic means huge."
+  },
+  {
+   "id": "en4-words-m15",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"to let the cat out of the bag\" mean?",
+   "options": [
+    "to reveal a secret",
+    "to free a pet",
+    "to make a mess",
+    "to go shopping"
+   ],
+   "answer": 1,
+   "explain": "It means to give away a secret."
+  },
+  {
+   "id": "en4-words-m16",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"under the weather\" mean?",
+   "options": [
+    "feeling sick",
+    "feeling cold",
+    "outside in the rain",
+    "very happy"
+   ],
+   "answer": 1,
+   "explain": "If you are under the weather, you are unwell."
+  },
+  {
+   "id": "en4-words-m17",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word means the same as \"observe\"?",
+   "options": [
+    "watch",
+    "ignore",
+    "touch",
+    "hide"
+   ],
+   "answer": 1,
+   "explain": "To observe is to watch carefully."
+  },
+  {
+   "id": "en4-words-c18",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"meticulous\" mean?",
+   "options": [
+    "very careful about details",
+    "very messy",
+    "very fast",
+    "very loud"
+   ],
+   "answer": 1,
+   "explain": "A meticulous person checks every detail."
+  },
+  {
+   "id": "en4-words-c19",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"ominous\" mean?",
+   "options": [
+    "suggesting something bad will happen",
+    "very happy",
+    "very funny",
+    "ordinary"
+   ],
+   "answer": 1,
+   "explain": "Ominous clouds suggest a storm is coming."
+  },
+  {
+   "id": "en4-words-c20",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"resilient\" mean?",
+   "options": [
+    "able to recover from difficulty",
+    "easy to break",
+    "always sad",
+    "very shy"
+   ],
+   "answer": 1,
+   "explain": "A resilient person bounces back."
+  },
+  {
+   "id": "en4-words-c21",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"frugal\" mean?",
+   "options": [
+    "careful with money",
+    "wasteful",
+    "generous",
+    "greedy"
+   ],
+   "answer": 1,
+   "explain": "A frugal person does not waste money."
+  },
+  {
+   "id": "en4-words-c22",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"the ball is in your court\" mean?",
+   "options": [
+    "It is your turn to decide.",
+    "You are playing tennis.",
+    "You lost the ball.",
+    "You are in trouble."
+   ],
+   "answer": 1,
+   "explain": "It means the next move is yours."
+  },
+  {
+   "id": "en4-words-c23",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word is closest in meaning to \"dilapidated\"?",
+   "options": [
+    "falling apart",
+    "brand new",
+    "freshly painted",
+    "crowded"
+   ],
+   "answer": 1,
+   "explain": "A dilapidated house is run-down."
+  },
+  {
+   "id": "en4-words-c24",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"elated\" mean?",
+   "options": [
+    "extremely happy",
+    "very sad",
+    "very tired",
+    "very scared"
+   ],
+   "answer": 1,
+   "explain": "Elated means overjoyed."
+  },
+  {
+   "id": "en4-words-c25",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "\"Persevere\" is to \"give up\" as \"remember\" is to ...",
+   "options": [
+    "forget",
+    "recall",
+    "repeat",
+    "record"
+   ],
+   "answer": 1,
+   "explain": "Persevere and give up are opposites; so are remember and forget."
+  },
+  {
+   "id": "en4-words-c26",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"jubilant\" mean?",
+   "options": [
+    "joyful and celebrating",
+    "angry",
+    "worried",
+    "sleepy"
+   ],
+   "answer": 1,
+   "explain": "The jubilant crowd cheered the win."
+  },
+  {
+   "id": "en4-grammar-01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is the conjunction (joining word)?\nWe stayed inside although it was sunny.",
+   "options": [
+    "although",
+    "stayed",
+    "inside",
+    "sunny"
+   ],
+   "answer": 1,
+   "explain": "Although joins the two parts."
+  },
+  {
+   "id": "en4-grammar-02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the best word.\nNeither of them ___ ready.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "Neither means not one, so we use is."
+  },
+  {
+   "id": "en4-grammar-03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which is the correct past tense?\nShe has ___ a letter.",
+   "options": [
+    "written",
+    "wrote",
+    "write",
+    "writed"
+   ],
+   "answer": 1,
+   "explain": "After has, we use written."
+  },
+  {
+   "id": "en4-grammar-04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which shows one dog with many toys?",
+   "options": [
+    "the dog's toys",
+    "the dogs toys",
+    "the dogs' toys'",
+    "the dog toy's"
+   ],
+   "answer": 1,
+   "explain": "One owner: add 's."
+  },
+  {
+   "id": "en4-grammar-05",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Where should the comma go?",
+   "options": [
+    "After lunch, we played chess.",
+    "After, lunch we played chess.",
+    "After lunch we, played chess.",
+    "After lunch we played, chess."
+   ],
+   "answer": 1,
+   "explain": "Use a comma after the opening words."
+  },
+  {
+   "id": "en4-grammar-06",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is in the future tense?",
+   "options": [
+    "We will visit Hobart.",
+    "We visited Hobart.",
+    "We are in Hobart.",
+    "We were visiting Hobart."
+   ],
+   "answer": 1,
+   "explain": "Will shows the future."
+  },
+  {
+   "id": "en4-grammar-07",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which is a noun group?",
+   "options": [
+    "the three tiny birds",
+    "flew away quickly",
+    "very slowly",
+    "jumped and ran"
+   ],
+   "answer": 1,
+   "explain": "It names a thing (birds) and describes it."
+  },
+  {
+   "id": "en4-grammar-08",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word is an adverb?\nShe carefully opened the old box.",
+   "options": [
+    "carefully",
+    "opened",
+    "old",
+    "box"
+   ],
+   "answer": 1,
+   "explain": "Carefully tells how she opened it."
+  },
+  {
+   "id": "en4-grammar-09",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Sam and I went home.",
+    "Me and Sam went home.",
+    "Sam and me went home.",
+    "I and Sam went home."
+   ],
+   "answer": 1,
+   "explain": "Take Sam out: \"I went home\" sounds right."
+  },
+  {
+   "id": "en4-grammar-10",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is a command?",
+   "options": [
+    "Close the door.",
+    "The door is closed.",
+    "Is the door closed?",
+    "What a big door!"
+   ],
+   "answer": 1,
+   "explain": "A command tells someone what to do."
+  },
+  {
+   "id": "en4-grammar-11",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the best word.\nThe girl ___ won the race is my cousin.",
+   "options": [
+    "who",
+    "which",
+    "what",
+    "whose"
+   ],
+   "answer": 1,
+   "explain": "Use who for people."
+  },
+  {
+   "id": "en4-grammar-12",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence has correct speech punctuation?",
+   "options": [
+    "\"I'm hungry,\" said Ava.",
+    "\"I'm hungry\" said Ava.",
+    "\"I'm hungry,\" Said Ava.",
+    "\"I'm hungry, said Ava.\""
+   ],
+   "answer": 1,
+   "explain": "The comma goes inside the speech marks, and said has a small s."
+  },
+  {
+   "id": "en4-grammar-n01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nShe ___ her homework before dinner.",
+   "options": [
+    "finished",
+    "finish",
+    "finishing",
+    "finishes it"
+   ],
+   "answer": 1,
+   "explain": "Finished is the simple past."
+  },
+  {
+   "id": "en4-grammar-n02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "The puppies are playing.",
+    "The puppies is playing.",
+    "The puppies am playing.",
+    "The puppies be playing."
+   ],
+   "answer": 1,
+   "explain": "Puppies are."
+  },
+  {
+   "id": "en4-grammar-n03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is an adjective in this sentence?\nThe ancient tree stood tall.",
+   "options": [
+    "ancient",
+    "tree",
+    "stood",
+    "the"
+   ],
+   "answer": 1,
+   "explain": "Ancient describes the tree."
+  },
+  {
+   "id": "en4-grammar-n04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nThis is ___ best day ever!",
+   "options": [
+    "the",
+    "a",
+    "an",
+    "this"
+   ],
+   "answer": 1,
+   "explain": "We say \"the best\"."
+  },
+  {
+   "id": "en4-grammar-n05",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a conjunction?",
+   "options": [
+    "unless",
+    "under",
+    "unlock",
+    "unkind"
+   ],
+   "answer": 1,
+   "explain": "Unless joins two ideas: \"Unless it rains, we'll go.\""
+  },
+  {
+   "id": "en4-grammar-n06",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nMy dad and I ___ to the footy.",
+   "options": [
+    "went",
+    "goes",
+    "gone",
+    "going"
+   ],
+   "answer": 1,
+   "explain": "My dad and I went."
+  },
+  {
+   "id": "en4-grammar-n07",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence is a question?",
+   "options": [
+    "Have you seen my keys?",
+    "I have seen your keys.",
+    "See my keys.",
+    "My keys are lost."
+   ],
+   "answer": 1,
+   "explain": "It asks something."
+  },
+  {
+   "id": "en4-grammar-n08",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a noun?",
+   "options": [
+    "happiness",
+    "happy",
+    "happily",
+    "happier"
+   ],
+   "answer": 1,
+   "explain": "Happiness is a thing (an idea), so it is a noun."
+  },
+  {
+   "id": "en4-grammar-m09",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence uses the apostrophe correctly?",
+   "options": [
+    "The two boys' bikes were new.",
+    "The two boy's bikes were new.",
+    "The two boys bike's were new.",
+    "The two boys's bikes were new."
+   ],
+   "answer": 1,
+   "explain": "For a plural ending in s, put the apostrophe after the s."
+  },
+  {
+   "id": "en4-grammar-m10",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nIf I ___ a bird, I would fly.",
+   "options": [
+    "were",
+    "was",
+    "am",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "After \"if\" for an imaginary idea, use were."
+  },
+  {
+   "id": "en4-grammar-m11",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is in the present continuous tense?",
+   "options": [
+    "She is reading.",
+    "She read.",
+    "She reads.",
+    "She will read."
+   ],
+   "answer": 1,
+   "explain": "Is reading is happening right now."
+  },
+  {
+   "id": "en4-grammar-m12",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word is a modal verb that shows something is certain?",
+   "options": [
+    "must",
+    "might",
+    "could",
+    "may"
+   ],
+   "answer": 1,
+   "explain": "Must shows high certainty."
+  },
+  {
+   "id": "en4-grammar-m13",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the correct pair.\nThe dog ___ wagging ___ tail.",
+   "options": [
+    "is, its",
+    "is, it's",
+    "its, is",
+    "it's, its"
+   ],
+   "answer": 1,
+   "explain": "The dog is wagging its (belonging to it) tail."
+  },
+  {
+   "id": "en4-grammar-m14",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence has a relative clause?",
+   "options": [
+    "The girl who won the race is my friend.",
+    "The girl won the race.",
+    "My friend won.",
+    "She is fast."
+   ],
+   "answer": 1,
+   "explain": "\"Who won the race\" tells us which girl."
+  },
+  {
+   "id": "en4-grammar-m15",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word is an adverb of time?",
+   "options": [
+    "yesterday",
+    "yellow",
+    "yawn",
+    "young"
+   ],
+   "answer": 1,
+   "explain": "Yesterday tells when."
+  },
+  {
+   "id": "en4-grammar-m16",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nThe news ___ good.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "News is singular."
+  },
+  {
+   "id": "en4-grammar-c17",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is written in the passive voice?",
+   "options": [
+    "The window was broken by the ball.",
+    "The ball broke the window.",
+    "The ball is breaking the window.",
+    "The ball will break the window."
+   ],
+   "answer": 1,
+   "explain": "In the passive, the thing affected comes first."
+  },
+  {
+   "id": "en4-grammar-c18",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is the verb in this sentence?\nAfter the storm, the creek flooded the road.",
+   "options": [
+    "flooded",
+    "storm",
+    "creek",
+    "road"
+   ],
+   "answer": 1,
+   "explain": "Flooded is the action."
+  },
+  {
+   "id": "en4-grammar-c19",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence uses a colon correctly?",
+   "options": [
+    "Bring three things: a hat, a drink and a snack.",
+    "Bring: three things a hat, a drink and a snack.",
+    "Bring three: things a hat, a drink and a snack.",
+    "Bring three things a hat: a drink and a snack."
+   ],
+   "answer": 1,
+   "explain": "A colon can introduce a list."
+  },
+  {
+   "id": "en4-grammar-c20",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nEach of the players ___ a medal.",
+   "options": [
+    "gets",
+    "get",
+    "getting",
+    "have got"
+   ],
+   "answer": 1,
+   "explain": "Each means every single one, so use gets."
+  },
+  {
+   "id": "en4-grammar-c21",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence avoids repeating the noun by using a pronoun?",
+   "options": [
+    "Mia lost her hat, but she found it.",
+    "Mia lost Mia's hat, but Mia found the hat.",
+    "Mia lost hat, Mia found hat.",
+    "Mia lost a hat, but Mia found Mia's hat."
+   ],
+   "answer": 1,
+   "explain": "Her, she and it replace the nouns."
+  },
+  {
+   "id": "en4-grammar-c22",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Fewer people came this year.",
+    "Less people came this year.",
+    "Lesser people came this year.",
+    "Fewest people came this year than last."
+   ],
+   "answer": 1,
+   "explain": "Use fewer for things you can count."
+  },
+  {
+   "id": "en4-grammar-c23",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nThe prize will be shared ___ Sam and me.",
+   "options": [
+    "between",
+    "among",
+    "within",
+    "beside"
+   ],
+   "answer": 1,
+   "explain": "Use between for two."
+  },
+  {
+   "id": "en4-grammar-c24",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which is a complex sentence?",
+   "options": [
+    "While we waited, the rain stopped.",
+    "We waited and the rain stopped.",
+    "We waited.",
+    "The rain stopped suddenly."
+   ],
+   "answer": 1,
+   "explain": "It has a main clause and a dependent clause."
+  },
+  {
+   "id": "en4-reading-01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What is Uluru made of?",
+   "options": [
+    "sandstone",
+    "ice",
+    "gold",
+    "clay bricks"
+   ],
+   "answer": 1,
+   "explain": "The text says it is a huge sandstone rock.",
+   "passage": "Uluru is a huge sandstone rock in the centre of Australia. It is 348 metres high, and most of it is hidden underground. It is a sacred place for the Anangu people, who have cared for it for thousands of years. At sunset the rock seems to glow red."
+  },
+  {
+   "id": "en4-reading-02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What does \"sacred\" mean here?",
+   "options": [
+    "very special and respected",
+    "scary",
+    "made of sand",
+    "hidden"
+   ],
+   "answer": 1,
+   "explain": "A sacred place is deeply important to people.",
+   "passage": "Uluru is a huge sandstone rock in the centre of Australia. It is 348 metres high, and most of it is hidden underground. It is a sacred place for the Anangu people, who have cared for it for thousands of years. At sunset the rock seems to glow red."
+  },
+  {
+   "id": "en4-reading-03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Which is a fact from the text?",
+   "options": [
+    "Uluru is 348 metres high.",
+    "Uluru is the prettiest rock.",
+    "Everyone should visit.",
+    "Red is the best colour."
+   ],
+   "answer": 1,
+   "explain": "A fact can be checked. The others are opinions.",
+   "passage": "Uluru is a huge sandstone rock in the centre of Australia. It is 348 metres high, and most of it is hidden underground. It is a sacred place for the Anangu people, who have cared for it for thousands of years. At sunset the rock seems to glow red."
+  },
+  {
+   "id": "en4-reading-04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What made the gate \"scream\"?",
+   "options": [
+    "rusty hinges",
+    "Ruby",
+    "the cat",
+    "the wind"
+   ],
+   "answer": 1,
+   "explain": "It screamed on its rusty hinges.",
+   "passage": "The old house at the end of Fern Street had been empty for years. Its windows were like tired eyes. Ruby pushed the gate and it screamed on its rusty hinges. Something moved behind the curtain. Ruby's heart thumped. Then a ginger cat leapt onto the sill and yawned."
+  },
+  {
+   "id": "en4-reading-05",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Which words are a simile?",
+   "options": [
+    "like tired eyes",
+    "a ginger cat",
+    "for years",
+    "the old house"
+   ],
+   "answer": 1,
+   "explain": "Like tired eyes compares windows to eyes.",
+   "passage": "The old house at the end of Fern Street had been empty for years. Its windows were like tired eyes. Ruby pushed the gate and it screamed on its rusty hinges. Something moved behind the curtain. Ruby's heart thumped. Then a ginger cat leapt onto the sill and yawned."
+  },
+  {
+   "id": "en4-reading-06",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What was behind the curtain?",
+   "options": [
+    "a cat",
+    "a person",
+    "a ghost",
+    "nothing"
+   ],
+   "answer": 1,
+   "explain": "A ginger cat leapt onto the sill.",
+   "passage": "The old house at the end of Fern Street had been empty for years. Its windows were like tired eyes. Ruby pushed the gate and it screamed on its rusty hinges. Something moved behind the curtain. Ruby's heart thumped. Then a ginger cat leapt onto the sill and yawned."
+  },
+  {
+   "id": "en4-reading-07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What is the writer trying to do?",
+   "options": [
+    "persuade people",
+    "tell a story",
+    "give a recipe",
+    "describe a holiday"
+   ],
+   "answer": 1,
+   "explain": "The writer gives reasons to change people's minds.",
+   "passage": "Should our school have a vegetable garden? I think we should. First, students would learn how food grows. Second, the canteen could use the vegetables. Some people say it is too much work, but if each class helps for ten minutes a week, the job will be easy."
+  },
+  {
+   "id": "en4-reading-08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "How does the writer answer the \"too much work\" problem?",
+   "options": [
+    "Each class helps a little.",
+    "Teachers do it all.",
+    "Buy vegetables instead.",
+    "Make the garden smaller."
+   ],
+   "answer": 1,
+   "explain": "Each class would help for ten minutes a week.",
+   "passage": "Should our school have a vegetable garden? I think we should. First, students would learn how food grows. Second, the canteen could use the vegetables. Some people say it is too much work, but if each class helps for ten minutes a week, the job will be easy."
+  },
+  {
+   "id": "en4-reading-09",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Who could use the vegetables?",
+   "options": [
+    "the canteen",
+    "the library",
+    "the bus driver",
+    "the zoo"
+   ],
+   "answer": 1,
+   "explain": "The canteen could use them.",
+   "passage": "Should our school have a vegetable garden? I think we should. First, students would learn how food grows. Second, the canteen could use the vegetables. Some people say it is too much work, but if each class helps for ten minutes a week, the job will be easy."
+  },
+  {
+   "id": "en4-reading-10",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is surprising in this text?",
+   "options": [
+    "Not all boomerangs come back.",
+    "Boomerangs are curved.",
+    "They are made of wood.",
+    "They can spin."
+   ],
+   "answer": 1,
+   "explain": "Many people think every boomerang returns.",
+   "passage": "A boomerang is a curved piece of wood. Aboriginal people have made boomerangs for thousands of years. Not all of them come back! Many were heavy and were used for hunting. The returning kind is lighter and spins through the air in a circle."
+  },
+  {
+   "id": "en4-reading-11",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What were heavy boomerangs used for?",
+   "options": [
+    "hunting",
+    "cooking",
+    "writing",
+    "swimming"
+   ],
+   "answer": 1,
+   "explain": "Many were heavy and were used for hunting.",
+   "passage": "A boomerang is a curved piece of wood. Aboriginal people have made boomerangs for thousands of years. Not all of them come back! Many were heavy and were used for hunting. The returning kind is lighter and spins through the air in a circle."
+  },
+  {
+   "id": "en4-reading-12",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "How is the returning kind different?",
+   "options": [
+    "It is lighter.",
+    "It is heavier.",
+    "It is square.",
+    "It is made of metal."
+   ],
+   "answer": 1,
+   "explain": "The returning kind is lighter.",
+   "passage": "A boomerang is a curved piece of wood. Aboriginal people have made boomerangs for thousands of years. Not all of them come back! Many were heavy and were used for hunting. The returning kind is lighter and spins through the air in a circle."
+  },
+  {
+   "id": "en4-reading-n01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What is Ruby's job at the market?",
+   "options": [
+    "choosing the fruit",
+    "buying bread",
+    "paying",
+    "carrying bags"
+   ],
+   "answer": 1,
+   "explain": "Ruby's job is to choose the fruit.",
+   "passage": "Every Saturday morning, Ruby and her dad go to the farmers' market. Ruby's job is to choose the fruit. She always picks the reddest strawberries and the biggest mangoes. Dad buys bread and eggs. Afterwards, they share a hot chocolate."
+  },
+  {
+   "id": "en4-reading-n02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What do they do after shopping?",
+   "options": [
+    "share a hot chocolate",
+    "go swimming",
+    "cook lunch",
+    "visit Gran"
+   ],
+   "answer": 1,
+   "explain": "Afterwards, they share a hot chocolate.",
+   "passage": "Every Saturday morning, Ruby and her dad go to the farmers' market. Ruby's job is to choose the fruit. She always picks the reddest strawberries and the biggest mangoes. Dad buys bread and eggs. Afterwards, they share a hot chocolate."
+  },
+  {
+   "id": "en4-reading-n03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "How often do they go?",
+   "options": [
+    "every Saturday",
+    "every day",
+    "once a month",
+    "on holidays"
+   ],
+   "answer": 1,
+   "explain": "They go every Saturday morning.",
+   "passage": "Every Saturday morning, Ruby and her dad go to the farmers' market. Ruby's job is to choose the fruit. She always picks the reddest strawberries and the biggest mangoes. Dad buys bread and eggs. Afterwards, they share a hot chocolate."
+  },
+  {
+   "id": "en4-reading-n04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Which weather makes bushfires spread quickly?",
+   "options": [
+    "hot, dry and windy",
+    "cold and wet",
+    "calm and cool",
+    "foggy"
+   ],
+   "answer": 1,
+   "explain": "Bushfires spread on hot, dry, windy days.",
+   "passage": "Bushfires can spread quickly on hot, dry, windy days. Firefighters work hard to stop them, but everyone can help. Families should have a bushfire plan, keep gutters clear of leaves and listen to warnings on the radio."
+  },
+  {
+   "id": "en4-reading-n05",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Why should gutters be kept clear of leaves?",
+   "options": [
+    "Dry leaves can catch fire.",
+    "Leaves block the view.",
+    "Leaves are messy.",
+    "Birds nest there."
+   ],
+   "answer": 1,
+   "explain": "Dry leaves burn easily.",
+   "passage": "Bushfires can spread quickly on hot, dry, windy days. Firefighters work hard to stop them, but everyone can help. Families should have a bushfire plan, keep gutters clear of leaves and listen to warnings on the radio."
+  },
+  {
+   "id": "en4-reading-n06",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What is the main message?",
+   "options": [
+    "Everyone can help prepare for bushfires.",
+    "Firefighters are not needed.",
+    "Bushfires never spread.",
+    "Radios are old-fashioned."
+   ],
+   "answer": 1,
+   "explain": "The passage lists ways everyone can help.",
+   "passage": "Bushfires can spread quickly on hot, dry, windy days. Firefighters work hard to stop them, but everyone can help. Families should have a bushfire plan, keep gutters clear of leaves and listen to warnings on the radio."
+  },
+  {
+   "id": "en4-reading-m07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "How did Charlie help Ahmed?",
+   "options": [
+    "He drew pictures to explain a game.",
+    "He translated for him.",
+    "He gave him a ball.",
+    "He told the teacher."
+   ],
+   "answer": 1,
+   "explain": "Charlie drew pictures to explain handball.",
+   "passage": "When Ahmed moved to Australia, he did not speak much English. On his first day, a boy named Charlie sat next to him and drew pictures to explain the rules of handball. By the end of the week, Ahmed was the handball champion of Year 4, and Charlie was his best friend."
+  },
+  {
+   "id": "en4-reading-m08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does the ending suggest?",
+   "options": [
+    "Friendship can grow without many words.",
+    "Ahmed did not like handball.",
+    "Charlie was unkind.",
+    "Ahmed moved schools again."
+   ],
+   "answer": 1,
+   "explain": "They became best friends even though Ahmed spoke little English.",
+   "passage": "When Ahmed moved to Australia, he did not speak much English. On his first day, a boy named Charlie sat next to him and drew pictures to explain the rules of handball. By the end of the week, Ahmed was the handball champion of Year 4, and Charlie was his best friend."
+  },
+  {
+   "id": "en4-reading-m09",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What kind of person is Charlie?",
+   "options": [
+    "kind and welcoming",
+    "bossy",
+    "shy and quiet",
+    "competitive and mean"
+   ],
+   "answer": 1,
+   "explain": "He helped a new student feel included.",
+   "passage": "When Ahmed moved to Australia, he did not speak much English. On his first day, a boy named Charlie sat next to him and drew pictures to explain the rules of handball. By the end of the week, Ahmed was the handball champion of Year 4, and Charlie was his best friend."
+  },
+  {
+   "id": "en4-reading-m10",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What is coral made of?",
+   "options": [
+    "tiny animals called polyps",
+    "rocks",
+    "plants",
+    "sand"
+   ],
+   "answer": 1,
+   "explain": "Coral is made of tiny animals called polyps.",
+   "passage": "The Great Barrier Reef is the largest coral reef system in the world. It is so big it can be seen from space. Coral is made of tiny animals called polyps. When the sea becomes too warm, corals can lose their colour and turn white. This is called coral bleaching, and it can harm the whole reef."
+  },
+  {
+   "id": "en4-reading-m11",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What causes coral bleaching?",
+   "options": [
+    "the sea becoming too warm",
+    "too many fish",
+    "cold water",
+    "boats"
+   ],
+   "answer": 1,
+   "explain": "When the sea gets too warm, corals turn white.",
+   "passage": "The Great Barrier Reef is the largest coral reef system in the world. It is so big it can be seen from space. Coral is made of tiny animals called polyps. When the sea becomes too warm, corals can lose their colour and turn white. This is called coral bleaching, and it can harm the whole reef."
+  },
+  {
+   "id": "en4-reading-m12",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why does the writer mention space?",
+   "options": [
+    "to show how big the reef is",
+    "to talk about astronauts",
+    "to explain bleaching",
+    "because coral comes from space"
+   ],
+   "answer": 1,
+   "explain": "Being visible from space shows its huge size.",
+   "passage": "The Great Barrier Reef is the largest coral reef system in the world. It is so big it can be seen from space. Coral is made of tiny animals called polyps. When the sea becomes too warm, corals can lose their colour and turn white. This is called coral bleaching, and it can harm the whole reef."
+  },
+  {
+   "id": "en4-reading-c13",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why were Mum's hands shaking?",
+   "options": [
+    "She was emotional about Gran.",
+    "The tin was heavy.",
+    "She was cold.",
+    "She was afraid of the tin."
+   ],
+   "answer": 1,
+   "explain": "Gran had just died, so Mum was upset.",
+   "passage": "Gran's kitchen always smelled of cinnamon. On the shelf above the stove sat a battered tin, its lid dented from years of use. Nobody was allowed to touch it. When Gran passed away, Mum lifted the lid with shaking hands. Inside, instead of biscuits, were hundreds of folded notes: every birthday card and drawing we had ever given her."
+  },
+  {
+   "id": "en4-reading-c14",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does the tin's contents reveal about Gran?",
+   "options": [
+    "She treasured her family's cards and drawings.",
+    "She loved biscuits.",
+    "She was messy.",
+    "She did not like visitors."
+   ],
+   "answer": 1,
+   "explain": "She kept every card and drawing.",
+   "passage": "Gran's kitchen always smelled of cinnamon. On the shelf above the stove sat a battered tin, its lid dented from years of use. Nobody was allowed to touch it. When Gran passed away, Mum lifted the lid with shaking hands. Inside, instead of biscuits, were hundreds of folded notes: every birthday card and drawing we had ever given her."
+  },
+  {
+   "id": "en4-reading-c15",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why does the writer say \"instead of biscuits\"?",
+   "options": [
+    "Readers might expect a tin to hold biscuits.",
+    "Gran had eaten them all.",
+    "Biscuits are not allowed.",
+    "The tin was empty."
+   ],
+   "answer": 1,
+   "explain": "It creates surprise by going against what we expect.",
+   "passage": "Gran's kitchen always smelled of cinnamon. On the shelf above the stove sat a battered tin, its lid dented from years of use. Nobody was allowed to touch it. When Gran passed away, Mum lifted the lid with shaking hands. Inside, instead of biscuits, were hundreds of folded notes: every birthday card and drawing we had ever given her."
+  },
+  {
+   "id": "en4-reading-c16",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"battered\" tell us about the tin?",
+   "options": [
+    "It was old and well used.",
+    "It was covered in batter.",
+    "It was brand new.",
+    "It was very shiny."
+   ],
+   "answer": 1,
+   "explain": "Battered and dented show long use.",
+   "passage": "Gran's kitchen always smelled of cinnamon. On the shelf above the stove sat a battered tin, its lid dented from years of use. Nobody was allowed to touch it. When Gran passed away, Mum lifted the lid with shaking hands. Inside, instead of biscuits, were hundreds of folded notes: every birthday card and drawing we had ever given her."
+  },
+  {
+   "id": "en4-reading-c17",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does the writer suggest in the last sentence?",
+   "options": [
+    "The amount of homework matters most.",
+    "Homework should be banned.",
+    "Kids need more homework.",
+    "Parents should do the homework."
+   ],
+   "answer": 1,
+   "explain": "The writer says the question is \"how much\".",
+   "passage": "Some people think children should not have homework in primary school. They argue that kids need time to play, rest and be with family. Others believe a little homework builds good habits and helps parents see what their children are learning. Perhaps the answer is not whether to set homework, but how much."
+  },
+  {
+   "id": "en4-reading-c18",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which reason is given AGAINST homework?",
+   "options": [
+    "Kids need time to play and rest.",
+    "It builds good habits.",
+    "Parents see what is learned.",
+    "It helps with tests."
+   ],
+   "answer": 1,
+   "explain": "Supporters of no homework say kids need time to play.",
+   "passage": "Some people think children should not have homework in primary school. They argue that kids need time to play, rest and be with family. Others believe a little homework builds good habits and helps parents see what their children are learning. Perhaps the answer is not whether to set homework, but how much."
+  },
+  {
+   "id": "en4-reading-c19",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "How does the writer present the topic?",
+   "options": [
+    "by giving both sides fairly",
+    "by attacking teachers",
+    "with a funny story",
+    "by listing rules"
+   ],
+   "answer": 1,
+   "explain": "Both views are explained before a suggestion.",
+   "passage": "Some people think children should not have homework in primary school. They argue that kids need time to play, rest and be with family. Others believe a little homework builds good habits and helps parents see what their children are learning. Perhaps the answer is not whether to set homework, but how much."
+  },
+  {
+   "id": "en4-reading-c20",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is a \"squall\"?",
+   "options": [
+    "a sudden, short storm",
+    "a type of boat",
+    "a large fish",
+    "a calm sea"
+   ],
+   "answer": 1,
+   "explain": "The storm began suddenly and passed quickly.",
+   "passage": "Wind whipped the sails as the little boat climbed each grey wave. Ivy gripped the tiller, her knuckles white. \"Hold her steady!\" her uncle shouted over the roar. Then, as suddenly as it had begun, the squall passed. The sea flattened, the sun broke through, and Ivy realised she had been holding her breath."
+  },
+  {
+   "id": "en4-reading-c21",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"her knuckles white\" show?",
+   "options": [
+    "She was gripping tightly in fear.",
+    "She was cold.",
+    "She had paint on her hands.",
+    "She was relaxed."
+   ],
+   "answer": 1,
+   "explain": "Gripping hard makes knuckles go white.",
+   "passage": "Wind whipped the sails as the little boat climbed each grey wave. Ivy gripped the tiller, her knuckles white. \"Hold her steady!\" her uncle shouted over the roar. Then, as suddenly as it had begun, the squall passed. The sea flattened, the sun broke through, and Ivy realised she had been holding her breath."
+  },
+  {
+   "id": "en4-reading-c22",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "How does the mood change in the passage?",
+   "options": [
+    "from tense to calm",
+    "from calm to tense",
+    "from happy to sad",
+    "it stays the same"
+   ],
+   "answer": 1,
+   "explain": "The storm is tense, then the sea flattens and the sun comes out.",
+   "passage": "Wind whipped the sails as the little boat climbed each grey wave. Ivy gripped the tiller, her knuckles white. \"Hold her steady!\" her uncle shouted over the roar. Then, as suddenly as it had begun, the squall passed. The sea flattened, the sun broke through, and Ivy realised she had been holding her breath."
+  },
+  {
+   "id": "en4-reading-c23",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why had Ivy been holding her breath?",
+   "options": [
+    "She had been so tense during the storm.",
+    "She was swimming.",
+    "She was hiding.",
+    "She was playing a game."
+   ],
+   "answer": 1,
+   "explain": "People often hold their breath when anxious.",
+   "passage": "Wind whipped the sails as the little boat climbed each grey wave. Ivy gripped the tiller, her knuckles white. \"Hold her steady!\" her uncle shouted over the roar. Then, as suddenly as it had begun, the squall passed. The sea flattened, the sun broke through, and Ivy realised she had been holding her breath."
+  }
+ ]
+}

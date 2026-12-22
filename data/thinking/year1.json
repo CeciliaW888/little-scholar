@@ -1,0 +1,2005 @@
+{
+ "year": 1,
+ "units": [
+  {
+   "id": "patterns",
+   "name": "Patterns"
+  },
+  {
+   "id": "codes",
+   "name": "Codes"
+  },
+  {
+   "id": "logic",
+   "name": "Logic"
+  },
+  {
+   "id": "arguments",
+   "name": "Arguments"
+  },
+  {
+   "id": "analogies",
+   "name": "Analogies"
+  },
+  {
+   "id": "problems",
+   "name": "Problems"
+  }
+ ],
+ "questions": [
+  {
+   "id": "ts1-patterns-gn01",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n3, 6, 9, 12, ?",
+   "options": [
+    "15",
+    "16",
+    "14",
+    "18"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 3 each time. So the next number is 15."
+  },
+  {
+   "id": "ts1-patterns-gn02",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "Which letter comes next?\nF, H, J, L, ?",
+   "options": [
+    "N",
+    "O",
+    "M",
+    "P"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move forward 2 letters each time. So the next letter is N."
+  },
+  {
+   "id": "ts1-patterns-gn03",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n19, 24, 29, 34, ?",
+   "options": [
+    "39",
+    "40",
+    "38",
+    "44"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 5 each time. So the next number is 39."
+  },
+  {
+   "id": "ts1-patterns-gn04",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n20, 23, 26, 29, ?",
+   "options": [
+    "32",
+    "33",
+    "31",
+    "35"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 3 each time. So the next number is 32."
+  },
+  {
+   "id": "ts1-patterns-gn05",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n16, 18, 20, 22, ?",
+   "options": [
+    "24",
+    "25",
+    "23",
+    "26"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 2 each time. So the next number is 24."
+  },
+  {
+   "id": "ts1-patterns-gn06",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "Which letter comes next?\nQ, R, S, T, ?",
+   "options": [
+    "U",
+    "V",
+    "T",
+    "W"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move forward 1 letter each time. So the next letter is U."
+  },
+  {
+   "id": "ts1-patterns-gn07",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "Which letter comes next?\nA, B, C, D, ?",
+   "options": [
+    "E",
+    "F",
+    "D",
+    "G"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move forward 1 letter each time. So the next letter is E."
+  },
+  {
+   "id": "ts1-patterns-gn08",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "Which letter comes next?\nU, V, W, X, ?",
+   "options": [
+    "Y",
+    "Z",
+    "X",
+    "A"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move forward 1 letter each time. So the next letter is Y."
+  },
+  {
+   "id": "ts1-patterns-gn09",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n4, 7, 10, 13, ?",
+   "options": [
+    "16",
+    "17",
+    "15",
+    "19"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 3 each time. So the next number is 16."
+  },
+  {
+   "id": "ts1-patterns-gn10",
+   "unit": "patterns",
+   "difficulty": 1,
+   "stem": "What number comes next?\n19, 29, 39, 49, ?",
+   "options": [
+    "59",
+    "60",
+    "58",
+    "69"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 10 each time. So the next number is 59."
+  },
+  {
+   "id": "ts1-patterns-gm01",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n6, 8, 6, 8, ?",
+   "options": [
+    "6",
+    "7",
+    "5",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 2, then take away 2, over and over. So the next number is 6."
+  },
+  {
+   "id": "ts1-patterns-gm02",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n2, 4, 3, 5, ?",
+   "options": [
+    "4",
+    "5",
+    "3",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 2, then take away 1, over and over. So the next number is 4."
+  },
+  {
+   "id": "ts1-patterns-gm03",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "Which letter comes next?\nI, G, E, C, ?",
+   "options": [
+    "A",
+    "B",
+    "Z",
+    "C"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move back 2 letters each time. So the next letter is A."
+  },
+  {
+   "id": "ts1-patterns-gm04",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n9, 12, 11, 14, ?",
+   "options": [
+    "13",
+    "14",
+    "12",
+    "17"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 3, then take away 1, over and over. So the next number is 13."
+  },
+  {
+   "id": "ts1-patterns-gm05",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "Which letter comes next?\nJ, H, F, D, ?",
+   "options": [
+    "B",
+    "C",
+    "A",
+    "D"
+   ],
+   "answer": 1,
+   "explain": "The rule is: move back 2 letters each time. So the next letter is B."
+  },
+  {
+   "id": "ts1-patterns-gm06",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n2, 7, 6, 11, ?",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 5, then take away 1, over and over. So the next number is 10."
+  },
+  {
+   "id": "ts1-patterns-gm07",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n37, 34, 31, 28, ?",
+   "options": [
+    "25",
+    "26",
+    "24",
+    "22"
+   ],
+   "answer": 1,
+   "explain": "The rule is: take away 3 each time. So the next number is 25."
+  },
+  {
+   "id": "ts1-patterns-gm08",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n45, 40, 35, 30, ?",
+   "options": [
+    "25",
+    "26",
+    "24",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "The rule is: take away 5 each time. So the next number is 25."
+  },
+  {
+   "id": "ts1-patterns-gm09",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n3, 5, 2, 4, ?",
+   "options": [
+    "1",
+    "2",
+    "0",
+    "6"
+   ],
+   "answer": 1,
+   "explain": "The rule is: add 2, then take away 3, over and over. So the next number is 1."
+  },
+  {
+   "id": "ts1-patterns-gm10",
+   "unit": "patterns",
+   "difficulty": 2,
+   "stem": "What number comes next?\n56, 50, 44, 38, ?",
+   "options": [
+    "32",
+    "33",
+    "31",
+    "26"
+   ],
+   "answer": 1,
+   "explain": "The rule is: take away 6 each time. So the next number is 32."
+  },
+  {
+   "id": "ts1-patterns-gc01",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n1, 2, 3, 5, ?",
+   "options": [
+    "8",
+    "9",
+    "7",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "The rule is: each number is the two before it added together. So the next number is 8."
+  },
+  {
+   "id": "ts1-patterns-gc02",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n8, 9, 11, 14, ?",
+   "options": [
+    "18",
+    "19",
+    "17",
+    "22"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 1, 2, 3, 4. So the next number is 18."
+  },
+  {
+   "id": "ts1-patterns-gc03",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "Which letter comes next?\nI, J, L, O, ?",
+   "options": [
+    "S",
+    "T",
+    "R",
+    "U"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 1, 2, 3, then 4 letters. So the next letter is S."
+  },
+  {
+   "id": "ts1-patterns-gc04",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n2, 4, 8, 14, ?",
+   "options": [
+    "22",
+    "23",
+    "21",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 2, 4, 6, 8. So the next number is 22."
+  },
+  {
+   "id": "ts1-patterns-gc05",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "Which letter comes next?\nF, G, I, L, ?",
+   "options": [
+    "P",
+    "Q",
+    "O",
+    "R"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 1, 2, 3, then 4 letters. So the next letter is P."
+  },
+  {
+   "id": "ts1-patterns-gc06",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "Which letter comes next?\nA, B, D, G, ?",
+   "options": [
+    "K",
+    "L",
+    "J",
+    "M"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 1, 2, 3, then 4 letters. So the next letter is K."
+  },
+  {
+   "id": "ts1-patterns-gc07",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "Which letter comes next?\nE, F, H, K, ?",
+   "options": [
+    "O",
+    "P",
+    "N",
+    "Q"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 1, 2, 3, then 4 letters. So the next letter is O."
+  },
+  {
+   "id": "ts1-patterns-gc08",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n4, 4, 8, 12, ?",
+   "options": [
+    "20",
+    "21",
+    "19",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "The rule is: each number is the two before it added together. So the next number is 20."
+  },
+  {
+   "id": "ts1-patterns-gc09",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n2, 3, 5, 8, ?",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "16"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 1, 2, 3, 4. So the next number is 12."
+  },
+  {
+   "id": "ts1-patterns-gc10",
+   "unit": "patterns",
+   "difficulty": 3,
+   "stem": "What number comes next?\n9, 11, 15, 21, ?",
+   "options": [
+    "29",
+    "30",
+    "28",
+    "27"
+   ],
+   "answer": 1,
+   "explain": "The rule is: the jumps grow: 2, 4, 6, 8. So the next number is 29."
+  },
+  {
+   "id": "ts1-codes-gn01",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a code, every letter is moved 1 place forward in the alphabet (A becomes B).\nWhat word is EFTL?",
+   "options": [
+    "DESK",
+    "BELL",
+    "SHIP",
+    "FGUM"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of EFTL back 1: it spells DESK."
+  },
+  {
+   "id": "ts1-codes-gn02",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a secret code, KITE is written as LJUF.\nHow is MILK written in the same code?",
+   "options": [
+    "NJML",
+    "OKNM",
+    "LMJN",
+    "MNKO"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward one place in the alphabet. So MILK becomes NJML."
+  },
+  {
+   "id": "ts1-codes-gn03",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a secret code, KITE is written as LJUF.\nHow is BIRD written in the same code?",
+   "options": [
+    "CJSE",
+    "DKTF",
+    "ESJC",
+    "FTKD"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward one place in the alphabet. So BIRD becomes CJSE."
+  },
+  {
+   "id": "ts1-codes-gn04",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a secret code, SUN is written as TVO.\nHow is BOAT written in the same code?",
+   "options": [
+    "CPBU",
+    "DQCV",
+    "UBPC",
+    "VCQD"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward one place in the alphabet. So BOAT becomes CPBU."
+  },
+  {
+   "id": "ts1-codes-gn05",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a secret code, TREE is written as USFF.\nHow is KITE written in the same code?",
+   "options": [
+    "LJUF",
+    "MKVG",
+    "FUJL",
+    "GVKM"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward one place in the alphabet. So KITE becomes LJUF."
+  },
+  {
+   "id": "ts1-codes-gn06",
+   "unit": "codes",
+   "difficulty": 1,
+   "stem": "In a code, every letter is moved 1 place forward in the alphabet (A becomes B).\nWhat word is TVO?",
+   "options": [
+    "SUN",
+    "HAT",
+    "CAT",
+    "UWP"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of TVO back 1: it spells SUN."
+  },
+  {
+   "id": "ts1-codes-gm01",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a secret code, TREE is written as SQDD.\nHow is FROG written in the same code?",
+   "options": [
+    "EQNF",
+    "FROG",
+    "DPME",
+    "FNQE"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves back one place in the alphabet. So FROG becomes EQNF."
+  },
+  {
+   "id": "ts1-codes-gm02",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a secret code, FISH is written as HKUJ.\nHow is FROG written in the same code?",
+   "options": [
+    "HTQI",
+    "IURJ",
+    "GSPH",
+    "IQTH"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward two places in the alphabet. So FROG becomes HTQI."
+  },
+  {
+   "id": "ts1-codes-gm03",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a code, every letter is moved 3 places forward in the alphabet (A becomes D).\nWhat word is ODPS?",
+   "options": [
+    "LAMP",
+    "RAIN",
+    "MILK",
+    "MBNQ"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of ODPS back 3: it spells LAMP."
+  },
+  {
+   "id": "ts1-codes-gm04",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a secret code, CAT is written as BZS.\nHow is COLD written in the same code?",
+   "options": [
+    "BNKC",
+    "COLD",
+    "AMJB",
+    "CKNB"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves back one place in the alphabet. So COLD becomes BNKC."
+  },
+  {
+   "id": "ts1-codes-gm05",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a code, every letter is moved 2 places forward in the alphabet (A becomes C).\nWhat word is JCV?",
+   "options": [
+    "HAT",
+    "CAT",
+    "DOG",
+    "IBU"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of JCV back 2: it spells HAT."
+  },
+  {
+   "id": "ts1-codes-gm06",
+   "unit": "codes",
+   "difficulty": 2,
+   "stem": "In a secret code, COLD is written as EQNF.\nHow is RAIN written in the same code?",
+   "options": [
+    "TCKP",
+    "UDLQ",
+    "SBJO",
+    "PKCT"
+   ],
+   "answer": 1,
+   "explain": "In this code each letter moves forward two places in the alphabet. So RAIN becomes TCKP."
+  },
+  {
+   "id": "ts1-codes-gc01",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a code, every letter is moved 2 places forward in the alphabet (A becomes C).\nWhat word is VTGG?",
+   "options": [
+    "TREE",
+    "MILK",
+    "ROAD",
+    "USFF"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of VTGG back 2: it spells TREE."
+  },
+  {
+   "id": "ts1-codes-gc02",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a code, every letter is moved 3 places forward in the alphabet (A becomes D).\nWhat word is UDLQ?",
+   "options": [
+    "RAIN",
+    "BELL",
+    "COLD",
+    "SBJO"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of UDLQ back 3: it spells RAIN."
+  },
+  {
+   "id": "ts1-codes-gc03",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a secret code, MILK is written as MNKO.\nHow is SHIP written in the same code?",
+   "options": [
+    "RKJU",
+    "VKLS",
+    "TIJQ",
+    "UJKR"
+   ],
+   "answer": 1,
+   "explain": "In this code the word is written backwards and then each letter moves forward two places. So SHIP becomes RKJU."
+  },
+  {
+   "id": "ts1-codes-gc04",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a secret code, CAT is written as UBD.\nHow is KITE written in the same code?",
+   "options": [
+    "FUJL",
+    "MKVG",
+    "LJUF",
+    "GVKM"
+   ],
+   "answer": 1,
+   "explain": "In this code the word is written backwards and then each letter moves forward one place. So KITE becomes FUJL."
+  },
+  {
+   "id": "ts1-codes-gc05",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a code, every letter is moved 2 places forward in the alphabet (A becomes C).\nWhat word is HKUJ?",
+   "options": [
+    "FISH",
+    "COLD",
+    "BELL",
+    "GJTI"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of HKUJ back 2: it spells FISH."
+  },
+  {
+   "id": "ts1-codes-gc06",
+   "unit": "codes",
+   "difficulty": 3,
+   "stem": "In a code, every letter is moved 2 places forward in the alphabet (A becomes C).\nWhat word is FQI?",
+   "options": [
+    "DOG",
+    "SUN",
+    "CAT",
+    "EPH"
+   ],
+   "answer": 1,
+   "explain": "Move each letter of FQI back 2: it spells DOG."
+  },
+  {
+   "id": "ts1-logic-n01",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "There are 3 balls: red, blue and green. The red ball is not first. The blue ball is first. Which ball is in the middle if green is last?",
+   "options": [
+    "red",
+    "blue",
+    "green",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "Blue is first, green is last, so red is in the middle."
+  },
+  {
+   "id": "ts1-logic-n02",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "I am a number between 4 and 7. I am an even number. What number am I?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "Between 4 and 7 are 5 and 6. Only 6 is even."
+  },
+  {
+   "id": "ts1-logic-m03",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Mia, Sam and Lee each have one pet: a cat, a dog or a fish. Mia has the dog. Sam does not have the fish. Who has the fish?",
+   "options": [
+    "Lee",
+    "Mia",
+    "Sam",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "Mia has the dog, Sam cannot have the fish, so Lee does."
+  },
+  {
+   "id": "ts1-logic-m04",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "I am an animal. I have a pouch. I hop. I am not a wallaby. I am the biggest. What am I?",
+   "options": [
+    "a red kangaroo",
+    "a koala",
+    "a wombat",
+    "an emu"
+   ],
+   "answer": 1,
+   "explain": "Red kangaroos are the biggest hopping animals with pouches."
+  },
+  {
+   "id": "ts1-logic-c05",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Tom is taller than Ann. Ann is taller than Kim. Is Tom taller than Kim?",
+   "options": [
+    "yes",
+    "no",
+    "They are the same height",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "Tom is taller than Ann, who is taller than Kim."
+  },
+  {
+   "id": "ts1-logic-c06",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Ella, Ben and Kai sit in a row. Ella sits on the left. Ben is not next to Ella. Who sits in the middle?",
+   "options": [
+    "Kai",
+    "Ella",
+    "Ben",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "Ben must be on the right, away from Ella, so Kai is in the middle."
+  },
+  {
+   "id": "ts1-logic-gn01",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Ava is faster than Priya. Priya is faster than Sam.\nWho is the fastest?",
+   "options": [
+    "Ava",
+    "Priya",
+    "Sam",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Ava, Priya, Sam. So the answer is Ava."
+  },
+  {
+   "id": "ts1-logic-gn02",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Noah is faster than Priya. Priya is faster than Sam.\nWho is in the middle?",
+   "options": [
+    "Priya",
+    "Noah",
+    "Sam",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Noah, Priya, Sam. So the answer is Priya."
+  },
+  {
+   "id": "ts1-logic-gn03",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Omar is faster than Noah. Aisha is faster than Omar.\nWho is the fastest?",
+   "options": [
+    "Aisha",
+    "Omar",
+    "Noah",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Aisha, Omar, Noah. So the answer is Aisha."
+  },
+  {
+   "id": "ts1-logic-gn04",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Noah is faster than Ben. Ben is faster than Jack.\nWho is in the middle?",
+   "options": [
+    "Ben",
+    "Noah",
+    "Jack",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Noah, Ben, Jack. So the answer is Ben."
+  },
+  {
+   "id": "ts1-logic-gn05",
+   "unit": "logic",
+   "difficulty": 1,
+   "stem": "Jack is faster than Ella. Sam is faster than Jack.\nWho is the slowest?",
+   "options": [
+    "Ella",
+    "Jack",
+    "Sam",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Sam, Jack, Ella. So the answer is Ella."
+  },
+  {
+   "id": "ts1-logic-gm01",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Tom is faster than Ben. Kai is faster than Tom. Priya is faster than Kai.\nWho is the second fastest?",
+   "options": [
+    "Kai",
+    "Priya",
+    "Ben",
+    "Tom"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Priya, Kai, Tom, Ben. So the answer is Kai."
+  },
+  {
+   "id": "ts1-logic-gm02",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Priya is taller than Ella. Aisha is taller than Priya. Ruby is taller than Aisha.\nWho is the tallest?",
+   "options": [
+    "Ruby",
+    "Aisha",
+    "Priya",
+    "Ella"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Ruby, Aisha, Priya, Ella. So the answer is Ruby."
+  },
+  {
+   "id": "ts1-logic-gm03",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Leo is taller than Aisha. Zoe is taller than Ava. Aisha is taller than Zoe.\nWho is the second tallest?",
+   "options": [
+    "Aisha",
+    "Ava",
+    "Zoe",
+    "Leo"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Leo, Aisha, Zoe, Ava. So the answer is Aisha."
+  },
+  {
+   "id": "ts1-logic-gm04",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Ben is taller than Ella. Priya is taller than Ben. Kai is taller than Priya.\nWho is the shortest?",
+   "options": [
+    "Ella",
+    "Priya",
+    "Kai",
+    "Ben"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Kai, Priya, Ben, Ella. So the answer is Ella."
+  },
+  {
+   "id": "ts1-logic-gm05",
+   "unit": "logic",
+   "difficulty": 2,
+   "stem": "Lily is faster than Jack. Noah is faster than Tom. Jack is faster than Noah.\nWho is the fastest?",
+   "options": [
+    "Lily",
+    "Noah",
+    "Tom",
+    "Jack"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Lily, Jack, Noah, Tom. So the answer is Lily."
+  },
+  {
+   "id": "ts1-logic-gc01",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Ruby is faster than Sam. Priya is faster than Ruby. Sam is faster than Aisha. Sam is faster than Noah. Aisha is faster than Noah.\nWho is in the middle?",
+   "options": [
+    "Sam",
+    "Priya",
+    "Aisha",
+    "Ruby"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Priya, Ruby, Sam, Aisha, Noah. So the answer is Sam."
+  },
+  {
+   "id": "ts1-logic-gc02",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Tom is taller than Zoe. Zoe is taller than Noah. Noah is taller than Ruby. Noah is taller than Aisha. Ruby is taller than Aisha.\nWho is the shortest?",
+   "options": [
+    "Aisha",
+    "Zoe",
+    "Ruby",
+    "Noah"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Tom, Zoe, Noah, Ruby, Aisha. So the answer is Aisha."
+  },
+  {
+   "id": "ts1-logic-gc03",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Ava is older than Omar. Tom is older than Noah. Ava is older than Tom. Omar is older than Tom. Noah is older than Aisha.\nWho is the oldest?",
+   "options": [
+    "Ava",
+    "Omar",
+    "Noah",
+    "Aisha"
+   ],
+   "answer": 1,
+   "explain": "In order from oldest to youngest: Ava, Omar, Tom, Noah, Aisha. So the answer is Ava."
+  },
+  {
+   "id": "ts1-logic-gc04",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Ava is taller than Tom. Jack is taller than Tom. Priya is taller than Zoe. Tom is taller than Priya. Ava is taller than Jack.\nWho is the shortest?",
+   "options": [
+    "Zoe",
+    "Tom",
+    "Priya",
+    "Ava"
+   ],
+   "answer": 1,
+   "explain": "In order from tallest to shortest: Ava, Jack, Tom, Priya, Zoe. So the answer is Zoe."
+  },
+  {
+   "id": "ts1-logic-gc05",
+   "unit": "logic",
+   "difficulty": 3,
+   "stem": "Kai is faster than Sam. Omar is faster than Kai. Mia is faster than Omar. Mia is faster than Kai. Sam is faster than Tom.\nWho is the slowest?",
+   "options": [
+    "Tom",
+    "Omar",
+    "Mia",
+    "Kai"
+   ],
+   "answer": 1,
+   "explain": "In order from fastest to slowest: Mia, Omar, Kai, Sam, Tom. So the answer is Tom."
+  },
+  {
+   "id": "ts1-arguments-n01",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "Mum says: \"If it rains, we will stay inside.\" It is raining. What will happen?",
+   "options": [
+    "They will stay inside.",
+    "They will go to the beach.",
+    "They will play outside.",
+    "They will buy an umbrella."
+   ],
+   "answer": 1,
+   "explain": "Mum's rule says rain means staying inside."
+  },
+  {
+   "id": "ts1-arguments-n02",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "All the cats in the house are black. Tiger is a cat in the house. What colour is Tiger?",
+   "options": [
+    "black",
+    "white",
+    "orange",
+    "You cannot tell"
+   ],
+   "answer": 1,
+   "explain": "Every cat in the house is black, so Tiger is black."
+  },
+  {
+   "id": "ts1-arguments-n03",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "Sam says: \"I need my hat because it is sunny.\" Why does Sam need a hat?",
+   "options": [
+    "It is sunny.",
+    "It is raining.",
+    "It is his birthday.",
+    "He is cold."
+   ],
+   "answer": 1,
+   "explain": "Sam gives the reason: it is sunny."
+  },
+  {
+   "id": "ts1-arguments-n04",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "The shop is closed on Sundays. Today is Sunday. Which is true?",
+   "options": [
+    "The shop is closed today.",
+    "The shop is open today.",
+    "The shop is closed every day.",
+    "The shop is new."
+   ],
+   "answer": 1,
+   "explain": "The shop is always closed on Sundays."
+  },
+  {
+   "id": "ts1-arguments-n05",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "Only children with a ticket can go on the ride. Ava has no ticket. Which is true?",
+   "options": [
+    "Ava cannot go on the ride.",
+    "Ava can go on the ride.",
+    "Ava is too short.",
+    "Ava does not like rides."
+   ],
+   "answer": 1,
+   "explain": "Without a ticket, Ava cannot go."
+  },
+  {
+   "id": "ts1-arguments-n06",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "Every bird in the picture has wings. A robin is in the picture. Which must be true?",
+   "options": [
+    "The robin has wings.",
+    "The robin can talk.",
+    "The robin is red.",
+    "The robin is asleep."
+   ],
+   "answer": 1,
+   "explain": "All the birds in the picture have wings."
+  },
+  {
+   "id": "ts1-arguments-n07",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "Leo says: \"I will eat my apple at lunch.\" It is now lunch. What should Leo do?",
+   "options": [
+    "eat his apple",
+    "go home",
+    "eat his apple tomorrow",
+    "throw his apple away"
+   ],
+   "answer": 1,
+   "explain": "Leo planned to eat it at lunch."
+  },
+  {
+   "id": "ts1-arguments-n08",
+   "unit": "arguments",
+   "difficulty": 1,
+   "stem": "The plant got no water for weeks. It drooped. What is the best reason it drooped?",
+   "options": [
+    "It had no water.",
+    "It was too happy.",
+    "It was painted.",
+    "It was too cold to grow flowers."
+   ],
+   "answer": 1,
+   "explain": "Plants droop without water."
+  },
+  {
+   "id": "ts1-arguments-m09",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Ben says: \"All my toys are in the box.\" Ben's teddy is a toy. Which must be true?",
+   "options": [
+    "The teddy is in the box.",
+    "The teddy is on the bed.",
+    "The teddy is new.",
+    "The box is red."
+   ],
+   "answer": 1,
+   "explain": "If all his toys are in the box, the teddy is too."
+  },
+  {
+   "id": "ts1-arguments-m10",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Mia always wears a raincoat when it rains. Mia is wearing a raincoat. Which might be true?",
+   "options": [
+    "It might be raining.",
+    "It must be sunny.",
+    "It must be night.",
+    "Mia has no raincoat."
+   ],
+   "answer": 1,
+   "explain": "She wears it when it rains, but she might wear it at other times too."
+  },
+  {
+   "id": "ts1-arguments-m11",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Zoe says: \"Dogs are the best pets because they can fetch.\" Which reason would best support Zoe?",
+   "options": [
+    "Dogs can learn many tricks.",
+    "Cats sleep a lot.",
+    "Fish are quiet.",
+    "Some dogs are brown."
+   ],
+   "answer": 1,
+   "explain": "More things dogs can do supports her idea."
+  },
+  {
+   "id": "ts1-arguments-m12",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "The teacher says: \"If you finish your work, you can read a book.\" Kai finished his work. What can Kai do?",
+   "options": [
+    "read a book",
+    "go home",
+    "play outside",
+    "have lunch"
+   ],
+   "answer": 1,
+   "explain": "Finishing work means he can read."
+  },
+  {
+   "id": "ts1-arguments-m13",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Tom: \"The lights are off, so nobody is home.\" Which fact shows Tom could be wrong?",
+   "options": [
+    "Grandpa is asleep inside with the lights off.",
+    "The car is in the garage and the lights are on.",
+    "The door is red.",
+    "It is daytime and very sunny."
+   ],
+   "answer": 1,
+   "explain": "Someone could be home with the lights off."
+  },
+  {
+   "id": "ts1-arguments-m14",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "All the red apples are sweet. This apple is sweet. Which is true?",
+   "options": [
+    "It might be red, but we cannot be sure.",
+    "It must be red.",
+    "It must be green.",
+    "It cannot be red."
+   ],
+   "answer": 1,
+   "explain": "Other apples can be sweet too, so we cannot be sure."
+  },
+  {
+   "id": "ts1-arguments-m15",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Ruby wants to prove that her plant grows faster in the sun. What should she do?",
+   "options": [
+    "put one plant in the sun and one in the shade",
+    "give it lots of water",
+    "paint the pot",
+    "plant it at night"
+   ],
+   "answer": 1,
+   "explain": "Comparing sun and shade tests her idea."
+  },
+  {
+   "id": "ts1-arguments-m16",
+   "unit": "arguments",
+   "difficulty": 2,
+   "stem": "Jack says the pool will be cold because it is winter. Which fact makes Jack's idea stronger?",
+   "options": [
+    "The pool is outdoors with no heater.",
+    "The pool is heated.",
+    "The pool is blue.",
+    "The pool has a slide."
+   ],
+   "answer": 1,
+   "explain": "An unheated outdoor pool is cold in winter."
+  },
+  {
+   "id": "ts1-arguments-c17",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Anna: \"All the children who play soccer have boots. Sam has boots, so Sam plays soccer.\" Is Anna right?",
+   "options": [
+    "No, other children may have boots too.",
+    "Yes, Sam must play soccer.",
+    "Yes, boots are for soccer only.",
+    "No, Sam has no boots."
+   ],
+   "answer": 1,
+   "explain": "Having boots does not prove Sam plays soccer."
+  },
+  {
+   "id": "ts1-arguments-c18",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Mum: \"If you eat your veggies, you get dessert.\" Lily got dessert. Which must be true?",
+   "options": [
+    "We cannot be sure she ate her veggies.",
+    "Lily did not eat her veggies.",
+    "Lily ate no dinner.",
+    "Mum forgot the rule."
+   ],
+   "answer": 1,
+   "explain": "Mum did not say veggies are the only way to get dessert."
+  },
+  {
+   "id": "ts1-arguments-c19",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Which statement would show that \"all swans are white\" is wrong?",
+   "options": [
+    "A black swan is seen in Perth.",
+    "A white swan is seen in a lake.",
+    "Swans can swim.",
+    "Ducks are white too."
+   ],
+   "answer": 1,
+   "explain": "One black swan proves not all swans are white."
+  },
+  {
+   "id": "ts1-arguments-c20",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Noah: \"I won the race because I wore my lucky socks.\" Which is the best reason to doubt Noah?",
+   "options": [
+    "He also trained every day.",
+    "His socks are green.",
+    "The race was on Monday.",
+    "He likes socks."
+   ],
+   "answer": 1,
+   "explain": "He might have won because of training, not socks."
+  },
+  {
+   "id": "ts1-arguments-c21",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "At the party, everyone who had cake also had juice. Ella had juice. Which is true?",
+   "options": [
+    "Ella may or may not have had cake.",
+    "Ella had cake.",
+    "Ella had no cake.",
+    "Ella had no juice."
+   ],
+   "answer": 1,
+   "explain": "People without cake might have had juice too."
+  },
+  {
+   "id": "ts1-arguments-c22",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Kai: \"My dog barks at every stranger.\" The dog did not bark at the man at the door. Which is most likely?",
+   "options": [
+    "The man is not a stranger to the dog.",
+    "The dog is asleep forever.",
+    "The man is a stranger.",
+    "Kai has no dog."
+   ],
+   "answer": 1,
+   "explain": "If the dog barks at all strangers, the man is probably known."
+  },
+  {
+   "id": "ts1-arguments-c23",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "Two friends argue. Ava: \"It is cold, so we should wear jumpers.\" Ben: \"It is cold, so we should eat ice cream.\" Who gives the better reason?",
+   "options": [
+    "Ava",
+    "Ben",
+    "Both",
+    "Neither"
+   ],
+   "answer": 1,
+   "explain": "Jumpers keep you warm when it is cold."
+  },
+  {
+   "id": "ts1-arguments-c24",
+   "unit": "arguments",
+   "difficulty": 3,
+   "stem": "A sign says: \"Only Year 1 students may use this playground.\" Mia uses the playground. If everyone follows the sign, which must be true?",
+   "options": [
+    "Mia is in Year 1.",
+    "Mia is in Year 2.",
+    "Mia is a teacher.",
+    "Mia is in Year 6."
+   ],
+   "answer": 1,
+   "explain": "Only Year 1 students use it."
+  },
+  {
+   "id": "ts1-analogies-n01",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Bird is to nest as dog is to ...",
+   "options": [
+    "kennel",
+    "bone",
+    "tail",
+    "bark"
+   ],
+   "answer": 1,
+   "explain": "A bird lives in a nest; a dog lives in a kennel."
+  },
+  {
+   "id": "ts1-analogies-n02",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Hot is to cold as day is to ...",
+   "options": [
+    "night",
+    "sun",
+    "morning",
+    "light"
+   ],
+   "answer": 1,
+   "explain": "Hot and cold are opposites; so are day and night."
+  },
+  {
+   "id": "ts1-analogies-n03",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Cow is to calf as sheep is to ...",
+   "options": [
+    "lamb",
+    "kid",
+    "foal",
+    "wool"
+   ],
+   "answer": 1,
+   "explain": "A baby cow is a calf; a baby sheep is a lamb."
+  },
+  {
+   "id": "ts1-analogies-n04",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Hand is to glove as foot is to ...",
+   "options": [
+    "sock",
+    "leg",
+    "toe",
+    "hat"
+   ],
+   "answer": 1,
+   "explain": "A glove goes on a hand; a sock goes on a foot."
+  },
+  {
+   "id": "ts1-analogies-n05",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Which word does not belong: car, bus, train, apple?",
+   "options": [
+    "apple",
+    "car",
+    "bus",
+    "train"
+   ],
+   "answer": 1,
+   "explain": "An apple is food. The others are transport."
+  },
+  {
+   "id": "ts1-analogies-n06",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Which word does not belong: one, two, blue, four?",
+   "options": [
+    "blue",
+    "one",
+    "two",
+    "four"
+   ],
+   "answer": 1,
+   "explain": "Blue is a colour. The others are numbers."
+  },
+  {
+   "id": "ts1-analogies-n07",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Up is to down as in is to ...",
+   "options": [
+    "out",
+    "on",
+    "under",
+    "over"
+   ],
+   "answer": 1,
+   "explain": "Up/down and in/out are opposites."
+  },
+  {
+   "id": "ts1-analogies-n08",
+   "unit": "analogies",
+   "difficulty": 1,
+   "stem": "Fish is to swim as bird is to ...",
+   "options": [
+    "fly",
+    "feather",
+    "nest",
+    "egg"
+   ],
+   "answer": 1,
+   "explain": "Fish swim; birds fly."
+  },
+  {
+   "id": "ts1-analogies-m09",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Eye is to see as ear is to ...",
+   "options": [
+    "hear",
+    "smell",
+    "taste",
+    "sound"
+   ],
+   "answer": 1,
+   "explain": "You see with eyes and hear with ears."
+  },
+  {
+   "id": "ts1-analogies-m10",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Pen is to write as scissors are to ...",
+   "options": [
+    "cut",
+    "draw",
+    "glue",
+    "paper"
+   ],
+   "answer": 1,
+   "explain": "Pens write; scissors cut."
+  },
+  {
+   "id": "ts1-analogies-m11",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Kangaroo is to hop as snake is to ...",
+   "options": [
+    "slither",
+    "run",
+    "fly",
+    "climb"
+   ],
+   "answer": 1,
+   "explain": "Kangaroos hop; snakes slither."
+  },
+  {
+   "id": "ts1-analogies-m12",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Which word does not belong: spoon, fork, knife, pillow?",
+   "options": [
+    "pillow",
+    "spoon",
+    "fork",
+    "knife"
+   ],
+   "answer": 1,
+   "explain": "A pillow is not used for eating."
+  },
+  {
+   "id": "ts1-analogies-m13",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Which word does not belong: summer, winter, Monday, spring?",
+   "options": [
+    "Monday",
+    "summer",
+    "winter",
+    "spring"
+   ],
+   "answer": 1,
+   "explain": "Monday is a day. The others are seasons."
+  },
+  {
+   "id": "ts1-analogies-m14",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Baker is to bread as farmer is to ...",
+   "options": [
+    "crops",
+    "shop",
+    "tractor",
+    "rain"
+   ],
+   "answer": 1,
+   "explain": "A baker makes bread; a farmer grows crops."
+  },
+  {
+   "id": "ts1-analogies-m15",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Big is to bigger as small is to ...",
+   "options": [
+    "smaller",
+    "smallest",
+    "tiny",
+    "little"
+   ],
+   "answer": 1,
+   "explain": "Bigger and smaller both compare two things."
+  },
+  {
+   "id": "ts1-analogies-m16",
+   "unit": "analogies",
+   "difficulty": 2,
+   "stem": "Water is to drink as bread is to ...",
+   "options": [
+    "eat",
+    "bake",
+    "butter",
+    "cut"
+   ],
+   "answer": 1,
+   "explain": "You drink water; you eat bread."
+  },
+  {
+   "id": "ts1-analogies-c17",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Seed is to plant as egg is to ...",
+   "options": [
+    "chicken",
+    "nest",
+    "shell",
+    "farm"
+   ],
+   "answer": 1,
+   "explain": "A seed grows into a plant; an egg grows into a chicken."
+  },
+  {
+   "id": "ts1-analogies-c18",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Glove is to hand as hat is to ...",
+   "options": [
+    "head",
+    "hair",
+    "foot",
+    "coat"
+   ],
+   "answer": 1,
+   "explain": "A hat covers your head."
+  },
+  {
+   "id": "ts1-analogies-c19",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Which word does not belong: happy, glad, sad, cheerful?",
+   "options": [
+    "sad",
+    "happy",
+    "glad",
+    "cheerful"
+   ],
+   "answer": 1,
+   "explain": "Happy, glad and cheerful mean the same. Sad is the opposite."
+  },
+  {
+   "id": "ts1-analogies-c20",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Which word does not belong: koala, wombat, kangaroo, giraffe?",
+   "options": [
+    "giraffe",
+    "koala",
+    "wombat",
+    "kangaroo"
+   ],
+   "answer": 1,
+   "explain": "Giraffes do not come from Australia."
+  },
+  {
+   "id": "ts1-analogies-c21",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Library is to books as zoo is to ...",
+   "options": [
+    "animals",
+    "tickets",
+    "cages",
+    "keepers"
+   ],
+   "answer": 1,
+   "explain": "A library holds books; a zoo holds animals."
+  },
+  {
+   "id": "ts1-analogies-c22",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Tooth is to brush as hair is to ...",
+   "options": [
+    "comb",
+    "wash",
+    "cut",
+    "head"
+   ],
+   "answer": 1,
+   "explain": "You brush teeth and comb hair."
+  },
+  {
+   "id": "ts1-analogies-c23",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Three is to triangle as four is to ...",
+   "options": [
+    "square",
+    "circle",
+    "line",
+    "cube"
+   ],
+   "answer": 1,
+   "explain": "A triangle has three sides; a square has four."
+  },
+  {
+   "id": "ts1-analogies-c24",
+   "unit": "analogies",
+   "difficulty": 3,
+   "stem": "Car is to road as boat is to ...",
+   "options": [
+    "water",
+    "sail",
+    "fish",
+    "beach"
+   ],
+   "answer": 1,
+   "explain": "Cars travel on roads; boats travel on water."
+  },
+  {
+   "id": "ts1-problems-n01",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "A spider has 8 legs. How many legs do 2 spiders have?",
+   "options": [
+    "16",
+    "10",
+    "8",
+    "12"
+   ],
+   "answer": 1,
+   "explain": "8 + 8 = 16."
+  },
+  {
+   "id": "ts1-problems-n02",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "Sam has 5 apples. He gives 2 to Mia. How many does he have left?",
+   "options": [
+    "3",
+    "7",
+    "2",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "5 - 2 = 3."
+  },
+  {
+   "id": "ts1-problems-m03",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "A cake is cut into 8 pieces. 3 people each eat 2 pieces. How many pieces are left?",
+   "options": [
+    "2",
+    "5",
+    "6",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "3 people eat 6 pieces. 8 - 6 = 2."
+  },
+  {
+   "id": "ts1-problems-m04",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "It takes 5 minutes to walk to the park. How long does it take to walk there and back?",
+   "options": [
+    "10 minutes",
+    "5 minutes",
+    "15 minutes",
+    "20 minutes"
+   ],
+   "answer": 1,
+   "explain": "There and back is twice: 5 + 5 = 10 minutes."
+  },
+  {
+   "id": "ts1-problems-c05",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Ava is 6. Her brother is 3 years older. How old will her brother be next year?",
+   "options": [
+    "10",
+    "9",
+    "8",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "Her brother is 9 now, so next year he is 10."
+  },
+  {
+   "id": "ts1-problems-c06",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "There are 4 chairs at each table. There are 3 tables. 10 children sit down. How many chairs are empty?",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "There are 12 chairs. 12 - 10 = 2 empty."
+  },
+  {
+   "id": "ts1-problems-gn01",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "Ruby is 4 years older than Jack. Jack is 5. How old is Ruby?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "13"
+   ],
+   "answer": 1,
+   "explain": "5 + 4 = 9."
+  },
+  {
+   "id": "ts1-problems-gn02",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "A bus leaves at 6:10 am and then every 30 minutes. Sam gets to the stop at 7:35 am. When is the next bus?",
+   "options": [
+    "7:40 am",
+    "7:10 am",
+    "8:10 am",
+    "7:45 am"
+   ],
+   "answer": 1,
+   "explain": "The buses leave at 6:10 am, 6:40 am, 7:10 am, 7:40 am... The first one after 7:35 am is 7:40 am."
+  },
+  {
+   "id": "ts1-problems-gn03",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "A bus leaves at 6:50 am and then every 30 minutes. Sam gets to the stop at 7:32 am. When is the next bus?",
+   "options": [
+    "7:50 am",
+    "7:20 am",
+    "8:20 am",
+    "7:37 am"
+   ],
+   "answer": 1,
+   "explain": "The buses leave at 6:50 am, 7:20 am, 7:50 am... The first one after 7:32 am is 7:50 am."
+  },
+  {
+   "id": "ts1-problems-gn04",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "Ava is 3 years older than Omar. Omar is 7. How old is Ava?",
+   "options": [
+    "10",
+    "11",
+    "9",
+    "13"
+   ],
+   "answer": 1,
+   "explain": "7 + 3 = 10."
+  },
+  {
+   "id": "ts1-problems-gn05",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "Noah is 4 years older than Omar. Omar is 7. How old is Noah?",
+   "options": [
+    "11",
+    "12",
+    "10",
+    "15"
+   ],
+   "answer": 1,
+   "explain": "7 + 4 = 11."
+  },
+  {
+   "id": "ts1-problems-gn06",
+   "unit": "problems",
+   "difficulty": 1,
+   "stem": "1 peach weighs the same as 4 apples. How many apples weigh the same as 2 peachs?",
+   "options": [
+    "8",
+    "9",
+    "7",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Each peach is 4 apples, so 2 peachs are 4 + 4 = 8."
+  },
+  {
+   "id": "ts1-problems-gm01",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Today is Sunday. What day of the week will it be in 8 days?",
+   "options": [
+    "Monday",
+    "Tuesday",
+    "Sunday",
+    "Wednesday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 8 days = 1 week and 1 day, so count on 1 day from Sunday: Monday."
+  },
+  {
+   "id": "ts1-problems-gm02",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Today is Saturday. What day of the week will it be in 15 days?",
+   "options": [
+    "Sunday",
+    "Monday",
+    "Saturday",
+    "Tuesday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 15 days = 2 weeks and 1 day, so count on 1 day from Saturday: Sunday."
+  },
+  {
+   "id": "ts1-problems-gm03",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Lily is 2 years older than Ruby. Ruby is 7 now. How old will Lily be in 2 years?",
+   "options": [
+    "11",
+    "12",
+    "10",
+    "13"
+   ],
+   "answer": 1,
+   "explain": "Lily is 9 now, and 9 + 2 = 11."
+  },
+  {
+   "id": "ts1-problems-gm04",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Today is Thursday. What day of the week will it be in 16 days?",
+   "options": [
+    "Saturday",
+    "Sunday",
+    "Friday",
+    "Monday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 16 days = 2 weeks and 2 days, so count on 2 days from Thursday: Saturday."
+  },
+  {
+   "id": "ts1-problems-gm05",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Today is Friday. What day of the week will it be in 19 days?",
+   "options": [
+    "Wednesday",
+    "Thursday",
+    "Tuesday",
+    "Friday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 19 days = 2 weeks and 5 days, so count on 5 days from Friday: Wednesday."
+  },
+  {
+   "id": "ts1-problems-gm06",
+   "unit": "problems",
+   "difficulty": 2,
+   "stem": "Leo is 5 years older than Sam. Sam is 6 now. How old will Leo be in 4 years?",
+   "options": [
+    "15",
+    "16",
+    "14",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "Leo is 11 now, and 11 + 4 = 15."
+  },
+  {
+   "id": "ts1-problems-gc01",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "2 oranges weigh the same as 4 apples. 1 apple weighs the same as 2 peachs. How many peachs weigh the same as 3 oranges?",
+   "options": [
+    "12",
+    "13",
+    "11",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "1 orange = 2 apples = 4 peachs. So 3 oranges = 3 × 4 = 12."
+  },
+  {
+   "id": "ts1-problems-gc02",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Today is Wednesday. What day of the week will it be in 72 days?",
+   "options": [
+    "Friday",
+    "Saturday",
+    "Thursday",
+    "Sunday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 72 days = 10 weeks and 2 days, so count on 2 days from Wednesday: Friday."
+  },
+  {
+   "id": "ts1-problems-gc03",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Leo is 3 years older than Omar. Together their ages add up to 11. How old is Leo?",
+   "options": [
+    "7",
+    "8",
+    "6",
+    "10"
+   ],
+   "answer": 1,
+   "explain": "Take away the gap: 11 - 3 = 8. Half of that is 4, so Omar is 4 and Leo is 7."
+  },
+  {
+   "id": "ts1-problems-gc04",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Today is Friday. What day of the week will it be in 41 days?",
+   "options": [
+    "Thursday",
+    "Friday",
+    "Wednesday",
+    "Saturday"
+   ],
+   "answer": 1,
+   "explain": "Every 7 days the day repeats. 41 days = 5 weeks and 6 days, so count on 6 days from Friday: Thursday."
+  },
+  {
+   "id": "ts1-problems-gc05",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Jack is 4 years older than Aisha. Together their ages add up to 12. How old is Jack?",
+   "options": [
+    "8",
+    "9",
+    "7",
+    "12"
+   ],
+   "answer": 1,
+   "explain": "Take away the gap: 12 - 4 = 8. Half of that is 4, so Aisha is 4 and Jack is 8."
+  },
+  {
+   "id": "ts1-problems-gc06",
+   "unit": "problems",
+   "difficulty": 3,
+   "stem": "Ava is 3 years older than Tom. Together their ages add up to 15. How old is Ava?",
+   "options": [
+    "9",
+    "10",
+    "8",
+    "12"
+   ],
+   "answer": 1,
+   "explain": "Take away the gap: 15 - 3 = 12. Half of that is 6, so Tom is 6 and Ava is 9."
+  }
+ ]
+}

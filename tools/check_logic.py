@@ -1,0 +1,158 @@
+"""Exercise Little Scholar's logic (saving, rounds, marking, rewards) outside KOReader.
+
+KOReader modules the logic touches are replaced with small stand-ins, so this
+runs in seconds. Needs `pip install lupa`. Pass a save file from the earlier version
+(kidlearn_au.lua) to also test importing an old save.
+"""
+import json
+import shutil
+import sys
+import tempfile
+from pathlib import Path
+
+from lupa.luajit21 import LuaRuntime
+
+ROOT = Path(__file__).resolve().parents[1]
+lua = LuaRuntime(unpack_returned_tuples=True)
+
+
+def to_lua(v):
+    if isinstance(v, dict):
+        return lua.table_from({k: to_lua(x) for k, x in v.items()})
+    if isinstance(v, list):
+        return lua.table_from([to_lua(x) for x in v])
+    return v
+
+
+lua.globals().py_json = lambda text: to_lua(json.loads(text))
+lua.globals().ROOT = str(ROOT).replace("\\", "/")
+work = Path(tempfile.mkdtemp())
+lua.globals().WORK = str(work).replace("\\", "/")
+if len(sys.argv) > 1:
+    shutil.copy(sys.argv[1], work / "kidlearn_au.lua")
+
+print(lua.execute(r'''
+package.path = ROOT .. "/?.lua;" .. package.path
+local function dump(v, ind)
+    ind = ind or ""
+    if type(v) == "table" then
+        local out = { "{\n" }
+        for k, x in pairs(v) do
+            local key = type(k) == "number" and ("[" .. k .. "]") or string.format("[%q]", k)
+            table.insert(out, ind .. "  " .. key .. " = " .. dump(x, ind .. "  ") .. ",\n")
+        end
+        return table.concat(out) .. ind .. "}"
+    elseif type(v) == "string" then return string.format("%q", v) end
+    return tostring(v)
+end
+package.preload["datastorage"] = function() return { getSettingsDir = function() return WORK end } end
+package.preload["luasettings"] = function()
+    local S = {}
+    function S:open(path)
+        local chunk = loadfile(path)
+        return setmetatable({ path = path, data = chunk and chunk() or {} }, { __index = S })
+    end
+    function S:flush()
+        local f = assert(io.open(self.path, "w")); f:write("return " .. dump(self.data) .. "\n"); f:close()
+    end
+    return S
+end
+package.preload["json"] = function() return { decode = py_json } end
+package.preload["util"] = function() return { readFromFile = function(p)
+    local f = io.open(p, "rb"); if not f then return nil end
+    local s = f:read("*a"); f:close(); return s end } end
+
+local Store = require("lib.store")
+local Quiz = require("lib.quiz")
+local Rewards = require("lib.rewards")
+local report = {}
+local function note(s) table.insert(report, s) end
+
+local store = Store.open(WORK)
+local d = store.data
+note(string.format("start: stars %d, answered %d, streak %d, mistakes %d, packs %d, years E%d M%d T%d",
+    d.stars, d.answered, d.streak.current, #store:mistakes(), d.packs.ready,
+    store:year("english"), store:year("math"), store:year("thinking")))
+
+assert(#Rewards.CARDS == 48, "need 48 cards")
+for _, c in ipairs(Rewards.CARDS) do
+    local f = io.open(ROOT .. "/art/cards/" .. c.id .. ".png"); assert(f, "missing art " .. c.id); f:close()
+end
+
+-- Every year, level and round kind builds a full round of unique questions,
+-- and the right answer is always accepted.
+local rounds, served = 0, { normal = { 0, 0, 0 }, challenge = { 0, 0, 0 } }
+math.randomseed(3)
+for year = 1, 6 do
+    for _, level in ipairs(Store.LEVELS) do
+        for _, s in ipairs(Store.SUBJECTS) do d.settings.years[s] = year; d.settings.levels[s] = level end
+        for _, kind in ipairs({ "mix", "puzzles", "english", "math", "thinking" }) do
+            local q = assert(Quiz.new({ store = store, path = ROOT }, (kind == "mix" or kind == "puzzles") and kind or "subject", kind))
+            assert(q:count() >= 9, kind .. " round too short: " .. q:count())
+            local seen = {}
+            repeat
+                local cur = q:current()
+                local key = cur.stem .. (cur.passage or "") .. tostring(cur.options and cur.options[cur.answer])
+                assert(not seen[key], "repeat in round: " .. cur.stem); seen[key] = true
+                if (kind == "english" or kind == "thinking") and served[level] then
+                    served[level][cur.difficulty] = served[level][cur.difficulty] + 1
+                end
+                local wrong = cur.answer_mode == "number" and "99999" or (cur.answer % #cur.options + 1)
+                if q.index == 2 then
+                    local r = q:answer(wrong); assert(not r.right and r.can_retry, "retry offered")
+                    q:retry()
+                end
+                local r = q:answer(cur.answer_mode == "number" and tostring(cur.answer) or cur.answer)
+                assert(r.right, "right answer rejected: " .. cur.stem)
+            until not q:next()
+            local res = q:finish()
+            assert(res.right == res.total - 1, "first-try count")
+            rounds = rounds + 1
+        end
+    end
+end
+local function share(l, i) local t = served[l]; return t[i] / (t[1] + t[2] + t[3]) end
+note(string.format("%d rounds ok; Normal easy %.2f hard %.2f; Challenge hard %.2f easy %.2f",
+    rounds, share("normal", 1), share("normal", 3), share("challenge", 3), share("challenge", 1)))
+assert(share("normal", 3) == 0 and share("challenge", 1) == 0 and share("challenge", 3) > 0.65)
+
+-- Fractions and decimals typed on the keypad are marked by value.
+assert(Quiz.is_right({ answer_mode = "number", answer = "0.5" }, "1/2"))
+assert(Quiz.is_right({ answer_mode = "number", answer = "3.50" }, "3.5"))
+assert(not Quiz.is_right({ answer_mode = "number", answer = "3" }, "1/0"))
+
+-- Mistakes: each round above got one wrong, so the list fills; fixing twice clears.
+local before = #store:mistakes()
+assert(before > 0, "mistakes recorded")
+local fixed_before, practice = d.fixed_mistakes, 0
+while #store:mistakes() > 0 and practice < 100 do
+    local q = Quiz.new({ store = store, path = ROOT }, "mistakes")
+    repeat local c = q:current(); q:answer(c.answer_mode == "number" and tostring(c.answer) or c.answer) until not q:next()
+    q:finish()
+    practice = practice + 1
+end
+note(string.format("%d mistakes cleared in %d practice rounds (each needs 2 right answers)", before, practice))
+assert(#store:mistakes() == 0 and d.fixed_mistakes - fixed_before == before)
+assert(practice >= math.ceil(2 * before / 10), "a mistake left after only one right answer")
+
+-- Packs, cards and trophies.
+local opened, new = 0, 0
+while d.packs.ready > 0 do
+    local card, is_new = Rewards.open_pack(store)
+    opened = opened + 1; if is_new then new = new + 1 end
+end
+local trophies = Rewards.check_trophies(store)
+note(string.format("opened %d packs (%d new cards, %d collected); %d trophies; %d stars; rank %s",
+    opened, new, store:card_count(), #trophies, d.stars, Rewards.rank(d.stars).name))
+assert(opened > 0 and store:card_count() == new)
+
+-- Saved data survives reopening; reset keeps settings.
+store:save()
+local again = Store.open(WORK)
+assert(again.data.stars == d.stars and again.data.answered == d.answered, "save round trip")
+again:reset()
+assert(again.data.stars == 0 and again:year("english") == 6 and again.data.imported, "reset keeps settings")
+note("save, reopen and reset ok")
+return table.concat(report, "\n")
+'''))
+print("LOGIC OK")

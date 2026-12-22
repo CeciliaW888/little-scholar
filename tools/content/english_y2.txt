@@ -1,0 +1,159 @@
+// Year 2 English.
+
+@sounds normal
+Which word rhymes with "light"?|bright|lit|lid|late|Light and bright both end in -ight.
+Which word rhymes with "ring"?|swing|rang|rung|rink|Ring and swing both end in -ing.
+Which word has the long "a" sound, like in "game"?|tape|tap|top|tip|Tape has a long a sound because of the silent e.
+Which word has the long "i" sound, like in "bike"?|time|tin|ten|tan|Time has the long i sound.
+Which word starts with the blend "st"?|stamp|tamp|sand|sat|Stamp starts with s and t blended.
+Which word starts with "wh"?|whale|wall|hail|well|Whale starts with wh.
+Which word has the "oi" sound, like in "coin"?|soil|sail|sell|soul|Soil has the oi sound.
+How many syllables are in "dinosaur"?|3|2|4|5|Di-no-saur has 3 syllables.
+
+@sounds medium
+Which word has the same vowel sound as "boy"?|toy|tie|toe|two|Boy and toy both have the oy sound.
+Which word has the same vowel sound as "saw"?|draw|drew|dry|day|Saw and draw both have the aw sound.
+Which letters make the "f" sound in "phone"?|ph|p|ho|on|In phone, ph makes the f sound.
+Which word has the same sound as "ai" in "rain", but spelled "ay"?|play|plan|plum|plot|In play, ay makes the long a sound.
+Which word has a soft "c" that sounds like "s"?|city|cat|cup|cot|C before i usually sounds like s.
+Which word has a soft "g" that sounds like "j"?|giant|goat|gum|gate|G before i often sounds like j.
+Which word ends with the "shun" sound?|station|stand|stain|stamp|The -tion in station sounds like shun.
+How many sounds are in "chair"? (ch-air)|2|5|3|4|Ch-air has 2 sounds.
+Which word has the "ur" sound, like in "fur"?|turn|torn|tan|tune|Turn has the ur sound.
+
+@sounds challenge
+Which word does not rhyme with the others: blue, shoe, through, though?|though|blue|shoe|through|Though rhymes with go. The others rhyme with moo.
+Which word has a silent "w"?|wrist|window|went|wait|The w in wrist is silent.
+Which word has a silent "b"?|lamb|bat|bend|blob|The b at the end of lamb is silent.
+In which word does "ea" sound like the "e" in "bed"?|bread|bead|beat|beach|In bread, ea sounds like a short e.
+In which word does "ow" sound like the "ow" in "snow"?|grow|growl|clown|crowd|Grow has the long o sound like snow.
+Which word has three syllables?|banana|apple|bread|orange|Ba-na-na has three syllables.
+Which word has a silent "h"?|hour|house|hat|horse|The h in hour is silent; it sounds like "our".
+Which word has the same "ch" sound as "school"?|chemist|chips|cheese|chat|In chemist, ch sounds like k, as in school.
+
+@spelling normal
+because|becoz|becuse|beacause|I stayed in because it rained.
+does|dose|duz|dus|Does your dog bark?
+our|owr|are|hour|This is our house.
+want|wont|whant|wunt|I want a drink.
+who|hoo|whoo|wo|Who is at the door?
+what|wot|wat|whot|What is your name?
+pretty|pritty|prety|pritee|That is a pretty flower.
+every|evry|evrey|evary|Every day I read a book.
+
+@spelling medium
+build|biuld|bild|buld|We build a cubby house.
+busy|bizzy|buzy|bisy|The shop is busy today.
+clothes|cloths|cloze|clothse|Put your clothes away.
+always|allways|alway|alwais|I always brush my teeth.
+should|shoud|shuld|shoold|You should wear a hat.
+half|harf|haff|halph|I ate half the sandwich.
+children|childern|chilldren|childrin|The children played.
+together|togather|togeather|togetha|We sang together.
+answer|anser|arnswer|answar|I know the answer.
+
+@spelling challenge
+which|wich|whitch|whish|Which one is yours?
+surprise|suprise|surprize|serprise|The party was a surprise.
+Which word is spelled correctly?|wrong|rong|wronge|wrongg|Wrong has a silent w at the start.
+hospital|hospitle|hosptal|hospittal|The doctor works at the hospital.
+February|Febuary|Febrary|Februry|My birthday is in February.
+sentence|sentance|sentense|sentince|Write a sentence.
+straight|strait|staight|straigt|Draw a straight line.
+library|libary|librery|liberry|We borrowed books from the library.
+
+@words normal
+What is the opposite of "full"?|empty|heavy|round|wet|Empty is the opposite of full.
+What is the opposite of "push"?|pull|shove|lift|press|Pull is the opposite of push.
+Which word means the same as "begin"?|start|finish|stop|wait|Start means begin.
+Which word means the same as "unhappy"?|sad|silly|sunny|safe|Sad means unhappy.
+What is a baby sheep called?|lamb|calf|foal|kid|A baby sheep is a lamb.
+Which word names a feeling?|proud|purple|pencil|pond|Proud is a feeling.
+Which word is a vehicle?|truck|track|trunk|trick|A truck is a vehicle.
+What does a baker make?|bread|shoes|houses|cars|A baker makes bread.
+
+@words medium
+Which word means the same as "enormous"?|huge|tiny|smooth|quiet|Enormous means huge.
+Which word means the same as "quiet"?|silent|noisy|busy|bright|Silent means quiet.
+What is the opposite of "ancient"?|modern|old|broken|large|Ancient means very old, so modern is the opposite.
+Which word does not belong: kangaroo, koala, wombat, lion?|lion|kangaroo|koala|wombat|Lions do not live wild in Australia.
+A person who fixes teeth is a ...|dentist|baker|pilot|vet|A dentist looks after teeth.
+A doctor for animals is a ...|vet|nurse|chef|plumber|A vet treats animals.
+Which word means "to go up"?|climb|fall|drop|sink|To climb is to go up.
+What does "share" mean?|give some to others|keep it all|throw it away|break it|To share is to let others have some.
+
+@words challenge
+What does "exhausted" mean?|very tired|very happy|very hungry|very cold|Exhausted means very tired.
+What does "furious" mean?|very angry|very funny|very fast|very furry|Furious means very angry.
+Which word means "a little bit wet"?|damp|soaked|dry|dusty|Damp means a little wet.
+Which word fits?\nA group of birds is a ___.|flock|herd|pack|bunch|A group of birds is a flock.
+Which word fits?\nA group of wolves is a ___.|pack|flock|herd|school|A group of wolves is a pack.
+Which word is the odd one out: whisper, mutter, shout, mumble?|shout|whisper|mutter|mumble|The others are ways to speak quietly.
+What does "fragile" mean?|easily broken|very heavy|very cheap|very bright|Glass is fragile: it breaks easily.
+What does "peculiar" mean?|strange|delicious|ordinary|friendly|Peculiar means odd or strange.
+
+@grammar normal
+Choose the right word.\nWe ___ to the beach last week.|went|go|goes|going|Last week is the past, so we use went.
+Which word is a noun?|teacher|teach|taught|teaching|A teacher is a person, so it is a noun.
+Which word is an adjective?|shiny|shine|shines|shined|Shiny describes something.
+Choose the right word.\nI saw ___ owl.|an|a|the an|any|Use an before a vowel sound.
+Choose the right word.\nI saw ___ bird.|a|an|anne|on|Use a before a consonant sound.
+Choose the right word.\nThe cat ___ sleeping.|is|are|am|were|One cat is.
+Which sentence asks a question?|Can you swim?|I can swim.|Swim fast!|She swims.|A question asks something and ends with a question mark.
+Which is a proper noun?|Melbourne|city|river|school|Melbourne is the name of a place.
+
+@grammar medium
+Choose the right word.\nThere are many ___ on the farm.|sheep|sheeps|sheepes|shep|One sheep, many sheep.
+Choose the right word.\nThe ___ fell off the trees.|leaves|leafs|leafes|leavs|One leaf, two leaves.
+Which word is an adverb (tells how)?|slowly|slow|slower|slowest|Slowly tells how something is done.
+Choose the right word.\n"___ is my book," said Ann.|This|These|Those|Them|This is used for one thing that is near.
+Which sentence uses commas correctly in a list?|I like apples, pears and grapes.|I like, apples pears and grapes.|I like apples pears, and, grapes.|I, like apples pears and grapes.|Commas separate items in a list.
+Choose the right word.\nShe ___ her bike every day.|rides|ride|riding|rided|She rides every day.
+Choose the right word.\nYesterday we ___ a movie.|saw|seen|see|sawed|The past of see is saw.
+Which is the best joining word?\nI wore a hat ___ it was sunny.|because|but|or|until|Because gives the reason.
+
+@grammar challenge
+Which sentence has speech marks in the right place?|"Come inside," said Dad.|"Come inside, said Dad."|Come inside, "said Dad."|"Come" inside, said Dad.|Speech marks go around the words that are spoken.
+Choose the right word.\nThe dog hurt ___ paw.|its|it's|its'|it is|Its (no apostrophe) means belonging to it.
+Which sentence is correct?|The girl's bag is red.|The girls bag is red.|The girl's bag's is red.|The girls' bag are red.|One girl owns the bag, so we write girl's.
+Choose the right word.\nHe ___ the ball over the fence.|threw|throwed|through|thrown|The past of throw is threw.
+Choose the right word.\nMy brother is the ___ in our family.|tallest|taller|most tall|tall|Use -est to compare three or more.
+Which word is a verb in this sentence?\nThe kids splashed in the pool.|splashed|kids|pool|the|Splashed is the action.
+Choose the right word.\nWe have ___ our homework.|done|did|do|doed|With have, we use done.
+Which word is a conjunction (joining word)?|although|apple|already|across|Although joins two ideas.
+
+@reading normal
+#Ella's class went to the zoo. First they saw the lions sleeping in the sun. Then they watched the penguins swim. Ella liked the giraffes best because they were so tall.
+What did the class see first?|lions|penguins|giraffes|monkeys|First they saw the lions.
+What were the penguins doing?|swimming|sleeping|eating|flying|They watched the penguins swim.
+Why did Ella like the giraffes?|They were so tall.|They were sleeping.|They could swim.|They were funny.|She liked them because they were so tall.
+#The wind blew hard all night. In the morning, Dad found the bin lying on its side. Rubbish was all over the lawn. "Time to tidy up," he sighed.
+What happened in the night?|A strong wind blew.|It snowed.|There was a party.|A dog got out.|The wind blew hard all night.
+Why was rubbish on the lawn?|The wind knocked the bin over.|Dad threw it there.|The dog dug it up.|The kids played with it.|The bin was lying on its side.
+How did Dad feel about tidying up?|not very happy|excited|scared|proud|He sighed, which shows he was not happy about it.
+
+@reading medium
+#Koalas live in eucalyptus trees in eastern Australia. They eat gum leaves, which are tough and have little energy. That is why koalas sleep for up to 20 hours a day. Koalas rarely drink, because they get most of their water from the leaves.
+Why do koalas sleep so much?|Their food gives them little energy.|They are lazy.|They are nocturnal.|They are always cold.|Gum leaves have little energy, so koalas rest a lot.
+Where do koalas get most of their water?|from the leaves|from rivers|from rain|from puddles|They get most of their water from the leaves.
+Which word means the same as "rarely" in the passage?|hardly ever|often|always|quickly|Rarely means hardly ever.
+#Mia saved her pocket money for six weeks. She wanted to buy a new book about space. When she finally had enough, she ran to the shop. But the book was sold out! The shop owner said a new box would come on Friday.
+What did Mia want to buy?|a book about space|a toy rocket|a new bag|a pencil case|She wanted a new book about space.
+Why couldn't Mia buy the book?|It was sold out.|She did not have enough money.|The shop was closed.|She lost her money.|The book was sold out.
+What will probably happen on Friday?|Mia will go back to buy the book.|Mia will give up.|The shop will close.|Mia will spend her money on lollies.|New books arrive on Friday, so she can buy one then.
+
+@reading challenge
+#Every year, millions of red crabs on Christmas Island march from the forest to the sea. They travel at the start of the wet season to lay their eggs in the ocean. Roads are closed and special bridges are built so the crabs can cross safely. Some people call it one of the wonders of the natural world.
+Why do the crabs travel to the sea?|to lay their eggs|to find food|to escape the rain|to look for shells|They go to lay their eggs in the ocean.
+Why are roads closed?|to keep the crabs safe|because of floods|to build bridges for cars|because it is Christmas|Closing roads stops crabs being run over.
+When do the crabs march?|at the start of the wet season|in the middle of winter|on Christmas Day|every night|They travel at the start of the wet season.
+What does "wonders" mean here?|amazing things|questions|mistakes|dangers|A wonder of the natural world is something amazing.
+#Toby stared at the diving board. It looked much higher now than it had from the ground. His legs were shaking. Below, his swimming teacher gave him a thumbs up. Toby took a deep breath, counted to three and jumped.
+How was Toby feeling at first?|nervous|bored|angry|sleepy|His legs were shaking, which shows he was nervous.
+Why did the board look higher?|He was standing on top of it.|It had been made taller.|He was very short.|The pool was empty.|Things look higher when you are up on them.
+What helped Toby be brave?|his teacher's thumbs up|a loud noise|his friend pushing him|a prize|The thumbs up encouraged him.
+What did Toby do in the end?|He jumped.|He climbed down.|He cried.|He walked away.|He counted to three and jumped.
+#Long ago, people told the time using the sun. They put a stick in the ground and watched its shadow. In the morning the shadow was long. At midday it was short. In the afternoon it grew long again. This simple clock is called a sundial.
+When is the shadow shortest?|at midday|in the morning|in the afternoon|at night|At midday the shadow was short.
+What is a sundial?|a clock that uses the sun's shadow|a type of watch|a sun hat|a weather report|A sundial tells the time with a shadow.
+Why would a sundial not work at night?|There is no sunlight to make a shadow.|The stick falls over.|It is too cold.|People are asleep.|A sundial needs the sun to make a shadow.

@@ -1,0 +1,2596 @@
+{
+ "year": 2,
+ "units": [
+  {
+   "id": "sounds",
+   "name": "Sounds"
+  },
+  {
+   "id": "spelling",
+   "name": "Spelling"
+  },
+  {
+   "id": "words",
+   "name": "Words"
+  },
+  {
+   "id": "grammar",
+   "name": "Grammar"
+  },
+  {
+   "id": "reading",
+   "name": "Reading"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en2-sounds-01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word rhymes with \"chair\"?",
+   "options": [
+    "bear",
+    "cheer",
+    "chart",
+    "hear"
+   ],
+   "answer": 1,
+   "explain": "Chair and bear end with the same sound."
+  },
+  {
+   "id": "en2-sounds-02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word rhymes with \"blue\"?",
+   "options": [
+    "shoe",
+    "blow",
+    "show",
+    "bun"
+   ],
+   "answer": 1,
+   "explain": "Blue and shoe end with the same sound."
+  },
+  {
+   "id": "en2-sounds-03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the same middle sound as \"rain\"?",
+   "options": [
+    "cake",
+    "ran",
+    "run",
+    "ring"
+   ],
+   "answer": 1,
+   "explain": "Rain and cake both have a long a sound."
+  },
+  {
+   "id": "en2-sounds-04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the same middle sound as \"boat\"?",
+   "options": [
+    "home",
+    "hot",
+    "boot",
+    "bought"
+   ],
+   "answer": 1,
+   "explain": "Boat and home both have a long o sound."
+  },
+  {
+   "id": "en2-sounds-05",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word starts with a silent letter?",
+   "options": [
+    "knee",
+    "kite",
+    "king",
+    "kick"
+   ],
+   "answer": 1,
+   "explain": "The k in knee is silent."
+  },
+  {
+   "id": "en2-sounds-06",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a soft \"c\" that sounds like s?",
+   "options": [
+    "city",
+    "cat",
+    "cup",
+    "cold"
+   ],
+   "answer": 1,
+   "explain": "The c in city sounds like s."
+  },
+  {
+   "id": "en2-sounds-07",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "How many syllables are in \"elephant\"?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "El-e-phant has 3 syllables."
+  },
+  {
+   "id": "en2-sounds-08",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word starts with the same sound as \"phone\"?",
+   "options": [
+    "fish",
+    "pot",
+    "pen",
+    "hop"
+   ],
+   "answer": 1,
+   "explain": "The ph in phone sounds like f."
+  },
+  {
+   "id": "en2-sounds-09",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has the same vowel sound as \"bird\"?",
+   "options": [
+    "turn",
+    "bid",
+    "ride",
+    "barn"
+   ],
+   "answer": 1,
+   "explain": "The ir in bird and the ur in turn sound the same."
+  },
+  {
+   "id": "en2-sounds-10",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has the same vowel sound as \"cow\"?",
+   "options": [
+    "cloud",
+    "crow",
+    "cool",
+    "coat"
+   ],
+   "answer": 1,
+   "explain": "Cow and cloud have the same ow sound."
+  },
+  {
+   "id": "en2-sounds-11",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word does NOT rhyme with \"day\"?",
+   "options": [
+    "key",
+    "they",
+    "weigh",
+    "play"
+   ],
+   "answer": 1,
+   "explain": "Key sounds like \"kee\"."
+  },
+  {
+   "id": "en2-sounds-12",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which letter is silent in \"lamb\"?",
+   "options": [
+    "b",
+    "l",
+    "a",
+    "m"
+   ],
+   "answer": 1,
+   "explain": "We say \"lam\". The b is silent."
+  },
+  {
+   "id": "en2-sounds-n01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word rhymes with \"light\"?",
+   "options": [
+    "bright",
+    "lit",
+    "lid",
+    "late"
+   ],
+   "answer": 1,
+   "explain": "Light and bright both end in -ight."
+  },
+  {
+   "id": "en2-sounds-n02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word rhymes with \"ring\"?",
+   "options": [
+    "swing",
+    "rang",
+    "rung",
+    "rink"
+   ],
+   "answer": 1,
+   "explain": "Ring and swing both end in -ing."
+  },
+  {
+   "id": "en2-sounds-n03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the long \"a\" sound, like in \"game\"?",
+   "options": [
+    "tape",
+    "tap",
+    "top",
+    "tip"
+   ],
+   "answer": 1,
+   "explain": "Tape has a long a sound because of the silent e."
+  },
+  {
+   "id": "en2-sounds-n04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the long \"i\" sound, like in \"bike\"?",
+   "options": [
+    "time",
+    "tin",
+    "ten",
+    "tan"
+   ],
+   "answer": 1,
+   "explain": "Time has the long i sound."
+  },
+  {
+   "id": "en2-sounds-n05",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word starts with the blend \"st\"?",
+   "options": [
+    "stamp",
+    "tamp",
+    "sand",
+    "sat"
+   ],
+   "answer": 1,
+   "explain": "Stamp starts with s and t blended."
+  },
+  {
+   "id": "en2-sounds-n06",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word starts with \"wh\"?",
+   "options": [
+    "whale",
+    "wall",
+    "hail",
+    "well"
+   ],
+   "answer": 1,
+   "explain": "Whale starts with wh."
+  },
+  {
+   "id": "en2-sounds-n07",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the \"oi\" sound, like in \"coin\"?",
+   "options": [
+    "soil",
+    "sail",
+    "sell",
+    "soul"
+   ],
+   "answer": 1,
+   "explain": "Soil has the oi sound."
+  },
+  {
+   "id": "en2-sounds-n08",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "How many syllables are in \"dinosaur\"?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "Di-no-saur has 3 syllables."
+  },
+  {
+   "id": "en2-sounds-m09",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has the same vowel sound as \"boy\"?",
+   "options": [
+    "toy",
+    "tie",
+    "toe",
+    "two"
+   ],
+   "answer": 1,
+   "explain": "Boy and toy both have the oy sound."
+  },
+  {
+   "id": "en2-sounds-m10",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has the same vowel sound as \"saw\"?",
+   "options": [
+    "draw",
+    "drew",
+    "dry",
+    "day"
+   ],
+   "answer": 1,
+   "explain": "Saw and draw both have the aw sound."
+  },
+  {
+   "id": "en2-sounds-m11",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which letters make the \"f\" sound in \"phone\"?",
+   "options": [
+    "ph",
+    "p",
+    "ho",
+    "on"
+   ],
+   "answer": 1,
+   "explain": "In phone, ph makes the f sound."
+  },
+  {
+   "id": "en2-sounds-m12",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has the same sound as \"ai\" in \"rain\", but spelled \"ay\"?",
+   "options": [
+    "play",
+    "plan",
+    "plum",
+    "plot"
+   ],
+   "answer": 1,
+   "explain": "In play, ay makes the long a sound."
+  },
+  {
+   "id": "en2-sounds-m13",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a soft \"c\" that sounds like \"s\"?",
+   "options": [
+    "city",
+    "cat",
+    "cup",
+    "cot"
+   ],
+   "answer": 1,
+   "explain": "C before i usually sounds like s."
+  },
+  {
+   "id": "en2-sounds-m14",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a soft \"g\" that sounds like \"j\"?",
+   "options": [
+    "giant",
+    "goat",
+    "gum",
+    "gate"
+   ],
+   "answer": 1,
+   "explain": "G before i often sounds like j."
+  },
+  {
+   "id": "en2-sounds-m15",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word ends with the \"shun\" sound?",
+   "options": [
+    "station",
+    "stand",
+    "stain",
+    "stamp"
+   ],
+   "answer": 1,
+   "explain": "The -tion in station sounds like shun."
+  },
+  {
+   "id": "en2-sounds-m16",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "How many sounds are in \"chair\"? (ch-air)",
+   "options": [
+    "2",
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "Ch-air has 2 sounds."
+  },
+  {
+   "id": "en2-sounds-m17",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has the \"ur\" sound, like in \"fur\"?",
+   "options": [
+    "turn",
+    "torn",
+    "tan",
+    "tune"
+   ],
+   "answer": 1,
+   "explain": "Turn has the ur sound."
+  },
+  {
+   "id": "en2-sounds-c18",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word does not rhyme with the others: blue, shoe, through, though?",
+   "options": [
+    "though",
+    "blue",
+    "shoe",
+    "through"
+   ],
+   "answer": 1,
+   "explain": "Though rhymes with go. The others rhyme with moo."
+  },
+  {
+   "id": "en2-sounds-c19",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has a silent \"w\"?",
+   "options": [
+    "wrist",
+    "window",
+    "went",
+    "wait"
+   ],
+   "answer": 1,
+   "explain": "The w in wrist is silent."
+  },
+  {
+   "id": "en2-sounds-c20",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has a silent \"b\"?",
+   "options": [
+    "lamb",
+    "bat",
+    "bend",
+    "blob"
+   ],
+   "answer": 1,
+   "explain": "The b at the end of lamb is silent."
+  },
+  {
+   "id": "en2-sounds-c21",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "In which word does \"ea\" sound like the \"e\" in \"bed\"?",
+   "options": [
+    "bread",
+    "bead",
+    "beat",
+    "beach"
+   ],
+   "answer": 1,
+   "explain": "In bread, ea sounds like a short e."
+  },
+  {
+   "id": "en2-sounds-c22",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "In which word does \"ow\" sound like the \"ow\" in \"snow\"?",
+   "options": [
+    "grow",
+    "growl",
+    "clown",
+    "crowd"
+   ],
+   "answer": 1,
+   "explain": "Grow has the long o sound like snow."
+  },
+  {
+   "id": "en2-sounds-c23",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has three syllables?",
+   "options": [
+    "banana",
+    "apple",
+    "bread",
+    "orange"
+   ],
+   "answer": 1,
+   "explain": "Ba-na-na has three syllables."
+  },
+  {
+   "id": "en2-sounds-c24",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has a silent \"h\"?",
+   "options": [
+    "hour",
+    "house",
+    "hat",
+    "horse"
+   ],
+   "answer": 1,
+   "explain": "The h in hour is silent; it sounds like \"our\"."
+  },
+  {
+   "id": "en2-sounds-c25",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has the same \"ch\" sound as \"school\"?",
+   "options": [
+    "chemist",
+    "chips",
+    "cheese",
+    "chat"
+   ],
+   "answer": 1,
+   "explain": "In chemist, ch sounds like k, as in school."
+  },
+  {
+   "id": "en2-spelling-01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "again",
+    "agen",
+    "agian",
+    "agane"
+   ],
+   "answer": 1,
+   "explain": "again: Let's do it again."
+  },
+  {
+   "id": "en2-spelling-02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "people",
+    "peeple",
+    "poeple",
+    "peopel"
+   ],
+   "answer": 1,
+   "explain": "people: Many people came."
+  },
+  {
+   "id": "en2-spelling-03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "would",
+    "wuld",
+    "woud",
+    "wood've"
+   ],
+   "answer": 1,
+   "explain": "would: Would you like one?"
+  },
+  {
+   "id": "en2-spelling-04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "water",
+    "worter",
+    "watter",
+    "wata"
+   ],
+   "answer": 1,
+   "explain": "water: I drink water."
+  },
+  {
+   "id": "en2-spelling-05",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "many",
+    "meny",
+    "manny",
+    "mainy"
+   ],
+   "answer": 1,
+   "explain": "many: How many do you have?"
+  },
+  {
+   "id": "en2-spelling-06",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "before",
+    "befour",
+    "befor",
+    "bifore"
+   ],
+   "answer": 1,
+   "explain": "before: Wash your hands before lunch."
+  },
+  {
+   "id": "en2-spelling-07",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "animal",
+    "aminal",
+    "animel",
+    "annimal"
+   ],
+   "answer": 1,
+   "explain": "animal: A koala is an animal."
+  },
+  {
+   "id": "en2-spelling-08",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "birthday",
+    "birfday",
+    "brithday",
+    "berthday"
+   ],
+   "answer": 1,
+   "explain": "birthday: Happy birthday!"
+  },
+  {
+   "id": "en2-spelling-09",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "favourite",
+    "favrite",
+    "favourit",
+    "faverite"
+   ],
+   "answer": 1,
+   "explain": "favourite: Blue is my favourite colour."
+  },
+  {
+   "id": "en2-spelling-10",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "beautiful",
+    "beutiful",
+    "beautifull",
+    "butiful"
+   ],
+   "answer": 1,
+   "explain": "beautiful: What a beautiful sunset!"
+  },
+  {
+   "id": "en2-spelling-11",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "different",
+    "diffrent",
+    "diferent",
+    "differant"
+   ],
+   "answer": 1,
+   "explain": "different: We have different bags."
+  },
+  {
+   "id": "en2-spelling-12",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "thought",
+    "thort",
+    "thougt",
+    "thawt"
+   ],
+   "answer": 1,
+   "explain": "thought: I thought about it."
+  },
+  {
+   "id": "en2-spelling-n01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "because",
+    "becoz",
+    "becuse",
+    "beacause"
+   ],
+   "answer": 1,
+   "explain": "because: I stayed in because it rained."
+  },
+  {
+   "id": "en2-spelling-n02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "does",
+    "dose",
+    "duz",
+    "dus"
+   ],
+   "answer": 1,
+   "explain": "does: Does your dog bark?"
+  },
+  {
+   "id": "en2-spelling-n03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "our",
+    "owr",
+    "are",
+    "hour"
+   ],
+   "answer": 1,
+   "explain": "our: This is our house."
+  },
+  {
+   "id": "en2-spelling-n04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "want",
+    "wont",
+    "whant",
+    "wunt"
+   ],
+   "answer": 1,
+   "explain": "want: I want a drink."
+  },
+  {
+   "id": "en2-spelling-n05",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "who",
+    "hoo",
+    "whoo",
+    "wo"
+   ],
+   "answer": 1,
+   "explain": "who: Who is at the door?"
+  },
+  {
+   "id": "en2-spelling-n06",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "what",
+    "wot",
+    "wat",
+    "whot"
+   ],
+   "answer": 1,
+   "explain": "what: What is your name?"
+  },
+  {
+   "id": "en2-spelling-n07",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "pretty",
+    "pritty",
+    "prety",
+    "pritee"
+   ],
+   "answer": 1,
+   "explain": "pretty: That is a pretty flower."
+  },
+  {
+   "id": "en2-spelling-n08",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "every",
+    "evry",
+    "evrey",
+    "evary"
+   ],
+   "answer": 1,
+   "explain": "every: Every day I read a book."
+  },
+  {
+   "id": "en2-spelling-m09",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "build",
+    "biuld",
+    "bild",
+    "buld"
+   ],
+   "answer": 1,
+   "explain": "build: We build a cubby house."
+  },
+  {
+   "id": "en2-spelling-m10",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "busy",
+    "bizzy",
+    "buzy",
+    "bisy"
+   ],
+   "answer": 1,
+   "explain": "busy: The shop is busy today."
+  },
+  {
+   "id": "en2-spelling-m11",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "clothes",
+    "cloths",
+    "cloze",
+    "clothse"
+   ],
+   "answer": 1,
+   "explain": "clothes: Put your clothes away."
+  },
+  {
+   "id": "en2-spelling-m12",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "always",
+    "allways",
+    "alway",
+    "alwais"
+   ],
+   "answer": 1,
+   "explain": "always: I always brush my teeth."
+  },
+  {
+   "id": "en2-spelling-m13",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "should",
+    "shoud",
+    "shuld",
+    "shoold"
+   ],
+   "answer": 1,
+   "explain": "should: You should wear a hat."
+  },
+  {
+   "id": "en2-spelling-m14",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "half",
+    "harf",
+    "haff",
+    "halph"
+   ],
+   "answer": 1,
+   "explain": "half: I ate half the sandwich."
+  },
+  {
+   "id": "en2-spelling-m15",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "children",
+    "childern",
+    "chilldren",
+    "childrin"
+   ],
+   "answer": 1,
+   "explain": "children: The children played."
+  },
+  {
+   "id": "en2-spelling-m16",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "together",
+    "togather",
+    "togeather",
+    "togetha"
+   ],
+   "answer": 1,
+   "explain": "together: We sang together."
+  },
+  {
+   "id": "en2-spelling-m17",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "answer",
+    "anser",
+    "arnswer",
+    "answar"
+   ],
+   "answer": 1,
+   "explain": "answer: I know the answer."
+  },
+  {
+   "id": "en2-spelling-c18",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "which",
+    "wich",
+    "whitch",
+    "whish"
+   ],
+   "answer": 1,
+   "explain": "which: Which one is yours?"
+  },
+  {
+   "id": "en2-spelling-c19",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "surprise",
+    "suprise",
+    "surprize",
+    "serprise"
+   ],
+   "answer": 1,
+   "explain": "surprise: The party was a surprise."
+  },
+  {
+   "id": "en2-spelling-c20",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "wrong",
+    "rong",
+    "wronge",
+    "wrongg"
+   ],
+   "answer": 1,
+   "explain": "Wrong has a silent w at the start."
+  },
+  {
+   "id": "en2-spelling-c21",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "hospital",
+    "hospitle",
+    "hosptal",
+    "hospittal"
+   ],
+   "answer": 1,
+   "explain": "hospital: The doctor works at the hospital."
+  },
+  {
+   "id": "en2-spelling-c22",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "February",
+    "Febuary",
+    "Febrary",
+    "Februry"
+   ],
+   "answer": 1,
+   "explain": "February: My birthday is in February."
+  },
+  {
+   "id": "en2-spelling-c23",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "sentence",
+    "sentance",
+    "sentense",
+    "sentince"
+   ],
+   "answer": 1,
+   "explain": "sentence: Write a sentence."
+  },
+  {
+   "id": "en2-spelling-c24",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "straight",
+    "strait",
+    "staight",
+    "straigt"
+   ],
+   "answer": 1,
+   "explain": "straight: Draw a straight line."
+  },
+  {
+   "id": "en2-spelling-c25",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "library",
+    "libary",
+    "librery",
+    "liberry"
+   ],
+   "answer": 1,
+   "explain": "library: We borrowed books from the library."
+  },
+  {
+   "id": "en2-words-01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"early\"?",
+   "options": [
+    "late",
+    "soon",
+    "first",
+    "quick"
+   ],
+   "answer": 1,
+   "explain": "Late is the opposite of early."
+  },
+  {
+   "id": "en2-words-02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"empty\"?",
+   "options": [
+    "full",
+    "small",
+    "open",
+    "light"
+   ],
+   "answer": 1,
+   "explain": "Full is the opposite of empty."
+  },
+  {
+   "id": "en2-words-03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"noisy\"?",
+   "options": [
+    "quiet",
+    "loud",
+    "angry",
+    "busy"
+   ],
+   "answer": 1,
+   "explain": "Quiet is the opposite of noisy."
+  },
+  {
+   "id": "en2-words-04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means nearly the same as \"begin\"?",
+   "options": [
+    "start",
+    "finish",
+    "stop",
+    "wait"
+   ],
+   "answer": 1,
+   "explain": "Start means begin."
+  },
+  {
+   "id": "en2-words-05",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word means nearly the same as \"scared\"?",
+   "options": [
+    "frightened",
+    "brave",
+    "tired",
+    "hungry"
+   ],
+   "answer": 1,
+   "explain": "Frightened means scared."
+  },
+  {
+   "id": "en2-words-06",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which two words make \"rainbow\"?",
+   "options": [
+    "rain + bow",
+    "ra + inbow",
+    "rainb + ow",
+    "rai + nbow"
+   ],
+   "answer": 1,
+   "explain": "Rainbow is a compound word: rain + bow."
+  },
+  {
+   "id": "en2-words-07",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word is a compound word?",
+   "options": [
+    "sunflower",
+    "garden",
+    "yellow",
+    "flower"
+   ],
+   "answer": 1,
+   "explain": "Sunflower is sun + flower."
+  },
+  {
+   "id": "en2-words-08",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Add \"un\" to \"happy\". What does \"unhappy\" mean?",
+   "options": [
+    "not happy",
+    "very happy",
+    "happy again",
+    "almost happy"
+   ],
+   "answer": 1,
+   "explain": "Un- means not."
+  },
+  {
+   "id": "en2-words-09",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word fits?\nThe sky is ___ today.",
+   "options": [
+    "blue",
+    "blew",
+    "blow",
+    "bloom"
+   ],
+   "answer": 1,
+   "explain": "Blue is the colour. Blew is what the wind did."
+  },
+  {
+   "id": "en2-words-10",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word fits?\nI can ___ the sea.",
+   "options": [
+    "see",
+    "sea",
+    "seed",
+    "seat"
+   ],
+   "answer": 1,
+   "explain": "See is what eyes do. Sea is the water."
+  },
+  {
+   "id": "en2-words-11",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Someone who writes books is an ___",
+   "options": [
+    "author",
+    "actor",
+    "artist",
+    "athlete"
+   ],
+   "answer": 1,
+   "explain": "An author writes books."
+  },
+  {
+   "id": "en2-words-12",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word comes first in the dictionary?",
+   "options": [
+    "apple",
+    "banana",
+    "carrot",
+    "date"
+   ],
+   "answer": 1,
+   "explain": "A comes before b, c and d."
+  },
+  {
+   "id": "en2-words-n01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"full\"?",
+   "options": [
+    "empty",
+    "heavy",
+    "round",
+    "wet"
+   ],
+   "answer": 1,
+   "explain": "Empty is the opposite of full."
+  },
+  {
+   "id": "en2-words-n02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"push\"?",
+   "options": [
+    "pull",
+    "shove",
+    "lift",
+    "press"
+   ],
+   "answer": 1,
+   "explain": "Pull is the opposite of push."
+  },
+  {
+   "id": "en2-words-n03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"begin\"?",
+   "options": [
+    "start",
+    "finish",
+    "stop",
+    "wait"
+   ],
+   "answer": 1,
+   "explain": "Start means begin."
+  },
+  {
+   "id": "en2-words-n04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"unhappy\"?",
+   "options": [
+    "sad",
+    "silly",
+    "sunny",
+    "safe"
+   ],
+   "answer": 1,
+   "explain": "Sad means unhappy."
+  },
+  {
+   "id": "en2-words-n05",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is a baby sheep called?",
+   "options": [
+    "lamb",
+    "calf",
+    "foal",
+    "kid"
+   ],
+   "answer": 1,
+   "explain": "A baby sheep is a lamb."
+  },
+  {
+   "id": "en2-words-n06",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word names a feeling?",
+   "options": [
+    "proud",
+    "purple",
+    "pencil",
+    "pond"
+   ],
+   "answer": 1,
+   "explain": "Proud is a feeling."
+  },
+  {
+   "id": "en2-words-n07",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word is a vehicle?",
+   "options": [
+    "truck",
+    "track",
+    "trunk",
+    "trick"
+   ],
+   "answer": 1,
+   "explain": "A truck is a vehicle."
+  },
+  {
+   "id": "en2-words-n08",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What does a baker make?",
+   "options": [
+    "bread",
+    "shoes",
+    "houses",
+    "cars"
+   ],
+   "answer": 1,
+   "explain": "A baker makes bread."
+  },
+  {
+   "id": "en2-words-m09",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word means the same as \"enormous\"?",
+   "options": [
+    "huge",
+    "tiny",
+    "smooth",
+    "quiet"
+   ],
+   "answer": 1,
+   "explain": "Enormous means huge."
+  },
+  {
+   "id": "en2-words-m10",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word means the same as \"quiet\"?",
+   "options": [
+    "silent",
+    "noisy",
+    "busy",
+    "bright"
+   ],
+   "answer": 1,
+   "explain": "Silent means quiet."
+  },
+  {
+   "id": "en2-words-m11",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What is the opposite of \"ancient\"?",
+   "options": [
+    "modern",
+    "old",
+    "broken",
+    "large"
+   ],
+   "answer": 1,
+   "explain": "Ancient means very old, so modern is the opposite."
+  },
+  {
+   "id": "en2-words-m12",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word does not belong: kangaroo, koala, wombat, lion?",
+   "options": [
+    "lion",
+    "kangaroo",
+    "koala",
+    "wombat"
+   ],
+   "answer": 1,
+   "explain": "Lions do not live wild in Australia."
+  },
+  {
+   "id": "en2-words-m13",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "A person who fixes teeth is a ...",
+   "options": [
+    "dentist",
+    "baker",
+    "pilot",
+    "vet"
+   ],
+   "answer": 1,
+   "explain": "A dentist looks after teeth."
+  },
+  {
+   "id": "en2-words-m14",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "A doctor for animals is a ...",
+   "options": [
+    "vet",
+    "nurse",
+    "chef",
+    "plumber"
+   ],
+   "answer": 1,
+   "explain": "A vet treats animals."
+  },
+  {
+   "id": "en2-words-m15",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word means \"to go up\"?",
+   "options": [
+    "climb",
+    "fall",
+    "drop",
+    "sink"
+   ],
+   "answer": 1,
+   "explain": "To climb is to go up."
+  },
+  {
+   "id": "en2-words-m16",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"share\" mean?",
+   "options": [
+    "give some to others",
+    "keep it all",
+    "throw it away",
+    "break it"
+   ],
+   "answer": 1,
+   "explain": "To share is to let others have some."
+  },
+  {
+   "id": "en2-words-c17",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"exhausted\" mean?",
+   "options": [
+    "very tired",
+    "very happy",
+    "very hungry",
+    "very cold"
+   ],
+   "answer": 1,
+   "explain": "Exhausted means very tired."
+  },
+  {
+   "id": "en2-words-c18",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"furious\" mean?",
+   "options": [
+    "very angry",
+    "very funny",
+    "very fast",
+    "very furry"
+   ],
+   "answer": 1,
+   "explain": "Furious means very angry."
+  },
+  {
+   "id": "en2-words-c19",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word means \"a little bit wet\"?",
+   "options": [
+    "damp",
+    "soaked",
+    "dry",
+    "dusty"
+   ],
+   "answer": 1,
+   "explain": "Damp means a little wet."
+  },
+  {
+   "id": "en2-words-c20",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word fits?\nA group of birds is a ___.",
+   "options": [
+    "flock",
+    "herd",
+    "pack",
+    "bunch"
+   ],
+   "answer": 1,
+   "explain": "A group of birds is a flock."
+  },
+  {
+   "id": "en2-words-c21",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word fits?\nA group of wolves is a ___.",
+   "options": [
+    "pack",
+    "flock",
+    "herd",
+    "school"
+   ],
+   "answer": 1,
+   "explain": "A group of wolves is a pack."
+  },
+  {
+   "id": "en2-words-c22",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word is the odd one out: whisper, mutter, shout, mumble?",
+   "options": [
+    "shout",
+    "whisper",
+    "mutter",
+    "mumble"
+   ],
+   "answer": 1,
+   "explain": "The others are ways to speak quietly."
+  },
+  {
+   "id": "en2-words-c23",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"fragile\" mean?",
+   "options": [
+    "easily broken",
+    "very heavy",
+    "very cheap",
+    "very bright"
+   ],
+   "answer": 1,
+   "explain": "Glass is fragile: it breaks easily."
+  },
+  {
+   "id": "en2-words-c24",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"peculiar\" mean?",
+   "options": [
+    "strange",
+    "delicious",
+    "ordinary",
+    "friendly"
+   ],
+   "answer": 1,
+   "explain": "Peculiar means odd or strange."
+  },
+  {
+   "id": "en2-grammar-01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the best word.\nWe ___ playing outside.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "We are. He is. I am."
+  },
+  {
+   "id": "en2-grammar-02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the best word.\nShe ___ to school every day.",
+   "options": [
+    "walks",
+    "walk",
+    "walking",
+    "to walk"
+   ],
+   "answer": 1,
+   "explain": "She walks. They walk."
+  },
+  {
+   "id": "en2-grammar-03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is an adjective (describing word)?\nThe fluffy kitten slept.",
+   "options": [
+    "fluffy",
+    "kitten",
+    "slept",
+    "the"
+   ],
+   "answer": 1,
+   "explain": "Fluffy describes the kitten."
+  },
+  {
+   "id": "en2-grammar-04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is the verb?\nThe bird sang a song.",
+   "options": [
+    "sang",
+    "bird",
+    "song",
+    "the"
+   ],
+   "answer": 1,
+   "explain": "Sang is what the bird did."
+  },
+  {
+   "id": "en2-grammar-05",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "One baby, two ___",
+   "options": [
+    "babies",
+    "babys",
+    "babyes",
+    "baby"
+   ],
+   "answer": 1,
+   "explain": "Change y to i and add es."
+  },
+  {
+   "id": "en2-grammar-06",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "One child, two ___",
+   "options": [
+    "children",
+    "childs",
+    "childes",
+    "childrens"
+   ],
+   "answer": 1,
+   "explain": "Children is a special plural."
+  },
+  {
+   "id": "en2-grammar-07",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Yesterday we ___ a cake.",
+   "options": [
+    "made",
+    "make",
+    "makes",
+    "making"
+   ],
+   "answer": 1,
+   "explain": "Made is the past tense of make."
+  },
+  {
+   "id": "en2-grammar-08",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word needs a capital letter?\nwe visited perth on a hot day.",
+   "options": [
+    "perth",
+    "visited",
+    "hot",
+    "day"
+   ],
+   "answer": 1,
+   "explain": "Perth is the name of a place."
+  },
+  {
+   "id": "en2-grammar-09",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "\"I am\" can be shortened to ___",
+   "options": [
+    "I'm",
+    "Im",
+    "I'am",
+    "Iam"
+   ],
+   "answer": 1,
+   "explain": "The apostrophe shows where the a was."
+  },
+  {
+   "id": "en2-grammar-10",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which joining word fits best?\nI wore a coat ___ it was cold.",
+   "options": [
+    "because",
+    "but",
+    "or",
+    "so that"
+   ],
+   "answer": 1,
+   "explain": "Because gives the reason."
+  },
+  {
+   "id": "en2-grammar-11",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is a question?",
+   "options": [
+    "Can you swim?",
+    "I can swim.",
+    "Swim to me!",
+    "You swim well."
+   ],
+   "answer": 1,
+   "explain": "A question asks something."
+  },
+  {
+   "id": "en2-grammar-12",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Where do the commas go?",
+   "options": [
+    "I bought milk, eggs and bread.",
+    "I, bought milk eggs and bread.",
+    "I bought, milk eggs, and bread.",
+    "I bought milk eggs and, bread."
+   ],
+   "answer": 1,
+   "explain": "Commas separate things in a list."
+  },
+  {
+   "id": "en2-grammar-n01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nWe ___ to the beach last week.",
+   "options": [
+    "went",
+    "go",
+    "goes",
+    "going"
+   ],
+   "answer": 1,
+   "explain": "Last week is the past, so we use went."
+  },
+  {
+   "id": "en2-grammar-n02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a noun?",
+   "options": [
+    "teacher",
+    "teach",
+    "taught",
+    "teaching"
+   ],
+   "answer": 1,
+   "explain": "A teacher is a person, so it is a noun."
+  },
+  {
+   "id": "en2-grammar-n03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is an adjective?",
+   "options": [
+    "shiny",
+    "shine",
+    "shines",
+    "shined"
+   ],
+   "answer": 1,
+   "explain": "Shiny describes something."
+  },
+  {
+   "id": "en2-grammar-n04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nI saw ___ owl.",
+   "options": [
+    "an",
+    "a",
+    "the an",
+    "any"
+   ],
+   "answer": 1,
+   "explain": "Use an before a vowel sound."
+  },
+  {
+   "id": "en2-grammar-n05",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nI saw ___ bird.",
+   "options": [
+    "a",
+    "an",
+    "anne",
+    "on"
+   ],
+   "answer": 1,
+   "explain": "Use a before a consonant sound."
+  },
+  {
+   "id": "en2-grammar-n06",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nThe cat ___ sleeping.",
+   "options": [
+    "is",
+    "are",
+    "am",
+    "were"
+   ],
+   "answer": 1,
+   "explain": "One cat is."
+  },
+  {
+   "id": "en2-grammar-n07",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence asks a question?",
+   "options": [
+    "Can you swim?",
+    "I can swim.",
+    "Swim fast!",
+    "She swims."
+   ],
+   "answer": 1,
+   "explain": "A question asks something and ends with a question mark."
+  },
+  {
+   "id": "en2-grammar-n08",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which is a proper noun?",
+   "options": [
+    "Melbourne",
+    "city",
+    "river",
+    "school"
+   ],
+   "answer": 1,
+   "explain": "Melbourne is the name of a place."
+  },
+  {
+   "id": "en2-grammar-m09",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nThere are many ___ on the farm.",
+   "options": [
+    "sheep",
+    "sheeps",
+    "sheepes",
+    "shep"
+   ],
+   "answer": 1,
+   "explain": "One sheep, many sheep."
+  },
+  {
+   "id": "en2-grammar-m10",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nThe ___ fell off the trees.",
+   "options": [
+    "leaves",
+    "leafs",
+    "leafes",
+    "leavs"
+   ],
+   "answer": 1,
+   "explain": "One leaf, two leaves."
+  },
+  {
+   "id": "en2-grammar-m11",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word is an adverb (tells how)?",
+   "options": [
+    "slowly",
+    "slow",
+    "slower",
+    "slowest"
+   ],
+   "answer": 1,
+   "explain": "Slowly tells how something is done."
+  },
+  {
+   "id": "en2-grammar-m12",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\n\"___ is my book,\" said Ann.",
+   "options": [
+    "This",
+    "These",
+    "Those",
+    "Them"
+   ],
+   "answer": 1,
+   "explain": "This is used for one thing that is near."
+  },
+  {
+   "id": "en2-grammar-m13",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence uses commas correctly in a list?",
+   "options": [
+    "I like apples, pears and grapes.",
+    "I like, apples pears and grapes.",
+    "I like apples pears, and, grapes.",
+    "I, like apples pears and grapes."
+   ],
+   "answer": 1,
+   "explain": "Commas separate items in a list."
+  },
+  {
+   "id": "en2-grammar-m14",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nShe ___ her bike every day.",
+   "options": [
+    "rides",
+    "ride",
+    "riding",
+    "rided"
+   ],
+   "answer": 1,
+   "explain": "She rides every day."
+  },
+  {
+   "id": "en2-grammar-m15",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nYesterday we ___ a movie.",
+   "options": [
+    "saw",
+    "seen",
+    "see",
+    "sawed"
+   ],
+   "answer": 1,
+   "explain": "The past of see is saw."
+  },
+  {
+   "id": "en2-grammar-m16",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which is the best joining word?\nI wore a hat ___ it was sunny.",
+   "options": [
+    "because",
+    "but",
+    "or",
+    "until"
+   ],
+   "answer": 1,
+   "explain": "Because gives the reason."
+  },
+  {
+   "id": "en2-grammar-c17",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence has speech marks in the right place?",
+   "options": [
+    "\"Come inside,\" said Dad.",
+    "\"Come inside, said Dad.\"",
+    "Come inside, \"said Dad.\"",
+    "\"Come\" inside, said Dad."
+   ],
+   "answer": 1,
+   "explain": "Speech marks go around the words that are spoken."
+  },
+  {
+   "id": "en2-grammar-c18",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nThe dog hurt ___ paw.",
+   "options": [
+    "its",
+    "it's",
+    "its'",
+    "it is"
+   ],
+   "answer": 1,
+   "explain": "Its (no apostrophe) means belonging to it."
+  },
+  {
+   "id": "en2-grammar-c19",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "The girl's bag is red.",
+    "The girls bag is red.",
+    "The girl's bag's is red.",
+    "The girls' bag are red."
+   ],
+   "answer": 1,
+   "explain": "One girl owns the bag, so we write girl's."
+  },
+  {
+   "id": "en2-grammar-c20",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nHe ___ the ball over the fence.",
+   "options": [
+    "threw",
+    "throwed",
+    "through",
+    "thrown"
+   ],
+   "answer": 1,
+   "explain": "The past of throw is threw."
+  },
+  {
+   "id": "en2-grammar-c21",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nMy brother is the ___ in our family.",
+   "options": [
+    "tallest",
+    "taller",
+    "most tall",
+    "tall"
+   ],
+   "answer": 1,
+   "explain": "Use -est to compare three or more."
+  },
+  {
+   "id": "en2-grammar-c22",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is a verb in this sentence?\nThe kids splashed in the pool.",
+   "options": [
+    "splashed",
+    "kids",
+    "pool",
+    "the"
+   ],
+   "answer": 1,
+   "explain": "Splashed is the action."
+  },
+  {
+   "id": "en2-grammar-c23",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nWe have ___ our homework.",
+   "options": [
+    "done",
+    "did",
+    "do",
+    "doed"
+   ],
+   "answer": 1,
+   "explain": "With have, we use done."
+  },
+  {
+   "id": "en2-grammar-c24",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is a conjunction (joining word)?",
+   "options": [
+    "although",
+    "apple",
+    "already",
+    "across"
+   ],
+   "answer": 1,
+   "explain": "Although joins two ideas."
+  },
+  {
+   "id": "en2-reading-01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What did Noah give the seed?",
+   "options": [
+    "water",
+    "milk",
+    "food",
+    "a blanket"
+   ],
+   "answer": 1,
+   "explain": "He gave it water every day.",
+   "passage": "Noah planted a seed in a pot. He gave it water every day. For a week, nothing happened. Noah did not give up. On the ninth day, a tiny green shoot popped out of the soil."
+  },
+  {
+   "id": "en2-reading-02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What popped out of the soil?",
+   "options": [
+    "a green shoot",
+    "a worm",
+    "a flower",
+    "a stone"
+   ],
+   "answer": 1,
+   "explain": "A tiny green shoot popped out.",
+   "passage": "Noah planted a seed in a pot. He gave it water every day. For a week, nothing happened. Noah did not give up. On the ninth day, a tiny green shoot popped out of the soil."
+  },
+  {
+   "id": "en2-reading-03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Which word best describes Noah?",
+   "options": [
+    "patient",
+    "lazy",
+    "angry",
+    "careless"
+   ],
+   "answer": 1,
+   "explain": "He kept caring for the seed and did not give up.",
+   "passage": "Noah planted a seed in a pot. He gave it water every day. For a week, nothing happened. Noah did not give up. On the ninth day, a tiny green shoot popped out of the soil."
+  },
+  {
+   "id": "en2-reading-04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What does an echidna do when it is scared?",
+   "options": [
+    "curls into a ball",
+    "climbs a tree",
+    "runs fast",
+    "sings"
+   ],
+   "answer": 1,
+   "explain": "It curls into a ball.",
+   "passage": "Echidnas are covered in sharp spines. When an echidna is scared, it curls into a ball. It has a long sticky tongue for catching ants. A baby echidna is called a puggle."
+  },
+  {
+   "id": "en2-reading-05",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What is a puggle?",
+   "options": [
+    "a baby echidna",
+    "a sharp spine",
+    "a kind of ant",
+    "a sticky tongue"
+   ],
+   "answer": 1,
+   "explain": "A baby echidna is called a puggle.",
+   "passage": "Echidnas are covered in sharp spines. When an echidna is scared, it curls into a ball. It has a long sticky tongue for catching ants. A baby echidna is called a puggle."
+  },
+  {
+   "id": "en2-reading-06",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why is a sticky tongue useful?",
+   "options": [
+    "It helps catch ants.",
+    "It keeps it warm.",
+    "It helps it swim.",
+    "It scares dogs."
+   ],
+   "answer": 1,
+   "explain": "The ants stick to the tongue.",
+   "passage": "Echidnas are covered in sharp spines. When an echidna is scared, it curls into a ball. It has a long sticky tongue for catching ants. A baby echidna is called a puggle."
+  },
+  {
+   "id": "en2-reading-07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Where did Zara run?",
+   "options": [
+    "to the bus stop",
+    "to the beach",
+    "to her room",
+    "to the shop"
+   ],
+   "answer": 1,
+   "explain": "She ran to the bus stop.",
+   "passage": "\"Hurry up, Zara!\" called Dad. Zara grabbed her bag and ran to the bus stop. She looked down. One shoe was red and one shoe was blue! Zara giggled. \"It is a new fashion,\" she said."
+  },
+  {
+   "id": "en2-reading-08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What was funny?",
+   "options": [
+    "Her shoes did not match.",
+    "She forgot her bag.",
+    "Dad was asleep.",
+    "The bus was blue."
+   ],
+   "answer": 1,
+   "explain": "One shoe was red and one was blue.",
+   "passage": "\"Hurry up, Zara!\" called Dad. Zara grabbed her bag and ran to the bus stop. She looked down. One shoe was red and one shoe was blue! Zara giggled. \"It is a new fashion,\" she said."
+  },
+  {
+   "id": "en2-reading-09",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why did Zara put on the wrong shoes?",
+   "options": [
+    "She was in a hurry.",
+    "She had no other shoes.",
+    "Dad told her to.",
+    "She lost her bag."
+   ],
+   "answer": 1,
+   "explain": "Dad called \"Hurry up\", so she was rushing.",
+   "passage": "\"Hurry up, Zara!\" called Dad. Zara grabbed her bag and ran to the bus stop. She looked down. One shoe was red and one shoe was blue! Zara giggled. \"It is a new fashion,\" she said."
+  },
+  {
+   "id": "en2-reading-10",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What do you do first?",
+   "options": [
+    "wash the fruit",
+    "cut the fruit",
+    "get a stick",
+    "open the fridge"
+   ],
+   "answer": 1,
+   "explain": "The first step is to wash the fruit.",
+   "passage": "To make a fruit stick, first wash the fruit. Next, ask an adult to help you cut it. Then push the pieces onto a stick. Last, put it in the fridge to get cold."
+  },
+  {
+   "id": "en2-reading-11",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Who should help you cut?",
+   "options": [
+    "an adult",
+    "a baby",
+    "a pet",
+    "nobody"
+   ],
+   "answer": 1,
+   "explain": "The text says to ask an adult.",
+   "passage": "To make a fruit stick, first wash the fruit. Next, ask an adult to help you cut it. Then push the pieces onto a stick. Last, put it in the fridge to get cold."
+  },
+  {
+   "id": "en2-reading-12",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What kind of text is this?",
+   "options": [
+    "instructions",
+    "a poem",
+    "a letter",
+    "a story about a pet"
+   ],
+   "answer": 1,
+   "explain": "It tells you the steps for making something.",
+   "passage": "To make a fruit stick, first wash the fruit. Next, ask an adult to help you cut it. Then push the pieces onto a stick. Last, put it in the fridge to get cold."
+  },
+  {
+   "id": "en2-reading-n01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What did the class see first?",
+   "options": [
+    "lions",
+    "penguins",
+    "giraffes",
+    "monkeys"
+   ],
+   "answer": 1,
+   "explain": "First they saw the lions.",
+   "passage": "Ella's class went to the zoo. First they saw the lions sleeping in the sun. Then they watched the penguins swim. Ella liked the giraffes best because they were so tall."
+  },
+  {
+   "id": "en2-reading-n02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What were the penguins doing?",
+   "options": [
+    "swimming",
+    "sleeping",
+    "eating",
+    "flying"
+   ],
+   "answer": 1,
+   "explain": "They watched the penguins swim.",
+   "passage": "Ella's class went to the zoo. First they saw the lions sleeping in the sun. Then they watched the penguins swim. Ella liked the giraffes best because they were so tall."
+  },
+  {
+   "id": "en2-reading-n03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Why did Ella like the giraffes?",
+   "options": [
+    "They were so tall.",
+    "They were sleeping.",
+    "They could swim.",
+    "They were funny."
+   ],
+   "answer": 1,
+   "explain": "She liked them because they were so tall.",
+   "passage": "Ella's class went to the zoo. First they saw the lions sleeping in the sun. Then they watched the penguins swim. Ella liked the giraffes best because they were so tall."
+  },
+  {
+   "id": "en2-reading-n04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What happened in the night?",
+   "options": [
+    "A strong wind blew.",
+    "It snowed.",
+    "There was a party.",
+    "A dog got out."
+   ],
+   "answer": 1,
+   "explain": "The wind blew hard all night.",
+   "passage": "The wind blew hard all night. In the morning, Dad found the bin lying on its side. Rubbish was all over the lawn. \"Time to tidy up,\" he sighed."
+  },
+  {
+   "id": "en2-reading-n05",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Why was rubbish on the lawn?",
+   "options": [
+    "The wind knocked the bin over.",
+    "Dad threw it there.",
+    "The dog dug it up.",
+    "The kids played with it."
+   ],
+   "answer": 1,
+   "explain": "The bin was lying on its side.",
+   "passage": "The wind blew hard all night. In the morning, Dad found the bin lying on its side. Rubbish was all over the lawn. \"Time to tidy up,\" he sighed."
+  },
+  {
+   "id": "en2-reading-n06",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "How did Dad feel about tidying up?",
+   "options": [
+    "not very happy",
+    "excited",
+    "scared",
+    "proud"
+   ],
+   "answer": 1,
+   "explain": "He sighed, which shows he was not happy about it.",
+   "passage": "The wind blew hard all night. In the morning, Dad found the bin lying on its side. Rubbish was all over the lawn. \"Time to tidy up,\" he sighed."
+  },
+  {
+   "id": "en2-reading-m07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why do koalas sleep so much?",
+   "options": [
+    "Their food gives them little energy.",
+    "They are lazy.",
+    "They are nocturnal.",
+    "They are always cold."
+   ],
+   "answer": 1,
+   "explain": "Gum leaves have little energy, so koalas rest a lot.",
+   "passage": "Koalas live in eucalyptus trees in eastern Australia. They eat gum leaves, which are tough and have little energy. That is why koalas sleep for up to 20 hours a day. Koalas rarely drink, because they get most of their water from the leaves."
+  },
+  {
+   "id": "en2-reading-m08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Where do koalas get most of their water?",
+   "options": [
+    "from the leaves",
+    "from rivers",
+    "from rain",
+    "from puddles"
+   ],
+   "answer": 1,
+   "explain": "They get most of their water from the leaves.",
+   "passage": "Koalas live in eucalyptus trees in eastern Australia. They eat gum leaves, which are tough and have little energy. That is why koalas sleep for up to 20 hours a day. Koalas rarely drink, because they get most of their water from the leaves."
+  },
+  {
+   "id": "en2-reading-m09",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Which word means the same as \"rarely\" in the passage?",
+   "options": [
+    "hardly ever",
+    "often",
+    "always",
+    "quickly"
+   ],
+   "answer": 1,
+   "explain": "Rarely means hardly ever.",
+   "passage": "Koalas live in eucalyptus trees in eastern Australia. They eat gum leaves, which are tough and have little energy. That is why koalas sleep for up to 20 hours a day. Koalas rarely drink, because they get most of their water from the leaves."
+  },
+  {
+   "id": "en2-reading-m10",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What did Mia want to buy?",
+   "options": [
+    "a book about space",
+    "a toy rocket",
+    "a new bag",
+    "a pencil case"
+   ],
+   "answer": 1,
+   "explain": "She wanted a new book about space.",
+   "passage": "Mia saved her pocket money for six weeks. She wanted to buy a new book about space. When she finally had enough, she ran to the shop. But the book was sold out! The shop owner said a new box would come on Friday."
+  },
+  {
+   "id": "en2-reading-m11",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why couldn't Mia buy the book?",
+   "options": [
+    "It was sold out.",
+    "She did not have enough money.",
+    "The shop was closed.",
+    "She lost her money."
+   ],
+   "answer": 1,
+   "explain": "The book was sold out.",
+   "passage": "Mia saved her pocket money for six weeks. She wanted to buy a new book about space. When she finally had enough, she ran to the shop. But the book was sold out! The shop owner said a new box would come on Friday."
+  },
+  {
+   "id": "en2-reading-m12",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What will probably happen on Friday?",
+   "options": [
+    "Mia will go back to buy the book.",
+    "Mia will give up.",
+    "The shop will close.",
+    "Mia will spend her money on lollies."
+   ],
+   "answer": 1,
+   "explain": "New books arrive on Friday, so she can buy one then.",
+   "passage": "Mia saved her pocket money for six weeks. She wanted to buy a new book about space. When she finally had enough, she ran to the shop. But the book was sold out! The shop owner said a new box would come on Friday."
+  },
+  {
+   "id": "en2-reading-c13",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why do the crabs travel to the sea?",
+   "options": [
+    "to lay their eggs",
+    "to find food",
+    "to escape the rain",
+    "to look for shells"
+   ],
+   "answer": 1,
+   "explain": "They go to lay their eggs in the ocean.",
+   "passage": "Every year, millions of red crabs on Christmas Island march from the forest to the sea. They travel at the start of the wet season to lay their eggs in the ocean. Roads are closed and special bridges are built so the crabs can cross safely. Some people call it one of the wonders of the natural world."
+  },
+  {
+   "id": "en2-reading-c14",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why are roads closed?",
+   "options": [
+    "to keep the crabs safe",
+    "because of floods",
+    "to build bridges for cars",
+    "because it is Christmas"
+   ],
+   "answer": 1,
+   "explain": "Closing roads stops crabs being run over.",
+   "passage": "Every year, millions of red crabs on Christmas Island march from the forest to the sea. They travel at the start of the wet season to lay their eggs in the ocean. Roads are closed and special bridges are built so the crabs can cross safely. Some people call it one of the wonders of the natural world."
+  },
+  {
+   "id": "en2-reading-c15",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "When do the crabs march?",
+   "options": [
+    "at the start of the wet season",
+    "in the middle of winter",
+    "on Christmas Day",
+    "every night"
+   ],
+   "answer": 1,
+   "explain": "They travel at the start of the wet season.",
+   "passage": "Every year, millions of red crabs on Christmas Island march from the forest to the sea. They travel at the start of the wet season to lay their eggs in the ocean. Roads are closed and special bridges are built so the crabs can cross safely. Some people call it one of the wonders of the natural world."
+  },
+  {
+   "id": "en2-reading-c16",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"wonders\" mean here?",
+   "options": [
+    "amazing things",
+    "questions",
+    "mistakes",
+    "dangers"
+   ],
+   "answer": 1,
+   "explain": "A wonder of the natural world is something amazing.",
+   "passage": "Every year, millions of red crabs on Christmas Island march from the forest to the sea. They travel at the start of the wet season to lay their eggs in the ocean. Roads are closed and special bridges are built so the crabs can cross safely. Some people call it one of the wonders of the natural world."
+  },
+  {
+   "id": "en2-reading-c17",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "How was Toby feeling at first?",
+   "options": [
+    "nervous",
+    "bored",
+    "angry",
+    "sleepy"
+   ],
+   "answer": 1,
+   "explain": "His legs were shaking, which shows he was nervous.",
+   "passage": "Toby stared at the diving board. It looked much higher now than it had from the ground. His legs were shaking. Below, his swimming teacher gave him a thumbs up. Toby took a deep breath, counted to three and jumped."
+  },
+  {
+   "id": "en2-reading-c18",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why did the board look higher?",
+   "options": [
+    "He was standing on top of it.",
+    "It had been made taller.",
+    "He was very short.",
+    "The pool was empty."
+   ],
+   "answer": 1,
+   "explain": "Things look higher when you are up on them.",
+   "passage": "Toby stared at the diving board. It looked much higher now than it had from the ground. His legs were shaking. Below, his swimming teacher gave him a thumbs up. Toby took a deep breath, counted to three and jumped."
+  },
+  {
+   "id": "en2-reading-c19",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What helped Toby be brave?",
+   "options": [
+    "his teacher's thumbs up",
+    "a loud noise",
+    "his friend pushing him",
+    "a prize"
+   ],
+   "answer": 1,
+   "explain": "The thumbs up encouraged him.",
+   "passage": "Toby stared at the diving board. It looked much higher now than it had from the ground. His legs were shaking. Below, his swimming teacher gave him a thumbs up. Toby took a deep breath, counted to three and jumped."
+  },
+  {
+   "id": "en2-reading-c20",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What did Toby do in the end?",
+   "options": [
+    "He jumped.",
+    "He climbed down.",
+    "He cried.",
+    "He walked away."
+   ],
+   "answer": 1,
+   "explain": "He counted to three and jumped.",
+   "passage": "Toby stared at the diving board. It looked much higher now than it had from the ground. His legs were shaking. Below, his swimming teacher gave him a thumbs up. Toby took a deep breath, counted to three and jumped."
+  },
+  {
+   "id": "en2-reading-c21",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "When is the shadow shortest?",
+   "options": [
+    "at midday",
+    "in the morning",
+    "in the afternoon",
+    "at night"
+   ],
+   "answer": 1,
+   "explain": "At midday the shadow was short.",
+   "passage": "Long ago, people told the time using the sun. They put a stick in the ground and watched its shadow. In the morning the shadow was long. At midday it was short. In the afternoon it grew long again. This simple clock is called a sundial."
+  },
+  {
+   "id": "en2-reading-c22",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is a sundial?",
+   "options": [
+    "a clock that uses the sun's shadow",
+    "a type of watch",
+    "a sun hat",
+    "a weather report"
+   ],
+   "answer": 1,
+   "explain": "A sundial tells the time with a shadow.",
+   "passage": "Long ago, people told the time using the sun. They put a stick in the ground and watched its shadow. In the morning the shadow was long. At midday it was short. In the afternoon it grew long again. This simple clock is called a sundial."
+  },
+  {
+   "id": "en2-reading-c23",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why would a sundial not work at night?",
+   "options": [
+    "There is no sunlight to make a shadow.",
+    "The stick falls over.",
+    "It is too cold.",
+    "People are asleep."
+   ],
+   "answer": 1,
+   "explain": "A sundial needs the sun to make a shadow.",
+   "passage": "Long ago, people told the time using the sun. They put a stick in the ground and watched its shadow. In the morning the shadow was long. At midday it was short. In the afternoon it grew long again. This simple clock is called a sundial."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+// Year 2 Thinking skills (hand-written).
+
+@arguments normal
+The library rule is: "Books must be returned in two weeks." Zoe borrowed a book 3 weeks ago and still has it. Which is true?|Zoe's book is late.|Zoe's book is early.|Zoe returned the book.|Zoe has no book.|Three weeks is longer than two weeks.
+All the students in Room 5 have a blue hat. Omar is in Room 5. Which must be true?|Omar has a blue hat.|Omar has a red hat.|Omar is in Room 6.|Omar has no hat.|Every Room 5 student has a blue hat.
+If the dog is wet, it has been in the pool. The dog is wet. Which is true?|The dog has been in the pool.|The dog is dry.|The dog is asleep.|The dog has never swum.|The rule says a wet dog has been in the pool.
+Lily: "We should walk to school because it is good exercise." Which statement best supports Lily?|Walking keeps our hearts healthy.|The car is red.|School starts at 9.|Some kids ride scooters.|This shows walking is good exercise.
+The bakery sells out of bread every day by 10 am. Sam arrives at 11 am. What will most likely happen?|There will be no bread left.|Sam will get fresh bread.|The bakery will be closed forever.|Sam will bake the bread.|It always sells out by 10 am.
+Ben's teacher says: "Everyone who reads 10 books gets a sticker." Ben read 12 books. Which is true?|Ben gets a sticker.|Ben does not get a sticker.|Ben read too many books.|Ben needs to read 20 books.|12 is more than 10, so Ben gets one.
+Which reason best explains why ice cream melts on a hot day?|Heat turns it from solid to liquid.|It is sad.|The cone is too small.|The shop is far away.|Heat melts ice cream.
+Every Tuesday, the class has art. Today the class has art. Which might be true?|Today might be Tuesday.|Today must be Tuesday.|Today cannot be Tuesday.|The class has no art.|They might also have art on other days.
+
+@arguments medium
+Aisha: "Cats are better than dogs because they are quieter." Which statement weakens Aisha's argument?|Some cats meow loudly all night.|Cats like to sleep.|Dogs need walks.|Cats are soft.|If some cats are loud, quietness is not a strong reason.
+Mr Lee: "If the sky is clear tonight, we will see the stars." We did not see the stars. Which is most likely true?|The sky was not clear.|The sky was clear.|There are no stars.|Mr Lee was asleep.|Seeing no stars suggests clouds were in the way.
+Kai says: "My sister must be home because her bike is here." Which fact would show Kai might be wrong?|His sister walked to her friend's house today.|The bike is blue.|His sister likes biking.|The bike has a bell.|She might be out without the bike.
+Zoe thinks bananas make her run faster. Which test would best check her idea?|Run races on days with and without bananas and compare the times.|Eat ten bananas at once.|Ask friends if they like bananas.|Run once with a banana.|Comparing with and without is a fair test.
+Only people taller than 120 cm can ride the roller coaster. Noah rode it. Which must be true?|Noah is taller than 120 cm.|Noah is shorter than 120 cm.|Noah is 120 cm exactly.|Noah did not ride it.|Only people over 120 cm can ride.
+Ella: "It is going to rain because I can see dark clouds." Which fact would make Ella's reasoning stronger?|The weather report says rain is coming.|Ella has a red umbrella.|It rained last week.|Clouds are in the sky most days.|The forecast supports her prediction.
+Sam says: "Everyone in my class likes pizza." Which fact would prove Sam wrong?|Jo is in Sam's class and does not like pizza.|Sam's dad does not like pizza.|Pizza can be very hot.|Most people like pizza.|One classmate who dislikes pizza proves "everyone" is wrong.
+Mia found that the plant near the window grew taller than the one in the cupboard. What is the best conclusion?|Light may help plants grow.|Cupboards are cold.|Plants hate windows.|All plants are tall.|The plant with more light grew taller.
+
+@arguments challenge
+Leo: "If I study, I will pass the spelling test." Leo passed the test. Which is true?|We cannot be sure Leo studied.|Leo definitely studied.|Leo did not study.|The test was hard.|He might have passed for other reasons.
+Mum says: "Every time I bake, the kitchen smells of cinnamon." The kitchen smells of cinnamon. Which is true?|Mum might be baking, but something else could cause the smell.|Mum is definitely baking.|Mum is not baking.|There is no cinnamon.|The rule goes one way: baking causes the smell.
+Ruby and Jack talk about the class pet. Ruby: "All the fish in the tank are gold, so this fish from the tank is gold." Jack: "This fish is gold, so it must be from the tank." Who is reasoning correctly?|Ruby only|Jack only|Both|Neither|Ruby is right. A gold fish could come from somewhere else.
+Which statement best supports "Wearing a helmet keeps cyclists safer"?|Helmets protect the head in falls.|Helmets come in many colours.|Some cyclists ride fast.|Bikes have two wheels.|Protecting the head makes cyclists safer.
+Tim: "We should have a longer lunch because kids play better games." Which statement weakens Tim's argument?|Longer lunches mean school finishes later.|Kids love games.|Lunch is fun.|Handball is popular.|A cost of the idea makes it weaker.
+At a party, all the children who wore hats got a lolly. Mia did not get a lolly. Which must be true?|Mia did not wear a hat.|Mia wore a hat.|Mia was not at the party.|Mia does not like lollies.|If she had worn a hat, she would have got a lolly.
+A survey asked 5 children if they like broccoli. 4 said no. Lily says: "Most children in Australia hate broccoli." What is wrong with Lily's idea?|Five children is too few to tell about all children.|She asked too many children.|Broccoli is green.|Nothing is wrong.|A tiny survey cannot show what all children think.
+"The road is wet, so it must have rained." Which fact best shows this might be wrong?|A street sweeper just washed the road.|The road is black.|Rain is common in winter.|Cars drive on roads.|Something else could have made the road wet.
+
+@analogies normal
+Puppy is to dog as kitten is to ...|cat|mouse|milk|fur|A young dog is a puppy; a young cat is a kitten.
+Shoe is to foot as ring is to ...|finger|ear|neck|wrist|A ring goes on a finger.
+Wet is to dry as full is to ...|empty|heavy|round|large|Wet/dry and full/empty are opposites.
+Chef is to kitchen as teacher is to ...|classroom|hospital|farm|garage|A chef works in a kitchen; a teacher works in a classroom.
+Which word does not belong: circle, square, triangle, cube?|cube|circle|square|triangle|A cube is a 3D shape. The others are flat.
+Which word does not belong: hammer, saw, drill, carrot?|carrot|hammer|saw|drill|A carrot is not a tool.
+Grass is to green as sky is to ...|blue|cloud|sun|high|Grass is green; the sky is blue.
+Bee is to hive as ant is to ...|nest|honey|leaf|ladybird|Bees live in hives; ants live in nests.
+
+@analogies medium
+Author is to book as artist is to ...|painting|brush|gallery|colour|An author makes a book; an artist makes a painting.
+Thermometer is to temperature as clock is to ...|time|hands|alarm|wall|A thermometer measures temperature; a clock measures time.
+Which word does not belong: whisper, shout, yell, scream?|whisper|shout|yell|scream|Whisper is quiet. The others are loud.
+Which word does not belong: oak, gum, pine, rose?|rose|oak|gum|pine|A rose is a flower. The others are trees.
+Joey is to kangaroo as chick is to ...|hen|egg|feather|nest|A baby kangaroo is a joey; a baby hen is a chick.
+Pages are to book as leaves are to ...|tree|garden|wind|green|A book has pages; a tree has leaves.
+Doctor is to patient as teacher is to ...|student|school|lesson|desk|A doctor helps patients; a teacher helps students.
+Winter is to cold as summer is to ...|hot|beach|holiday|rain|Winter is cold; summer is hot.
+
+@analogies challenge
+Brick is to wall as page is to ...|book|pen|paper|word|Bricks make a wall; pages make a book.
+Thirsty is to drink as tired is to ...|sleep|eat|run|yawn|When thirsty you drink; when tired you sleep.
+Which word does not belong: quick, fast, rapid, slow?|slow|quick|fast|rapid|The others mean fast.
+Which word does not belong: violin, guitar, drum, harp?|drum|violin|guitar|harp|Violin, guitar and harp have strings.
+Pilot is to plane as captain is to ...|ship|car|team|uniform|A pilot flies a plane; a captain commands a ship.
+Ten is to five as eight is to ...|four|six|two|sixteen|Five is half of ten; four is half of eight.
+Pen is to ink as car is to ...|fuel|road|wheel|driver|A pen needs ink to work; a car needs fuel.
+Begin is to end as start is to ...|finish|go|race|first|Begin/end and start/finish are opposites.
+
+@logic normal
+I am a 2-digit number. My tens digit is 3. My ones digit is 1 more than my tens digit. What am I?|34|43|33|31|Tens is 3, ones is 4: 34.
+Four children line up. Sam is first. Lily is last. Mia is right behind Sam. Where is Jack?|third|first|second|last|Sam, Mia, Jack, Lily.
+
+@logic medium
+Ava, Ben and Cara each like one sport: tennis, swimming or cricket. Ava does not like water. Ben likes cricket. What does Ava like?|tennis|swimming|cricket|You cannot tell|Ben has cricket. Ava does not like water, so not swimming. Ava likes tennis.
+I am a shape. I have 4 sides. All my sides are equal. I am not a square. My corners are not right angles. What am I?|a rhombus|a rectangle|a triangle|a circle|A rhombus has 4 equal sides but its corners need not be right angles.
+
+@logic challenge
+A box has red, blue and yellow counters. There are more red than blue. There are more blue than yellow. Which colour has the fewest?|yellow|red|blue|You cannot tell|Red > blue > yellow, so yellow has the fewest.
+Ella is older than Sam. Sam is older than Ben. Mia is older than Ella. Who is the youngest?|Ben|Sam|Ella|Mia|In order: Mia, Ella, Sam, Ben.
+
+@problems normal
+Each bag has 5 marbles. How many marbles are in 4 bags?|20|9|15|25|5 + 5 + 5 + 5 = 20.
+A movie starts at 3 o'clock and lasts 2 hours. When does it finish?|5 o'clock|4 o'clock|6 o'clock|2 o'clock|3 + 2 = 5 o'clock.
+
+@problems medium
+Sam has 3 shirts and 2 pairs of shorts. How many different outfits can he wear?|6|5|3|8|Each shirt goes with 2 shorts: 3 × 2 = 6.
+A frog jumps 3 steps forward and 1 step back each turn. Where is it after 3 turns?|6 steps forward|9 steps forward|3 steps forward|12 steps forward|Each turn moves 2 steps: 3 × 2 = 6.
+
+@problems challenge
+There are 12 children. Half of them have a dog. Half of the dog owners also have a cat. How many have a cat and a dog?|3|6|4|2|Half of 12 is 6. Half of 6 is 3.
+A fence has 5 posts in a straight line, 2 metres apart. How long is the fence?|8 metres|10 metres|12 metres|6 metres|5 posts make 4 gaps: 4 × 2 = 8 metres.

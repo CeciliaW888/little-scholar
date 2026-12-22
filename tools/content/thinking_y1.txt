@@ -1,0 +1,86 @@
+// Year 1 Thinking skills (hand-written). Generated patterns, codes,
+// ordering and time puzzles are added by generate_thinking.py.
+
+@arguments normal
+Mum says: "If it rains, we will stay inside." It is raining. What will happen?|They will stay inside.|They will go to the beach.|They will play outside.|They will buy an umbrella.|Mum's rule says rain means staying inside.
+All the cats in the house are black. Tiger is a cat in the house. What colour is Tiger?|black|white|orange|You cannot tell|Every cat in the house is black, so Tiger is black.
+Sam says: "I need my hat because it is sunny." Why does Sam need a hat?|It is sunny.|It is raining.|It is his birthday.|He is cold.|Sam gives the reason: it is sunny.
+The shop is closed on Sundays. Today is Sunday. Which is true?|The shop is closed today.|The shop is open today.|The shop is closed every day.|The shop is new.|The shop is always closed on Sundays.
+Only children with a ticket can go on the ride. Ava has no ticket. Which is true?|Ava cannot go on the ride.|Ava can go on the ride.|Ava is too short.|Ava does not like rides.|Without a ticket, Ava cannot go.
+Every bird in the picture has wings. A robin is in the picture. Which must be true?|The robin has wings.|The robin can talk.|The robin is red.|The robin is asleep.|All the birds in the picture have wings.
+Leo says: "I will eat my apple at lunch." It is now lunch. What should Leo do?|eat his apple|go home|eat his apple tomorrow|throw his apple away|Leo planned to eat it at lunch.
+The plant got no water for weeks. It drooped. What is the best reason it drooped?|It had no water.|It was too happy.|It was painted.|It was too cold to grow flowers.|Plants droop without water.
+
+@arguments medium
+Ben says: "All my toys are in the box." Ben's teddy is a toy. Which must be true?|The teddy is in the box.|The teddy is on the bed.|The teddy is new.|The box is red.|If all his toys are in the box, the teddy is too.
+Mia always wears a raincoat when it rains. Mia is wearing a raincoat. Which might be true?|It might be raining.|It must be sunny.|It must be night.|Mia has no raincoat.|She wears it when it rains, but she might wear it at other times too.
+Zoe says: "Dogs are the best pets because they can fetch." Which reason would best support Zoe?|Dogs can learn many tricks.|Cats sleep a lot.|Fish are quiet.|Some dogs are brown.|More things dogs can do supports her idea.
+The teacher says: "If you finish your work, you can read a book." Kai finished his work. What can Kai do?|read a book|go home|play outside|have lunch|Finishing work means he can read.
+Tom: "The lights are off, so nobody is home." Which fact shows Tom could be wrong?|Grandpa is asleep inside with the lights off.|The car is in the garage and the lights are on.|The door is red.|It is daytime and very sunny.|Someone could be home with the lights off.
+All the red apples are sweet. This apple is sweet. Which is true?|It might be red, but we cannot be sure.|It must be red.|It must be green.|It cannot be red.|Other apples can be sweet too, so we cannot be sure.
+Ruby wants to prove that her plant grows faster in the sun. What should she do?|put one plant in the sun and one in the shade|give it lots of water|paint the pot|plant it at night|Comparing sun and shade tests her idea.
+Jack says the pool will be cold because it is winter. Which fact makes Jack's idea stronger?|The pool is outdoors with no heater.|The pool is heated.|The pool is blue.|The pool has a slide.|An unheated outdoor pool is cold in winter.
+
+@arguments challenge
+Anna: "All the children who play soccer have boots. Sam has boots, so Sam plays soccer." Is Anna right?|No, other children may have boots too.|Yes, Sam must play soccer.|Yes, boots are for soccer only.|No, Sam has no boots.|Having boots does not prove Sam plays soccer.
+Mum: "If you eat your veggies, you get dessert." Lily got dessert. Which must be true?|We cannot be sure she ate her veggies.|Lily did not eat her veggies.|Lily ate no dinner.|Mum forgot the rule.|Mum did not say veggies are the only way to get dessert.
+Which statement would show that "all swans are white" is wrong?|A black swan is seen in Perth.|A white swan is seen in a lake.|Swans can swim.|Ducks are white too.|One black swan proves not all swans are white.
+Noah: "I won the race because I wore my lucky socks." Which is the best reason to doubt Noah?|He also trained every day.|His socks are green.|The race was on Monday.|He likes socks.|He might have won because of training, not socks.
+At the party, everyone who had cake also had juice. Ella had juice. Which is true?|Ella may or may not have had cake.|Ella had cake.|Ella had no cake.|Ella had no juice.|People without cake might have had juice too.
+Kai: "My dog barks at every stranger." The dog did not bark at the man at the door. Which is most likely?|The man is not a stranger to the dog.|The dog is asleep forever.|The man is a stranger.|Kai has no dog.|If the dog barks at all strangers, the man is probably known.
+Two friends argue. Ava: "It is cold, so we should wear jumpers." Ben: "It is cold, so we should eat ice cream." Who gives the better reason?|Ava|Ben|Both|Neither|Jumpers keep you warm when it is cold.
+A sign says: "Only Year 1 students may use this playground." Mia uses the playground. If everyone follows the sign, which must be true?|Mia is in Year 1.|Mia is in Year 2.|Mia is a teacher.|Mia is in Year 6.|Only Year 1 students use it.
+
+@analogies normal
+Bird is to nest as dog is to ...|kennel|bone|tail|bark|A bird lives in a nest; a dog lives in a kennel.
+Hot is to cold as day is to ...|night|sun|morning|light|Hot and cold are opposites; so are day and night.
+Cow is to calf as sheep is to ...|lamb|kid|foal|wool|A baby cow is a calf; a baby sheep is a lamb.
+Hand is to glove as foot is to ...|sock|leg|toe|hat|A glove goes on a hand; a sock goes on a foot.
+Which word does not belong: car, bus, train, apple?|apple|car|bus|train|An apple is food. The others are transport.
+Which word does not belong: one, two, blue, four?|blue|one|two|four|Blue is a colour. The others are numbers.
+Up is to down as in is to ...|out|on|under|over|Up/down and in/out are opposites.
+Fish is to swim as bird is to ...|fly|feather|nest|egg|Fish swim; birds fly.
+
+@analogies medium
+Eye is to see as ear is to ...|hear|smell|taste|sound|You see with eyes and hear with ears.
+Pen is to write as scissors are to ...|cut|draw|glue|paper|Pens write; scissors cut.
+Kangaroo is to hop as snake is to ...|slither|run|fly|climb|Kangaroos hop; snakes slither.
+Which word does not belong: spoon, fork, knife, pillow?|pillow|spoon|fork|knife|A pillow is not used for eating.
+Which word does not belong: summer, winter, Monday, spring?|Monday|summer|winter|spring|Monday is a day. The others are seasons.
+Baker is to bread as farmer is to ...|crops|shop|tractor|rain|A baker makes bread; a farmer grows crops.
+Big is to bigger as small is to ...|smaller|smallest|tiny|little|Bigger and smaller both compare two things.
+Water is to drink as bread is to ...|eat|bake|butter|cut|You drink water; you eat bread.
+
+@analogies challenge
+Seed is to plant as egg is to ...|chicken|nest|shell|farm|A seed grows into a plant; an egg grows into a chicken.
+Glove is to hand as hat is to ...|head|hair|foot|coat|A hat covers your head.
+Which word does not belong: happy, glad, sad, cheerful?|sad|happy|glad|cheerful|Happy, glad and cheerful mean the same. Sad is the opposite.
+Which word does not belong: koala, wombat, kangaroo, giraffe?|giraffe|koala|wombat|kangaroo|Giraffes do not come from Australia.
+Library is to books as zoo is to ...|animals|tickets|cages|keepers|A library holds books; a zoo holds animals.
+Tooth is to brush as hair is to ...|comb|wash|cut|head|You brush teeth and comb hair.
+Three is to triangle as four is to ...|square|circle|line|cube|A triangle has three sides; a square has four.
+Car is to road as boat is to ...|water|sail|fish|beach|Cars travel on roads; boats travel on water.
+
+@logic normal
+There are 3 balls: red, blue and green. The red ball is not first. The blue ball is first. Which ball is in the middle if green is last?|red|blue|green|You cannot tell|Blue is first, green is last, so red is in the middle.
+I am a number between 4 and 7. I am an even number. What number am I?|6|5|4|8|Between 4 and 7 are 5 and 6. Only 6 is even.
+
+@logic medium
+Mia, Sam and Lee each have one pet: a cat, a dog or a fish. Mia has the dog. Sam does not have the fish. Who has the fish?|Lee|Mia|Sam|You cannot tell|Mia has the dog, Sam cannot have the fish, so Lee does.
+I am an animal. I have a pouch. I hop. I am not a wallaby. I am the biggest. What am I?|a red kangaroo|a koala|a wombat|an emu|Red kangaroos are the biggest hopping animals with pouches.
+
+@logic challenge
+Tom is taller than Ann. Ann is taller than Kim. Is Tom taller than Kim?|yes|no|They are the same height|You cannot tell|Tom is taller than Ann, who is taller than Kim.
+Ella, Ben and Kai sit in a row. Ella sits on the left. Ben is not next to Ella. Who sits in the middle?|Kai|Ella|Ben|You cannot tell|Ben must be on the right, away from Ella, so Kai is in the middle.
+
+@problems normal
+A spider has 8 legs. How many legs do 2 spiders have?|16|10|8|12|8 + 8 = 16.
+Sam has 5 apples. He gives 2 to Mia. How many does he have left?|3|7|2|4|5 - 2 = 3.
+
+@problems medium
+A cake is cut into 8 pieces. 3 people each eat 2 pieces. How many pieces are left?|2|5|6|3|3 people eat 6 pieces. 8 - 6 = 2.
+It takes 5 minutes to walk to the park. How long does it take to walk there and back?|10 minutes|5 minutes|15 minutes|20 minutes|There and back is twice: 5 + 5 = 10 minutes.
+
+@problems challenge
+Ava is 6. Her brother is 3 years older. How old will her brother be next year?|10|9|8|7|Her brother is 9 now, so next year he is 10.
+There are 4 chairs at each table. There are 3 tables. 10 children sit down. How many chairs are empty?|2|1|3|4|There are 12 chairs. 12 - 10 = 2 empty.

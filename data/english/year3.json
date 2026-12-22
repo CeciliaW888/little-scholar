@@ -1,0 +1,2624 @@
+{
+ "year": 3,
+ "units": [
+  {
+   "id": "sounds",
+   "name": "Sounds"
+  },
+  {
+   "id": "spelling",
+   "name": "Spelling"
+  },
+  {
+   "id": "words",
+   "name": "Words"
+  },
+  {
+   "id": "grammar",
+   "name": "Grammar"
+  },
+  {
+   "id": "reading",
+   "name": "Reading"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en3-sounds-01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has a silent \"w\"?",
+   "options": [
+    "write",
+    "water",
+    "window",
+    "winter"
+   ],
+   "answer": 1,
+   "explain": "We say \"rite\". The w is silent."
+  },
+  {
+   "id": "en3-sounds-02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "How many syllables are in \"adventure\"?",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "Ad-ven-ture has 3 syllables."
+  },
+  {
+   "id": "en3-sounds-03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word rhymes with \"eight\"?",
+   "options": [
+    "late",
+    "height",
+    "light",
+    "eat"
+   ],
+   "answer": 1,
+   "explain": "Eight sounds like \"ate\", which rhymes with late."
+  },
+  {
+   "id": "en3-sounds-04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the same vowel sound as \"shook\"?",
+   "options": [
+    "put",
+    "shoot",
+    "moon",
+    "hut"
+   ],
+   "answer": 1,
+   "explain": "Shook and put have the same short oo sound."
+  },
+  {
+   "id": "en3-sounds-05",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "In which word does \"ea\" sound like the \"e\" in \"bed\"?",
+   "options": [
+    "bread",
+    "bead",
+    "beach",
+    "team"
+   ],
+   "answer": 1,
+   "explain": "Bread sounds like \"bred\"."
+  },
+  {
+   "id": "en3-sounds-06",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a silent \"t\"?",
+   "options": [
+    "castle",
+    "carton",
+    "master",
+    "winter"
+   ],
+   "answer": 1,
+   "explain": "We say \"cas-sel\". The t is silent."
+  },
+  {
+   "id": "en3-sounds-07",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which letters make the \"f\" sound in \"laugh\"?",
+   "options": [
+    "gh",
+    "au",
+    "la",
+    "ug"
+   ],
+   "answer": 1,
+   "explain": "The gh in laugh sounds like f."
+  },
+  {
+   "id": "en3-sounds-08",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a soft \"g\" that sounds like j?",
+   "options": [
+    "giant",
+    "garden",
+    "goat",
+    "glass"
+   ],
+   "answer": 1,
+   "explain": "The g in giant sounds like j."
+  },
+  {
+   "id": "en3-sounds-09",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word sounds exactly the same as \"flower\"?",
+   "options": [
+    "flour",
+    "floor",
+    "flavour",
+    "flow"
+   ],
+   "answer": 1,
+   "explain": "Flour is used for baking. They sound the same."
+  },
+  {
+   "id": "en3-sounds-10",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has 4 syllables?",
+   "options": [
+    "caterpillar",
+    "butterfly",
+    "spider",
+    "dragonfly"
+   ],
+   "answer": 1,
+   "explain": "Cat-er-pil-lar has 4 syllables."
+  },
+  {
+   "id": "en3-sounds-11",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "In which word does \"ch\" sound like k?",
+   "options": [
+    "school",
+    "chair",
+    "cheese",
+    "lunch"
+   ],
+   "answer": 1,
+   "explain": "The ch in school sounds like k."
+  },
+  {
+   "id": "en3-sounds-12",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word does NOT rhyme with \"bough\" (a tree branch)?",
+   "options": [
+    "cough",
+    "cow",
+    "now",
+    "how"
+   ],
+   "answer": 1,
+   "explain": "Bough rhymes with cow. Cough sounds like \"coff\"."
+  },
+  {
+   "id": "en3-sounds-n01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the prefix \"un-\"?",
+   "options": [
+    "unlock",
+    "under",
+    "uncle",
+    "until"
+   ],
+   "answer": 1,
+   "explain": "Un- means \"not\" or \"undo\". Unlock means to undo a lock."
+  },
+  {
+   "id": "en3-sounds-n02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does the prefix \"re-\" mean in \"rebuild\"?",
+   "options": [
+    "again",
+    "not",
+    "before",
+    "under"
+   ],
+   "answer": 1,
+   "explain": "Rebuild means build again."
+  },
+  {
+   "id": "en3-sounds-n03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the suffix \"-ful\"?",
+   "options": [
+    "helpful",
+    "fully",
+    "full",
+    "fuel"
+   ],
+   "answer": 1,
+   "explain": "Helpful is help + ful."
+  },
+  {
+   "id": "en3-sounds-n04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has three syllables?",
+   "options": [
+    "holiday",
+    "happy",
+    "hello",
+    "hockey"
+   ],
+   "answer": 1,
+   "explain": "Hol-i-day has three syllables."
+  },
+  {
+   "id": "en3-sounds-n05",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "In which word does \"ou\" sound like \"ow\" in \"cow\"?",
+   "options": [
+    "cloud",
+    "could",
+    "soup",
+    "tough"
+   ],
+   "answer": 1,
+   "explain": "Cloud has the ow sound."
+  },
+  {
+   "id": "en3-sounds-n06",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word rhymes with \"flight\"?",
+   "options": [
+    "kite",
+    "fit",
+    "flat",
+    "feet"
+   ],
+   "answer": 1,
+   "explain": "Flight and kite both have the long i sound with t."
+  },
+  {
+   "id": "en3-sounds-n07",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has the \"air\" sound, like in \"chair\"?",
+   "options": [
+    "stairs",
+    "stars",
+    "stores",
+    "steers"
+   ],
+   "answer": 1,
+   "explain": "Stairs has the air sound."
+  },
+  {
+   "id": "en3-sounds-n08",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which letters make the \"k\" sound at the end of \"magic\"?",
+   "options": [
+    "c",
+    "g",
+    "ic",
+    "m"
+   ],
+   "answer": 1,
+   "explain": "The c makes the k sound."
+  },
+  {
+   "id": "en3-sounds-m09",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does the prefix \"pre-\" mean in \"preview\"?",
+   "options": [
+    "before",
+    "after",
+    "again",
+    "not"
+   ],
+   "answer": 1,
+   "explain": "A preview is a look before."
+  },
+  {
+   "id": "en3-sounds-m10",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word means \"not possible\"?",
+   "options": [
+    "impossible",
+    "unpossible",
+    "dispossible",
+    "nonpossible"
+   ],
+   "answer": 1,
+   "explain": "Im- is used before p: impossible."
+  },
+  {
+   "id": "en3-sounds-m11",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does the suffix \"-less\" mean in \"careless\"?",
+   "options": [
+    "without",
+    "full of",
+    "again",
+    "more"
+   ],
+   "answer": 1,
+   "explain": "Careless means without care."
+  },
+  {
+   "id": "en3-sounds-m12",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a suffix that means \"a person who\"?",
+   "options": [
+    "teacher",
+    "teaching",
+    "teaches",
+    "teach"
+   ],
+   "answer": 1,
+   "explain": "The -er in teacher means a person who teaches."
+  },
+  {
+   "id": "en3-sounds-m13",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "In which word does \"ch\" sound like \"sh\"?",
+   "options": [
+    "chef",
+    "chop",
+    "chin",
+    "much"
+   ],
+   "answer": 1,
+   "explain": "Chef comes from French, so ch sounds like sh."
+  },
+  {
+   "id": "en3-sounds-m14",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "In which word does \"y\" sound like long \"i\"?",
+   "options": [
+    "fly",
+    "yes",
+    "happy",
+    "yellow"
+   ],
+   "answer": 1,
+   "explain": "In fly, y sounds like a long i."
+  },
+  {
+   "id": "en3-sounds-m15",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "In which word does \"y\" sound like \"ee\"?",
+   "options": [
+    "funny",
+    "cry",
+    "why",
+    "sky"
+   ],
+   "answer": 1,
+   "explain": "At the end of funny, y sounds like ee."
+  },
+  {
+   "id": "en3-sounds-m16",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a silent \"k\"?",
+   "options": [
+    "knot",
+    "kite",
+    "kick",
+    "kangaroo"
+   ],
+   "answer": 1,
+   "explain": "The k in knot is silent."
+  },
+  {
+   "id": "en3-sounds-m17",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"bi\" mean in \"bicycle\"?",
+   "options": [
+    "two",
+    "one",
+    "wheel",
+    "ride"
+   ],
+   "answer": 1,
+   "explain": "Bi- means two: a bicycle has two wheels."
+  },
+  {
+   "id": "en3-sounds-c18",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does the prefix \"mis-\" mean in \"misunderstand\"?",
+   "options": [
+    "wrongly",
+    "again",
+    "before",
+    "very"
+   ],
+   "answer": 1,
+   "explain": "To misunderstand is to understand wrongly."
+  },
+  {
+   "id": "en3-sounds-c19",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"tri\" mean in \"triangle\" and \"tricycle\"?",
+   "options": [
+    "three",
+    "two",
+    "four",
+    "many"
+   ],
+   "answer": 1,
+   "explain": "Tri- means three."
+  },
+  {
+   "id": "en3-sounds-c20",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"auto\" mean in \"autograph\"?",
+   "options": [
+    "self",
+    "car",
+    "fast",
+    "write"
+   ],
+   "answer": 1,
+   "explain": "Auto- means self: an autograph is your own signature."
+  },
+  {
+   "id": "en3-sounds-c21",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has the root \"port\", which means \"carry\"?",
+   "options": [
+    "transport",
+    "portion",
+    "portrait",
+    "important"
+   ],
+   "answer": 1,
+   "explain": "Transport means carry across."
+  },
+  {
+   "id": "en3-sounds-c22",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which suffix turns \"kind\" into a noun?",
+   "options": [
+    "-ness",
+    "-ly",
+    "-er",
+    "-est"
+   ],
+   "answer": 1,
+   "explain": "Kindness is a noun."
+  },
+  {
+   "id": "en3-sounds-c23",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has a \"ph\" that sounds like \"f\"?",
+   "options": [
+    "alphabet",
+    "uphill",
+    "shepherd",
+    "haphazard"
+   ],
+   "answer": 1,
+   "explain": "In alphabet, ph sounds like f. In the others, p and h are separate sounds."
+  },
+  {
+   "id": "en3-sounds-c24",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word is stressed on the second syllable?",
+   "options": [
+    "giraffe",
+    "garden",
+    "tiger",
+    "monkey"
+   ],
+   "answer": 1,
+   "explain": "We say gi-RAFFE."
+  },
+  {
+   "id": "en3-sounds-c25",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which spelling makes the long \"e\" sound in \"receive\"?",
+   "options": [
+    "ei",
+    "ie",
+    "ee",
+    "ea"
+   ],
+   "answer": 1,
+   "explain": "After c, we often write ei: receive."
+  },
+  {
+   "id": "en3-spelling-01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "caught",
+    "cort",
+    "cought",
+    "caugt"
+   ],
+   "answer": 1,
+   "explain": "caught: I caught the ball."
+  },
+  {
+   "id": "en3-spelling-02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "enough",
+    "enuff",
+    "enouth",
+    "enogh"
+   ],
+   "answer": 1,
+   "explain": "enough: We have enough food."
+  },
+  {
+   "id": "en3-spelling-03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "believe",
+    "beleive",
+    "belive",
+    "beleeve"
+   ],
+   "answer": 1,
+   "explain": "believe: I believe you."
+  },
+  {
+   "id": "en3-spelling-04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "surprise",
+    "suprise",
+    "surprize",
+    "serprise"
+   ],
+   "answer": 1,
+   "explain": "surprise: What a surprise!"
+  },
+  {
+   "id": "en3-spelling-05",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "probably",
+    "probaly",
+    "probly",
+    "probebly"
+   ],
+   "answer": 1,
+   "explain": "probably: It will probably rain."
+  },
+  {
+   "id": "en3-spelling-06",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "important",
+    "importent",
+    "inportant",
+    "importint"
+   ],
+   "answer": 1,
+   "explain": "important: Sleep is important."
+  },
+  {
+   "id": "en3-spelling-07",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "through",
+    "throo",
+    "thruogh",
+    "throught"
+   ],
+   "answer": 1,
+   "explain": "through: We walked through the gate."
+  },
+  {
+   "id": "en3-spelling-08",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "island",
+    "iland",
+    "ilsand",
+    "eyeland"
+   ],
+   "answer": 1,
+   "explain": "island: Tasmania is an island."
+  },
+  {
+   "id": "en3-spelling-09",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "library",
+    "libary",
+    "libery",
+    "librery"
+   ],
+   "answer": 1,
+   "explain": "library: I borrow books from the library."
+  },
+  {
+   "id": "en3-spelling-10",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "calendar",
+    "calender",
+    "calandar",
+    "calinder"
+   ],
+   "answer": 1,
+   "explain": "calendar: Mark it on the calendar."
+  },
+  {
+   "id": "en3-spelling-11",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "February",
+    "Febuary",
+    "Februery",
+    "Feburary"
+   ],
+   "answer": 1,
+   "explain": "February: February comes after January."
+  },
+  {
+   "id": "en3-spelling-12",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "separate",
+    "seperate",
+    "seprate",
+    "separete"
+   ],
+   "answer": 1,
+   "explain": "separate: Put them in separate bags."
+  },
+  {
+   "id": "en3-spelling-n01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "daughter",
+    "dorter",
+    "dauter",
+    "dawter"
+   ],
+   "answer": 1,
+   "explain": "daughter: Her daughter is five."
+  },
+  {
+   "id": "en3-spelling-n02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "these",
+    "theez",
+    "theese",
+    "thees"
+   ],
+   "answer": 1,
+   "explain": "these: These are my shoes."
+  },
+  {
+   "id": "en3-spelling-n03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "special",
+    "speshal",
+    "spesial",
+    "specal"
+   ],
+   "answer": 1,
+   "explain": "special: Today is a special day."
+  },
+  {
+   "id": "en3-spelling-n04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "around",
+    "arownd",
+    "arond",
+    "aroond"
+   ],
+   "answer": 1,
+   "explain": "around: We walked around the lake."
+  },
+  {
+   "id": "en3-spelling-n05",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "Wednesday",
+    "Wensday",
+    "Wednsday",
+    "Wendesday"
+   ],
+   "answer": 1,
+   "explain": "Wednesday: Sport is on Wednesday."
+  },
+  {
+   "id": "en3-spelling-n06",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "earth",
+    "erth",
+    "urth",
+    "eath"
+   ],
+   "answer": 1,
+   "explain": "earth: We live on planet Earth."
+  },
+  {
+   "id": "en3-spelling-n07",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "heard",
+    "herd",
+    "hurd",
+    "heared"
+   ],
+   "answer": 1,
+   "explain": "heard: I heard a noise."
+  },
+  {
+   "id": "en3-spelling-n08",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "quiet",
+    "quite",
+    "quiette",
+    "kwiet"
+   ],
+   "answer": 1,
+   "explain": "quiet: Please be quiet in the library."
+  },
+  {
+   "id": "en3-spelling-m09",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "remember",
+    "rember",
+    "remeber",
+    "remembre"
+   ],
+   "answer": 1,
+   "explain": "remember: I remember your name."
+  },
+  {
+   "id": "en3-spelling-m10",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "breakfast",
+    "brekfast",
+    "breckfast",
+    "brakefast"
+   ],
+   "answer": 1,
+   "explain": "breakfast: I eat cereal for breakfast."
+  },
+  {
+   "id": "en3-spelling-m11",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "piece",
+    "peice",
+    "peese",
+    "pece"
+   ],
+   "answer": 1,
+   "explain": "piece: Can I have a piece of cake?"
+  },
+  {
+   "id": "en3-spelling-m12",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "business",
+    "buisness",
+    "bizness",
+    "busyness"
+   ],
+   "answer": 1,
+   "explain": "business: Dad runs a small business."
+  },
+  {
+   "id": "en3-spelling-m13",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "medicine",
+    "medecine",
+    "medisine",
+    "meddicine"
+   ],
+   "answer": 1,
+   "explain": "medicine: The doctor gave me some medicine."
+  },
+  {
+   "id": "en3-spelling-m14",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "answered",
+    "anserd",
+    "answerd",
+    "arnswered"
+   ],
+   "answer": 1,
+   "explain": "answered: She answered the question."
+  },
+  {
+   "id": "en3-spelling-m15",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "neighbour",
+    "nieghbour",
+    "naybour",
+    "neighbor"
+   ],
+   "answer": 1,
+   "explain": "neighbour: Our neighbour has a dog."
+  },
+  {
+   "id": "en3-spelling-m16",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "interesting",
+    "intresting",
+    "interisting",
+    "intristing"
+   ],
+   "answer": 1,
+   "explain": "interesting: That is an interesting story."
+  },
+  {
+   "id": "en3-spelling-m17",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "guess",
+    "gess",
+    "guss",
+    "gues"
+   ],
+   "answer": 1,
+   "explain": "guess: Can you guess my age?"
+  },
+  {
+   "id": "en3-spelling-c18",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "necessary",
+    "neccessary",
+    "necesary",
+    "nesessary"
+   ],
+   "answer": 1,
+   "explain": "Necessary has one c and two s's."
+  },
+  {
+   "id": "en3-spelling-c19",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "occasionally",
+    "ocasionally",
+    "occassionally",
+    "occasionaly"
+   ],
+   "answer": 1,
+   "explain": "Occasion + al + ly = occasionally."
+  },
+  {
+   "id": "en3-spelling-c20",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "disappear",
+    "dissapear",
+    "disapear",
+    "dissappear"
+   ],
+   "answer": 1,
+   "explain": "Dis + appear = disappear."
+  },
+  {
+   "id": "en3-spelling-c21",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "government",
+    "goverment",
+    "govenment",
+    "governmint"
+   ],
+   "answer": 1,
+   "explain": "Govern + ment = government."
+  },
+  {
+   "id": "en3-spelling-c22",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "knowledge",
+    "knowlege",
+    "nowledge",
+    "knowledg"
+   ],
+   "answer": 1,
+   "explain": "Know + ledge = knowledge."
+  },
+  {
+   "id": "en3-spelling-c23",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "guard",
+    "gaurd",
+    "gard",
+    "guarde"
+   ],
+   "answer": 1,
+   "explain": "The u after g keeps the g hard."
+  },
+  {
+   "id": "en3-spelling-c24",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "thorough",
+    "thurough",
+    "thorogh",
+    "throrough"
+   ],
+   "answer": 1,
+   "explain": "Thorough means careful and complete."
+  },
+  {
+   "id": "en3-spelling-c25",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "rhythm",
+    "rythm",
+    "rhythym",
+    "rhytm"
+   ],
+   "answer": 1,
+   "explain": "Rhythm has no normal vowels."
+  },
+  {
+   "id": "en3-words-01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means nearly the same as \"enormous\"?",
+   "options": [
+    "huge",
+    "tiny",
+    "narrow",
+    "quiet"
+   ],
+   "answer": 1,
+   "explain": "Huge and enormous both mean very big."
+  },
+  {
+   "id": "en3-words-02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"ancient\"?",
+   "options": [
+    "modern",
+    "old",
+    "broken",
+    "dusty"
+   ],
+   "answer": 1,
+   "explain": "Ancient means very old. Modern means new."
+  },
+  {
+   "id": "en3-words-03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What does \"re-\" mean in \"rebuild\"?",
+   "options": [
+    "again",
+    "not",
+    "before",
+    "under"
+   ],
+   "answer": 1,
+   "explain": "Rebuild means build again."
+  },
+  {
+   "id": "en3-words-04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What does \"careless\" mean?",
+   "options": [
+    "without care",
+    "full of care",
+    "caring again",
+    "very careful"
+   ],
+   "answer": 1,
+   "explain": "-less means without."
+  },
+  {
+   "id": "en3-words-05",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word fits?\nThe children put on ___ hats.",
+   "options": [
+    "their",
+    "there",
+    "they're",
+    "thier"
+   ],
+   "answer": 1,
+   "explain": "Their shows the hats belong to them."
+  },
+  {
+   "id": "en3-words-06",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word fits?\nI have ___ much homework.",
+   "options": [
+    "too",
+    "to",
+    "two",
+    "tow"
+   ],
+   "answer": 1,
+   "explain": "Too means more than enough."
+  },
+  {
+   "id": "en3-words-07",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word is a better choice than \"said\" for a very soft voice?",
+   "options": [
+    "whispered",
+    "shouted",
+    "roared",
+    "cheered"
+   ],
+   "answer": 1,
+   "explain": "To whisper is to speak very softly."
+  },
+  {
+   "id": "en3-words-08",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "A group of sheep is called a ___",
+   "options": [
+    "flock",
+    "pack",
+    "school",
+    "swarm"
+   ],
+   "answer": 1,
+   "explain": "We say a flock of sheep."
+  },
+  {
+   "id": "en3-words-09",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "\"It's raining cats and dogs\" means ___",
+   "options": [
+    "it is raining heavily",
+    "pets are falling",
+    "it is sunny",
+    "the pets are wet"
+   ],
+   "answer": 1,
+   "explain": "It is a saying for very heavy rain."
+  },
+  {
+   "id": "en3-words-10",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word means \"to look at closely\"?",
+   "options": [
+    "examine",
+    "ignore",
+    "whistle",
+    "wander"
+   ],
+   "answer": 1,
+   "explain": "To examine is to look closely."
+  },
+  {
+   "id": "en3-words-11",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which phrase is a simile?",
+   "options": [
+    "as brave as a lion",
+    "the brave lion",
+    "lions are brave",
+    "be brave"
+   ],
+   "answer": 1,
+   "explain": "A simile compares using as or like."
+  },
+  {
+   "id": "en3-words-12",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word comes first in the dictionary?",
+   "options": [
+    "grape",
+    "grass",
+    "great",
+    "green"
+   ],
+   "answer": 1,
+   "explain": "Compare letter by letter: gra-p comes before gra-s."
+  },
+  {
+   "id": "en3-words-n01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"generous\"?",
+   "options": [
+    "selfish",
+    "kind",
+    "giving",
+    "happy"
+   ],
+   "answer": 1,
+   "explain": "Generous people share. Selfish people do not."
+  },
+  {
+   "id": "en3-words-n02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"shallow\"?",
+   "options": [
+    "deep",
+    "wide",
+    "wet",
+    "narrow"
+   ],
+   "answer": 1,
+   "explain": "Shallow water is not deep."
+  },
+  {
+   "id": "en3-words-n03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"difficult\"?",
+   "options": [
+    "hard",
+    "easy",
+    "soft",
+    "simple"
+   ],
+   "answer": 1,
+   "explain": "Difficult means hard."
+  },
+  {
+   "id": "en3-words-n04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"correct\"?",
+   "options": [
+    "right",
+    "wrong",
+    "unsure",
+    "careless"
+   ],
+   "answer": 1,
+   "explain": "Correct means right."
+  },
+  {
+   "id": "en3-words-n05",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"shut\"?",
+   "options": [
+    "close",
+    "open",
+    "push",
+    "break"
+   ],
+   "answer": 1,
+   "explain": "Shut means close."
+  },
+  {
+   "id": "en3-words-n06",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"arrive\"?",
+   "options": [
+    "leave",
+    "come",
+    "reach",
+    "enter"
+   ],
+   "answer": 1,
+   "explain": "Leave is the opposite of arrive."
+  },
+  {
+   "id": "en3-words-n07",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"gift\"?",
+   "options": [
+    "present",
+    "party",
+    "parade",
+    "card"
+   ],
+   "answer": 1,
+   "explain": "A gift is a present."
+  },
+  {
+   "id": "en3-words-n08",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means \"a very large town\"?",
+   "options": [
+    "city",
+    "village",
+    "farm",
+    "street"
+   ],
+   "answer": 1,
+   "explain": "A city is a very large town."
+  },
+  {
+   "id": "en3-words-m09",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"cautious\" mean?",
+   "options": [
+    "careful",
+    "careless",
+    "brave",
+    "cheerful"
+   ],
+   "answer": 1,
+   "explain": "A cautious person is careful."
+  },
+  {
+   "id": "en3-words-m10",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"cooperate\" mean?",
+   "options": [
+    "work together",
+    "argue",
+    "compete",
+    "leave early"
+   ],
+   "answer": 1,
+   "explain": "To cooperate is to work together."
+  },
+  {
+   "id": "en3-words-m11",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"drowsy\" mean?",
+   "options": [
+    "sleepy",
+    "thirsty",
+    "grumpy",
+    "dizzy"
+   ],
+   "answer": 1,
+   "explain": "Drowsy means sleepy."
+  },
+  {
+   "id": "en3-words-m12",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"vanish\" mean?",
+   "options": [
+    "disappear",
+    "appear",
+    "shine",
+    "grow"
+   ],
+   "answer": 1,
+   "explain": "To vanish is to disappear."
+  },
+  {
+   "id": "en3-words-m13",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word means \"to make something better\"?",
+   "options": [
+    "improve",
+    "ignore",
+    "damage",
+    "repeat"
+   ],
+   "answer": 1,
+   "explain": "To improve is to make better."
+  },
+  {
+   "id": "en3-words-m14",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word is closest in meaning to \"glance\"?",
+   "options": [
+    "a quick look",
+    "a long stare",
+    "a loud shout",
+    "a big smile"
+   ],
+   "answer": 1,
+   "explain": "A glance is a quick look."
+  },
+  {
+   "id": "en3-words-m15",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"pause\" mean?",
+   "options": [
+    "stop for a short time",
+    "go faster",
+    "start again",
+    "give up"
+   ],
+   "answer": 1,
+   "explain": "A pause is a short stop."
+  },
+  {
+   "id": "en3-words-m16",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"fierce\" mean?",
+   "options": [
+    "wild and frightening",
+    "gentle",
+    "tiny",
+    "clumsy"
+   ],
+   "answer": 1,
+   "explain": "A fierce dog might bite."
+  },
+  {
+   "id": "en3-words-m17",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word fits?\nA group of fish is a ___.",
+   "options": [
+    "school",
+    "class",
+    "herd",
+    "crowd"
+   ],
+   "answer": 1,
+   "explain": "A group of fish is called a school."
+  },
+  {
+   "id": "en3-words-c18",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"reluctant\" mean?",
+   "options": [
+    "not wanting to do something",
+    "very keen",
+    "in a hurry",
+    "very proud"
+   ],
+   "answer": 1,
+   "explain": "A reluctant helper does not really want to help."
+  },
+  {
+   "id": "en3-words-c19",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"abundant\" mean?",
+   "options": [
+    "plentiful",
+    "rare",
+    "empty",
+    "small"
+   ],
+   "answer": 1,
+   "explain": "Abundant means there is lots of it."
+  },
+  {
+   "id": "en3-words-c20",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"fortunate\" mean?",
+   "options": [
+    "lucky",
+    "unlucky",
+    "famous",
+    "rich"
+   ],
+   "answer": 1,
+   "explain": "Fortunate means lucky."
+  },
+  {
+   "id": "en3-words-c21",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"it's raining cats and dogs\" mean?",
+   "options": [
+    "It is raining heavily.",
+    "Animals are falling.",
+    "It is a little wet.",
+    "Pets are outside."
+   ],
+   "answer": 1,
+   "explain": "This saying means it is raining very hard."
+  },
+  {
+   "id": "en3-words-c22",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"a piece of cake\" mean?",
+   "options": [
+    "very easy",
+    "very tasty",
+    "very small",
+    "very sweet"
+   ],
+   "answer": 1,
+   "explain": "If something is a piece of cake, it is easy."
+  },
+  {
+   "id": "en3-words-c23",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word is the odd one out: sprint, dash, race, stroll?",
+   "options": [
+    "stroll",
+    "sprint",
+    "dash",
+    "race"
+   ],
+   "answer": 1,
+   "explain": "A stroll is a slow walk. The others are fast."
+  },
+  {
+   "id": "en3-words-c24",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"ancient\" mean in \"ancient ruins\"?",
+   "options": [
+    "very old",
+    "very large",
+    "very new",
+    "very far"
+   ],
+   "answer": 1,
+   "explain": "Ancient means from long ago."
+  },
+  {
+   "id": "en3-words-c25",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"transparent\" mean?",
+   "options": [
+    "see-through",
+    "very dark",
+    "shiny",
+    "coloured"
+   ],
+   "answer": 1,
+   "explain": "You can see through something transparent, like glass."
+  },
+  {
+   "id": "en3-words-c26",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word is a synonym of \"brave\"?",
+   "options": [
+    "courageous",
+    "cowardly",
+    "careful",
+    "curious"
+   ],
+   "answer": 1,
+   "explain": "Courageous means brave."
+  },
+  {
+   "id": "en3-grammar-01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is an adverb (tells how)?\nThe snail moved slowly.",
+   "options": [
+    "slowly",
+    "snail",
+    "moved",
+    "the"
+   ],
+   "answer": 1,
+   "explain": "Slowly tells how the snail moved."
+  },
+  {
+   "id": "en3-grammar-02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a pronoun?\nTom lost his key, so he called Mum.",
+   "options": [
+    "he",
+    "Tom",
+    "key",
+    "called"
+   ],
+   "answer": 1,
+   "explain": "He stands in place of Tom."
+  },
+  {
+   "id": "en3-grammar-03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the best word.\nThe boys ___ late yesterday.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "are"
+   ],
+   "answer": 1,
+   "explain": "More than one boy, in the past: were."
+  },
+  {
+   "id": "en3-grammar-04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the best word.\nI have ___ my lunch.",
+   "options": [
+    "eaten",
+    "ate",
+    "eat",
+    "eated"
+   ],
+   "answer": 1,
+   "explain": "After have, we use eaten."
+  },
+  {
+   "id": "en3-grammar-05",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "\"Do not\" can be shortened to ___",
+   "options": [
+    "don't",
+    "do'nt",
+    "dont",
+    "don,t"
+   ],
+   "answer": 1,
+   "explain": "The apostrophe takes the place of the missing o."
+  },
+  {
+   "id": "en3-grammar-06",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "One leaf, two ___",
+   "options": [
+    "leaves",
+    "leafs",
+    "leafes",
+    "leavs"
+   ],
+   "answer": 1,
+   "explain": "Change f to v and add es."
+  },
+  {
+   "id": "en3-grammar-07",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which shows that the bike belongs to Amy?",
+   "options": [
+    "Amy's bike",
+    "Amys bike",
+    "Amys' bike",
+    "Amy bike's"
+   ],
+   "answer": 1,
+   "explain": "Add an apostrophe and s to the owner's name."
+  },
+  {
+   "id": "en3-grammar-08",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence uses speech marks correctly?",
+   "options": [
+    "\"Look out!\" yelled Sam.",
+    "Look out! \"yelled Sam.\"",
+    "\"Look out! yelled Sam.\"",
+    "Look \"out!\" yelled Sam."
+   ],
+   "answer": 1,
+   "explain": "Speech marks go around the words that are spoken."
+  },
+  {
+   "id": "en3-grammar-09",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which joining word fits best?\nI wanted to swim, ___ the pool was closed.",
+   "options": [
+    "but",
+    "because",
+    "or",
+    "so"
+   ],
+   "answer": 1,
+   "explain": "But joins two ideas that go against each other."
+  },
+  {
+   "id": "en3-grammar-10",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the best word.\nThis is the ___ cake I have ever eaten.",
+   "options": [
+    "best",
+    "goodest",
+    "most good",
+    "better"
+   ],
+   "answer": 1,
+   "explain": "Good, better, best."
+  },
+  {
+   "id": "en3-grammar-11",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which is a complete sentence?",
+   "options": [
+    "The dog barked loudly.",
+    "Under the old bridge.",
+    "Running very fast.",
+    "The big brown dog."
+   ],
+   "answer": 1,
+   "explain": "It has someone (the dog) doing something (barked)."
+  },
+  {
+   "id": "en3-grammar-12",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is a preposition (tells where)?\nThe cat hid behind the couch.",
+   "options": [
+    "behind",
+    "cat",
+    "hid",
+    "couch"
+   ],
+   "answer": 1,
+   "explain": "Behind tells where the cat hid."
+  },
+  {
+   "id": "en3-grammar-n01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nThey ___ playing outside.",
+   "options": [
+    "were",
+    "was",
+    "is",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "They is plural, so use were."
+  },
+  {
+   "id": "en3-grammar-n02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence is a command?",
+   "options": [
+    "Close the door.",
+    "The door is closed.",
+    "Is the door closed?",
+    "I closed the door."
+   ],
+   "answer": 1,
+   "explain": "A command tells someone to do something."
+  },
+  {
+   "id": "en3-grammar-n03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nShe is the ___ runner in our class.",
+   "options": [
+    "fastest",
+    "faster",
+    "most fast",
+    "fastly"
+   ],
+   "answer": 1,
+   "explain": "Use -est to compare more than two."
+  },
+  {
+   "id": "en3-grammar-n04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a pronoun?",
+   "options": [
+    "they",
+    "team",
+    "tall",
+    "tomorrow"
+   ],
+   "answer": 1,
+   "explain": "They takes the place of names."
+  },
+  {
+   "id": "en3-grammar-n05",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nI have ___ my lunch.",
+   "options": [
+    "eaten",
+    "ate",
+    "eat",
+    "eated"
+   ],
+   "answer": 1,
+   "explain": "With have, use eaten."
+  },
+  {
+   "id": "en3-grammar-n06",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is an adverb?",
+   "options": [
+    "carefully",
+    "careful",
+    "care",
+    "cared"
+   ],
+   "answer": 1,
+   "explain": "Carefully tells how."
+  },
+  {
+   "id": "en3-grammar-n07",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nThe two boys ___ friends.",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "was"
+   ],
+   "answer": 1,
+   "explain": "Two boys are."
+  },
+  {
+   "id": "en3-grammar-n08",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a verb?",
+   "options": [
+    "explore",
+    "explorer",
+    "explorers",
+    "exploration"
+   ],
+   "answer": 1,
+   "explain": "Explore is a doing word."
+  },
+  {
+   "id": "en3-grammar-m09",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence uses an apostrophe to show ownership?",
+   "options": [
+    "The dog's bone was buried.",
+    "The dogs bone was buried.",
+    "The dog's were barking.",
+    "The dogs' is barking."
+   ],
+   "answer": 1,
+   "explain": "The bone belongs to the dog: dog's."
+  },
+  {
+   "id": "en3-grammar-m10",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word is a contraction of \"do not\"?",
+   "options": [
+    "don't",
+    "dont'",
+    "do'nt",
+    "didn't"
+   ],
+   "answer": 1,
+   "explain": "Don't is short for do not."
+  },
+  {
+   "id": "en3-grammar-m11",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nNeither Sam nor Ben ___ here.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "With neither...nor and single people, use is."
+  },
+  {
+   "id": "en3-grammar-m12",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is in the future tense?",
+   "options": [
+    "I will visit Gran.",
+    "I visited Gran.",
+    "I am visiting Gran.",
+    "I visit Gran."
+   ],
+   "answer": 1,
+   "explain": "Will shows the future."
+  },
+  {
+   "id": "en3-grammar-m13",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nI ___ swimming every Saturday.",
+   "options": [
+    "go",
+    "goes",
+    "went",
+    "gone"
+   ],
+   "answer": 1,
+   "explain": "Every Saturday is a habit in the present: I go."
+  },
+  {
+   "id": "en3-grammar-m14",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is punctuated correctly?",
+   "options": [
+    "\"Where are you going?\" asked Mum.",
+    "\"Where are you going,\" asked Mum?",
+    "\"Where are you going\" asked Mum.",
+    "Where are you going? \"asked Mum.\""
+   ],
+   "answer": 1,
+   "explain": "The question mark goes inside the speech marks."
+  },
+  {
+   "id": "en3-grammar-m15",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which group of words is a noun group?",
+   "options": [
+    "the big red kite",
+    "ran very fast",
+    "under the bed",
+    "and then"
+   ],
+   "answer": 1,
+   "explain": "A noun group is built around a noun: kite."
+  },
+  {
+   "id": "en3-grammar-m16",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nThe team ___ won the cup.",
+   "options": [
+    "has",
+    "have",
+    "are",
+    "were"
+   ],
+   "answer": 1,
+   "explain": "A team is one group, so we use has."
+  },
+  {
+   "id": "en3-grammar-c17",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nWho's / Whose bag is this?",
+   "options": [
+    "Whose",
+    "Who's",
+    "Who is",
+    "Whos"
+   ],
+   "answer": 1,
+   "explain": "Whose asks who owns something."
+  },
+  {
+   "id": "en3-grammar-c18",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "You're going to love it.",
+    "Your going to love it.",
+    "Youre going to love it.",
+    "You'r going to love it."
+   ],
+   "answer": 1,
+   "explain": "You're is short for you are."
+  },
+  {
+   "id": "en3-grammar-c19",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nThe children put on ___ hats.",
+   "options": [
+    "their",
+    "there",
+    "they're",
+    "thier"
+   ],
+   "answer": 1,
+   "explain": "Their means belonging to them."
+  },
+  {
+   "id": "en3-grammar-c20",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is a preposition?",
+   "options": [
+    "beneath",
+    "beautiful",
+    "because",
+    "became"
+   ],
+   "answer": 1,
+   "explain": "Beneath tells where something is."
+  },
+  {
+   "id": "en3-grammar-c21",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which part of this sentence is the main clause?\nWhen the bell rang, the children lined up.",
+   "options": [
+    "the children lined up",
+    "When the bell rang",
+    "the bell rang, the",
+    "When the"
+   ],
+   "answer": 1,
+   "explain": "The main clause makes sense on its own."
+  },
+  {
+   "id": "en3-grammar-c22",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nThe cake was shared ___ the three of us.",
+   "options": [
+    "among",
+    "between",
+    "beside",
+    "beneath"
+   ],
+   "answer": 1,
+   "explain": "Use among for more than two."
+  },
+  {
+   "id": "en3-grammar-c23",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence uses a comma correctly after an opening phrase?",
+   "options": [
+    "After lunch, we played cricket.",
+    "After, lunch we played cricket.",
+    "After lunch we, played cricket.",
+    "After lunch we played, cricket."
+   ],
+   "answer": 1,
+   "explain": "The comma comes after the opening phrase."
+  },
+  {
+   "id": "en3-grammar-c24",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is the subject of this sentence?\nThe hungry possum ate the fruit.",
+   "options": [
+    "possum",
+    "ate",
+    "fruit",
+    "hungry"
+   ],
+   "answer": 1,
+   "explain": "The possum is doing the eating."
+  },
+  {
+   "id": "en3-reading-01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Why do the whales swim north?",
+   "options": [
+    "to have babies in warm water",
+    "to find ice",
+    "to race ships",
+    "to sleep all winter"
+   ],
+   "answer": 1,
+   "explain": "They have their babies in warm water.",
+   "passage": "Every winter, humpback whales swim north along the coast of Australia. They leave the icy water near Antarctica to have their babies in warm water. In spring they swim back south with their calves. The whole trip can be 10 000 kilometres."
+  },
+  {
+   "id": "en3-reading-02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What is a calf in this text?",
+   "options": [
+    "a baby whale",
+    "a baby cow",
+    "part of a leg",
+    "a warm sea"
+   ],
+   "answer": 1,
+   "explain": "The calves are the whales' babies.",
+   "passage": "Every winter, humpback whales swim north along the coast of Australia. They leave the icy water near Antarctica to have their babies in warm water. In spring they swim back south with their calves. The whole trip can be 10 000 kilometres."
+  },
+  {
+   "id": "en3-reading-03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "When do they swim back south?",
+   "options": [
+    "in spring",
+    "in winter",
+    "at night",
+    "in autumn"
+   ],
+   "answer": 1,
+   "explain": "In spring they swim back south.",
+   "passage": "Every winter, humpback whales swim north along the coast of Australia. They leave the icy water near Antarctica to have their babies in warm water. In spring they swim back south with their calves. The whole trip can be 10 000 kilometres."
+  },
+  {
+   "id": "en3-reading-04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "How did Leo feel at first?",
+   "options": [
+    "nervous",
+    "bored",
+    "sleepy",
+    "angry"
+   ],
+   "answer": 1,
+   "explain": "His legs shook, which shows he was nervous.",
+   "passage": "Leo stared at the diving board. His legs shook. \"You don't have to,\" said his sister. Leo climbed the ladder, took a deep breath and closed his eyes. Splash! When he came up, he was grinning. \"Again!\" he shouted."
+  },
+  {
+   "id": "en3-reading-05",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "How did Leo feel at the end?",
+   "options": [
+    "proud and excited",
+    "sad",
+    "lonely",
+    "cross"
+   ],
+   "answer": 1,
+   "explain": "He was grinning and wanted to go again.",
+   "passage": "Leo stared at the diving board. His legs shook. \"You don't have to,\" said his sister. Leo climbed the ladder, took a deep breath and closed his eyes. Splash! When he came up, he was grinning. \"Again!\" he shouted."
+  },
+  {
+   "id": "en3-reading-06",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What is the main idea?",
+   "options": [
+    "Trying something scary can feel great.",
+    "Pools are too deep.",
+    "Sisters are bossy.",
+    "Never climb ladders."
+   ],
+   "answer": 1,
+   "explain": "Leo was scared, tried it, and loved it.",
+   "passage": "Leo stared at the diving board. His legs shook. \"You don't have to,\" said his sister. Leo climbed the ladder, took a deep breath and closed his eyes. Splash! When he came up, he was grinning. \"Again!\" he shouted."
+  },
+  {
+   "id": "en3-reading-07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why did Aisha write this letter?",
+   "options": [
+    "to say thank you",
+    "to ask for money",
+    "to say sorry",
+    "to tell a joke"
+   ],
+   "answer": 1,
+   "explain": "It starts with \"Thank you for the paint set.\"",
+   "passage": "Dear Grandma, Thank you for the paint set. I have already painted three pictures. The best one is a picture of your garden. I will give it to you when we visit on Sunday. Love, Aisha"
+  },
+  {
+   "id": "en3-reading-08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What will Aisha give Grandma?",
+   "options": [
+    "a picture of the garden",
+    "a paint set",
+    "three flowers",
+    "a letter from Mum"
+   ],
+   "answer": 1,
+   "explain": "She will give her the picture of the garden.",
+   "passage": "Dear Grandma, Thank you for the paint set. I have already painted three pictures. The best one is a picture of your garden. I will give it to you when we visit on Sunday. Love, Aisha"
+  },
+  {
+   "id": "en3-reading-09",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "When will Aisha see Grandma?",
+   "options": [
+    "Sunday",
+    "Saturday",
+    "today",
+    "next year"
+   ],
+   "answer": 1,
+   "explain": "They will visit on Sunday.",
+   "passage": "Dear Grandma, Thank you for the paint set. I have already painted three pictures. The best one is a picture of your garden. I will give it to you when we visit on Sunday. Love, Aisha"
+  },
+  {
+   "id": "en3-reading-10",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is nectar?",
+   "options": [
+    "a sweet juice",
+    "yellow dust",
+    "a kind of bee",
+    "a seed"
+   ],
+   "answer": 1,
+   "explain": "The text says nectar is a sweet juice.",
+   "passage": "Bees are busy workers. A bee visits flowers to collect a sweet juice called nectar. As it moves, it carries yellow dust, called pollen, from flower to flower. This helps plants make seeds and fruit. Without bees, we would have fewer apples and almonds."
+  },
+  {
+   "id": "en3-reading-11",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "How do bees help plants?",
+   "options": [
+    "They carry pollen between flowers.",
+    "They water them.",
+    "They eat the leaves.",
+    "They plant seeds in soil."
+   ],
+   "answer": 1,
+   "explain": "Moving pollen helps plants make seeds and fruit.",
+   "passage": "Bees are busy workers. A bee visits flowers to collect a sweet juice called nectar. As it moves, it carries yellow dust, called pollen, from flower to flower. This helps plants make seeds and fruit. Without bees, we would have fewer apples and almonds."
+  },
+  {
+   "id": "en3-reading-12",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why might there be fewer apples without bees?",
+   "options": [
+    "Plants need pollen moved to make fruit.",
+    "Bees plant apple trees.",
+    "Apples are made of honey.",
+    "Bees scare birds away."
+   ],
+   "answer": 1,
+   "explain": "Pollen must move between flowers for fruit to grow.",
+   "passage": "Bees are busy workers. A bee visits flowers to collect a sweet juice called nectar. As it moves, it carries yellow dust, called pollen, from flower to flower. This helps plants make seeds and fruit. Without bees, we would have fewer apples and almonds."
+  },
+  {
+   "id": "en3-reading-n01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Where did Josh find the bird?",
+   "options": [
+    "on the footpath",
+    "in a tree",
+    "at school",
+    "in the garden shed"
+   ],
+   "answer": 1,
+   "explain": "He found it on the footpath.",
+   "passage": "Josh found a baby bird on the footpath. It had fallen from its nest. Josh did not touch it. Instead, he ran to get his mum. She called a wildlife carer, who came to collect the bird and look after it."
+  },
+  {
+   "id": "en3-reading-n02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What did Josh do first?",
+   "options": [
+    "ran to get his mum",
+    "picked up the bird",
+    "put it back in the nest",
+    "gave it water"
+   ],
+   "answer": 1,
+   "explain": "Josh did not touch it. He ran to get his mum.",
+   "passage": "Josh found a baby bird on the footpath. It had fallen from its nest. Josh did not touch it. Instead, he ran to get his mum. She called a wildlife carer, who came to collect the bird and look after it."
+  },
+  {
+   "id": "en3-reading-n03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Who looked after the bird?",
+   "options": [
+    "a wildlife carer",
+    "Josh",
+    "Josh's teacher",
+    "a vet nurse"
+   ],
+   "answer": 1,
+   "explain": "A wildlife carer came to collect it.",
+   "passage": "Josh found a baby bird on the footpath. It had fallen from its nest. Josh did not touch it. Instead, he ran to get his mum. She called a wildlife carer, who came to collect the bird and look after it."
+  },
+  {
+   "id": "en3-reading-n04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What did Year 3 run?",
+   "options": [
+    "the cake stall",
+    "the toy stall",
+    "the games",
+    "the barbecue"
+   ],
+   "answer": 1,
+   "explain": "Year 3 ran the cake stall.",
+   "passage": "The school fete was on Saturday. Year 3 ran the cake stall. They sold cupcakes, lamingtons and Anzac biscuits. By lunchtime, everything was gone and they had raised $240 for the library."
+  },
+  {
+   "id": "en3-reading-n05",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What was the money for?",
+   "options": [
+    "the library",
+    "a school trip",
+    "new sports gear",
+    "the canteen"
+   ],
+   "answer": 1,
+   "explain": "They raised $240 for the library.",
+   "passage": "The school fete was on Saturday. Year 3 ran the cake stall. They sold cupcakes, lamingtons and Anzac biscuits. By lunchtime, everything was gone and they had raised $240 for the library."
+  },
+  {
+   "id": "en3-reading-n06",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "When did they run out of food?",
+   "options": [
+    "by lunchtime",
+    "at the end of the day",
+    "in the morning",
+    "on Sunday"
+   ],
+   "answer": 1,
+   "explain": "By lunchtime, everything was gone.",
+   "passage": "The school fete was on Saturday. Year 3 ran the cake stall. They sold cupcakes, lamingtons and Anzac biscuits. By lunchtime, everything was gone and they had raised $240 for the library."
+  },
+  {
+   "id": "en3-reading-m07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why is climbing Uluru no longer allowed?",
+   "options": [
+    "out of respect for the Anangu people",
+    "because it is too slippery",
+    "because it is too hot",
+    "because the rock is breaking"
+   ],
+   "answer": 1,
+   "explain": "Climbing stopped out of respect for the Anangu.",
+   "passage": "Uluru is a huge sandstone rock in the Northern Territory. It is a sacred place for the Anangu people, who have lived in the area for tens of thousands of years. At sunset, the rock seems to change colour, glowing orange and then deep red. Since 2019, visitors have not been allowed to climb it, out of respect for the Anangu."
+  },
+  {
+   "id": "en3-reading-m08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What happens at sunset?",
+   "options": [
+    "The rock seems to change colour.",
+    "The park closes.",
+    "The rock gets bigger.",
+    "People climb it."
+   ],
+   "answer": 1,
+   "explain": "At sunset it glows orange then red.",
+   "passage": "Uluru is a huge sandstone rock in the Northern Territory. It is a sacred place for the Anangu people, who have lived in the area for tens of thousands of years. At sunset, the rock seems to change colour, glowing orange and then deep red. Since 2019, visitors have not been allowed to climb it, out of respect for the Anangu."
+  },
+  {
+   "id": "en3-reading-m09",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does \"sacred\" mean?",
+   "options": [
+    "very special and holy",
+    "very old",
+    "very dangerous",
+    "very large"
+   ],
+   "answer": 1,
+   "explain": "A sacred place is holy and deeply respected.",
+   "passage": "Uluru is a huge sandstone rock in the Northern Territory. It is a sacred place for the Anangu people, who have lived in the area for tens of thousands of years. At sunset, the rock seems to change colour, glowing orange and then deep red. Since 2019, visitors have not been allowed to climb it, out of respect for the Anangu."
+  },
+  {
+   "id": "en3-reading-m10",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does \"her mind went blank\" mean?",
+   "options": [
+    "She could not remember what to say.",
+    "She fell asleep.",
+    "She felt sick.",
+    "She was bored."
+   ],
+   "answer": 1,
+   "explain": "Her mind went blank means she forgot everything.",
+   "passage": "Grace had practised her speech every night for a week. But when she stood up in front of the class, her mind went blank. She looked at her palm cards, took a slow breath, and began again. By the end, her classmates were clapping."
+  },
+  {
+   "id": "en3-reading-m11",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What helped Grace start again?",
+   "options": [
+    "looking at her cards and breathing slowly",
+    "her teacher speaking for her",
+    "leaving the room",
+    "a drink of water"
+   ],
+   "answer": 1,
+   "explain": "She looked at her cards and took a slow breath.",
+   "passage": "Grace had practised her speech every night for a week. But when she stood up in front of the class, her mind went blank. She looked at her palm cards, took a slow breath, and began again. By the end, her classmates were clapping."
+  },
+  {
+   "id": "en3-reading-m12",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does the clapping tell us?",
+   "options": [
+    "Her speech went well.",
+    "The speech was too long.",
+    "The class was bored.",
+    "It was home time."
+   ],
+   "answer": 1,
+   "explain": "Clapping shows they enjoyed it.",
+   "passage": "Grace had practised her speech every night for a week. But when she stood up in front of the class, her mind went blank. She looked at her palm cards, took a slow breath, and began again. By the end, her classmates were clapping."
+  },
+  {
+   "id": "en3-reading-c13",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What can you tell about Mr Harlow?",
+   "options": [
+    "He is loyal to his old job.",
+    "He is lazy.",
+    "He is afraid of the dark.",
+    "He does not like ships."
+   ],
+   "answer": 1,
+   "explain": "He still cares for the lamp although it is not used.",
+   "passage": "The old lighthouse had not been used for years. Its paint was peeling and seagulls nested on the railings. But every night, Mr Harlow still climbed the 112 steps to polish the great lamp. \"You never know,\" he would say, \"when a ship might need it.\""
+  },
+  {
+   "id": "en3-reading-c14",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why does the writer mention the peeling paint?",
+   "options": [
+    "to show the lighthouse has been neglected",
+    "to describe the colour",
+    "to show it was just painted",
+    "to show Mr Harlow is a painter"
+   ],
+   "answer": 1,
+   "explain": "Peeling paint shows no one looks after the building.",
+   "passage": "The old lighthouse had not been used for years. Its paint was peeling and seagulls nested on the railings. But every night, Mr Harlow still climbed the 112 steps to polish the great lamp. \"You never know,\" he would say, \"when a ship might need it.\""
+  },
+  {
+   "id": "en3-reading-c15",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"You never know\" suggest Mr Harlow hopes?",
+   "options": [
+    "The lighthouse might be useful again.",
+    "He will find treasure.",
+    "Seagulls will leave.",
+    "He can sell the lighthouse."
+   ],
+   "answer": 1,
+   "explain": "He wants to be ready in case a ship needs the light.",
+   "passage": "The old lighthouse had not been used for years. Its paint was peeling and seagulls nested on the railings. But every night, Mr Harlow still climbed the 112 steps to polish the great lamp. \"You never know,\" he would say, \"when a ship might need it.\""
+  },
+  {
+   "id": "en3-reading-c16",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which word best describes the mood of the passage?",
+   "options": [
+    "quiet and a little lonely",
+    "loud and exciting",
+    "scary",
+    "funny"
+   ],
+   "answer": 1,
+   "explain": "An old man alone in an unused lighthouse feels quiet and lonely.",
+   "passage": "The old lighthouse had not been used for years. Its paint was peeling and seagulls nested on the railings. But every night, Mr Harlow still climbed the 112 steps to polish the great lamp. \"You never know,\" he would say, \"when a ship might need it.\""
+  },
+  {
+   "id": "en3-reading-c17",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why did scientists think the platypus was a joke?",
+   "options": [
+    "It looked like parts of different animals.",
+    "It was very small.",
+    "It could talk.",
+    "It arrived on April Fools' Day."
+   ],
+   "answer": 1,
+   "explain": "It seemed to have a duck's bill on a beaver's body.",
+   "passage": "Platypuses are so strange that when the first one was sent to England in 1799, scientists thought it was a joke. They thought someone had sewn a duck's bill onto a beaver's body! The platypus is one of only a few mammals that lay eggs. Males have a poisonous spur on their back legs."
+  },
+  {
+   "id": "en3-reading-c18",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which fact makes the platypus unusual for a mammal?",
+   "options": [
+    "It lays eggs.",
+    "It has fur.",
+    "It swims.",
+    "It has legs."
+   ],
+   "answer": 1,
+   "explain": "Most mammals give birth to live young.",
+   "passage": "Platypuses are so strange that when the first one was sent to England in 1799, scientists thought it was a joke. They thought someone had sewn a duck's bill onto a beaver's body! The platypus is one of only a few mammals that lay eggs. Males have a poisonous spur on their back legs."
+  },
+  {
+   "id": "en3-reading-c19",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is the main purpose of this passage?",
+   "options": [
+    "to inform readers about an unusual animal",
+    "to persuade people to buy a pet",
+    "to tell a funny story about scientists",
+    "to explain how to find a platypus"
+   ],
+   "answer": 1,
+   "explain": "It gives facts about the platypus.",
+   "passage": "Platypuses are so strange that when the first one was sent to England in 1799, scientists thought it was a joke. They thought someone had sewn a duck's bill onto a beaver's body! The platypus is one of only a few mammals that lay eggs. Males have a poisonous spur on their back legs."
+  },
+  {
+   "id": "en3-reading-c20",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does Kai's reaction show?",
+   "options": [
+    "He was more scared than he admitted.",
+    "He was worried about his sister.",
+    "He was not scared at all.",
+    "He wanted to leave the show."
+   ],
+   "answer": 1,
+   "explain": "He grabbed her arm in fright, then made an excuse.",
+   "passage": "\"I'm not scared of anything,\" boasted Kai, as the group walked into the haunted house at the show. A skeleton dropped from the ceiling. Kai grabbed his sister's arm so tightly she squealed. \"I was just checking you were okay,\" he muttered, his cheeks turning pink."
+  },
+  {
+   "id": "en3-reading-c21",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why were Kai's cheeks turning pink?",
+   "options": [
+    "He was embarrassed.",
+    "He was cold.",
+    "He had been running.",
+    "He was sunburnt."
+   ],
+   "answer": 1,
+   "explain": "People's cheeks go pink when they are embarrassed.",
+   "passage": "\"I'm not scared of anything,\" boasted Kai, as the group walked into the haunted house at the show. A skeleton dropped from the ceiling. Kai grabbed his sister's arm so tightly she squealed. \"I was just checking you were okay,\" he muttered, his cheeks turning pink."
+  },
+  {
+   "id": "en3-reading-c22",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"boasted\" mean?",
+   "options": [
+    "said proudly to show off",
+    "whispered",
+    "asked",
+    "cried"
+   ],
+   "answer": 1,
+   "explain": "To boast is to brag.",
+   "passage": "\"I'm not scared of anything,\" boasted Kai, as the group walked into the haunted house at the show. A skeleton dropped from the ceiling. Kai grabbed his sister's arm so tightly she squealed. \"I was just checking you were okay,\" he muttered, his cheeks turning pink."
+  },
+  {
+   "id": "en3-reading-c23",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which word best describes Kai at the start?",
+   "options": [
+    "confident",
+    "sleepy",
+    "kind",
+    "confused"
+   ],
+   "answer": 1,
+   "explain": "He boasted that nothing scared him.",
+   "passage": "\"I'm not scared of anything,\" boasted Kai, as the group walked into the haunted house at the show. A skeleton dropped from the ceiling. Kai grabbed his sister's arm so tightly she squealed. \"I was just checking you were okay,\" he muttered, his cheeks turning pink."
+  }
+ ]
+}

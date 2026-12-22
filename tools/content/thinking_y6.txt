@@ -1,0 +1,85 @@
+// Year 6 Thinking skills (hand-written). Challenge items are Selective-test style.
+
+@arguments normal
+The rule says: "Bikes must be walked, not ridden, through the school gate." Ethan rides his bike through the gate. Which is true?|Ethan is breaking the rule.|Ethan is following the rule.|Bikes are banned.|The gate is closed.|He should walk his bike through.
+All the paintings in the exhibition are by local artists. This painting is in the exhibition. Which must be true?|It is by a local artist.|It is very old.|It is for sale.|It is by an overseas artist.|Every painting there is by a local artist.
+Which is an opinion?|Australian Rules is the most exciting football code.|Australian Rules is played on an oval.|Each team has 18 players on the field.|The AFL Grand Final is held in September.|"Most exciting" is a judgement.
+"We should reduce screen time because it affects sleep." What is the conclusion?|We should reduce screen time.|Screens affect sleep.|Sleep is important.|Screens are bright.|The conclusion is what the speaker wants us to accept.
+"We should reduce screen time because it affects sleep." What is the reason?|Screen time affects sleep.|We should reduce screen time.|Screens are fun.|Phones are expensive.|The reason supports the conclusion.
+Every train on this line stops at Central. The 8:15 is on this line. Which is true?|The 8:15 stops at Central.|The 8:15 is express.|The 8:15 skips Central.|The 8:15 is late.|All trains on the line stop there.
+Which statement best supports: "The school should have a vegetable garden"?|Students who grow vegetables are more willing to eat them.|Vegetables are green.|Gardens need water.|Some students dislike dirt.|It links the garden to healthier eating.
+"Jo must be home, because her car is in the driveway." What assumption is being made?|Jo only leaves home by car.|Jo has a car.|Jo has a driveway.|Jo likes being home.|The argument ignores that Jo could have walked or been driven.
+
+@arguments medium
+Harper: "Our team lost because the referee was unfair." Which statement most weakens Harper's claim?|The other team scored five more goals, and the referee's decisions were reviewed and found correct.|The referee wore black.|The game was on Sunday.|Harper's team trained hard.|It shows the loss was not due to the referee.
+"Most people who live to 100 drink tea daily, so drinking tea helps you live longer." What is the main flaw?|Many other factors could explain long life; tea drinking may just be common.|Tea is hot.|Some people prefer coffee.|100 is a big number.|A shared habit does not prove cause.
+To be a school captain, a student must be in Year 6 and have no detentions this year. Ivy is in Year 6 and is a school captain. Which must be true?|Ivy had no detentions this year.|Ivy is in Year 5.|Ivy had one detention.|All Year 6 students are captains.|Both conditions must be met.
+The council says the new bike path will reduce traffic. Which evidence best supports this?|In a similar town, car trips fell by 15% after a bike path opened.|Bike paths are painted green.|Bikes are cheaper than cars.|Some people do not ride bikes.|Evidence from a similar town supports the prediction.
+Ali: "If the river floods, the bridge will close." The bridge is open. Which must be true?|The river has not flooded.|The river has flooded.|The bridge is broken.|It is raining.|A flood would close the bridge.
+Which assumption does this argument rely on? "Ms Lee's class got the best results, so she must be the best teacher."|Results depend mainly on the teacher.|Ms Lee has a class.|Results were measured.|Students sat a test.|It ignores other causes of good results.
+A product claims "9 out of 10 dentists recommend our toothpaste." Which detail would most weaken this claim?|Only 10 dentists were asked, all paid by the company.|Toothpaste is minty.|Dentists like toothpaste.|The tube is blue.|A tiny, paid sample is unreliable.
+"Most students who play an instrument get good grades, so learning music improves grades." Which statement best weakens this?|Families who pay for music lessons may also pay for tutoring.|Music is fun.|Pianos are big.|Some students sing.|Another factor could explain the grades.
+
+@arguments challenge
+"Every student who enters the science fair must submit a report. Every report must include a hypothesis. Some entries won prizes." Which must be true?|Every prize-winning entry included a hypothesis.|Every entry won a prize.|Some reports had no hypothesis.|All hypotheses won prizes.|Prize winners entered, so they submitted reports, which all include hypotheses.
+Noah argues: "Students should be allowed phones in class because phones can be used for research." Which statement, if true, most weakens Noah's argument?|The school provides laptops in every classroom for research.|Phones are expensive.|Some phones are old.|Students like phones.|If research tools already exist, phones are not needed for that reason.
+Two friends discuss a rule: "If you score above 80, you pass." Mila: "Jake scored 70, so he failed." Sam: "Ana passed, so she scored above 80." Who is reasoning correctly?|Neither|Mila only|Sam only|Both|The rule does not say scoring 80 or below means failing, or that passing requires above 80.
+A study found that cities with more police officers have more crime. Which is the most reasonable explanation?|Cities with more crime hire more police officers.|Police officers cause crime.|Crime is random.|Police officers live in cities.|The cause may run the other way.
+"Some athletes are vegetarians. All vegetarians avoid meat." Which must be true?|Some athletes avoid meat.|All athletes avoid meat.|No athletes avoid meat.|All vegetarians are athletes.|The vegetarian athletes avoid meat.
+A school wants to know if a new reading program works. Which method gives the most reliable answer?|Randomly split students into two similar groups, use the program with one, and compare results.|Ask students if they enjoyed it.|Use it with the best readers and see if they do well.|Compare this year's scores to a different school's.|Random, similar groups make a fair comparison.
+Grace: "All my friends love the new movie, so it must be the best movie of the year." Which is the strongest criticism?|Her friends' views are not a fair sample of all viewers or of all movies.|The movie is long.|Grace has many friends.|Movies are expensive.|A small, similar group cannot judge "best of the year".
+If the shop has the shoes in stock, Ava will buy them. If Ava buys the shoes, she will wear them to the party. Ava did not wear the shoes to the party. Which must be true?|The shop did not have the shoes in stock.|The shop had the shoes.|Ava bought the shoes.|Ava did not go to the party.|Not wearing them means she did not buy them, and not buying them means they were not in stock.
+
+@analogies normal
+Captain is to ship as principal is to ...|school|teacher|student|office|A captain is in charge of a ship; a principal is in charge of a school.
+Peninsula is to land as gulf is to ...|water|bay|island|mountain|A peninsula is land surrounded mostly by water; a gulf is water mostly surrounded by land.
+Wool is to sheep as silk is to ...|silkworm|spider|cotton|cloth|Wool comes from sheep; silk comes from silkworms.
+Which word does not belong: Canberra, Hobart, Darwin, Tasmania?|Tasmania|Canberra|Hobart|Darwin|Tasmania is a state; the others are cities.
+Which word does not belong: neutron, proton, electron, molecule?|molecule|neutron|proton|electron|The others are parts of an atom.
+Recipe is to ingredients as sentence is to ...|words|full stop|paragraph|grammar|A recipe is made of ingredients; a sentence of words.
+Hunger is to food as fatigue is to ...|rest|work|hurry|exercise|Food cures hunger; rest cures fatigue.
+Bud is to flower as tadpole is to ...|frog|pond|egg|fish|A bud becomes a flower; a tadpole becomes a frog.
+
+@analogies medium
+Malleable is to bend as soluble is to ...|dissolve|melt|break|freeze|Malleable things bend; soluble things dissolve.
+Democracy is to vote as monarchy is to ...|inherit|elect|campaign|argue|In a monarchy, power is usually inherited.
+Which word does not belong: precise, exact, accurate, vague?|vague|precise|exact|accurate|Vague means unclear.
+Which word does not belong: igneous, sedimentary, metamorphic, granite?|granite|igneous|sedimentary|metamorphic|Granite is a rock; the others are rock types.
+Prescription is to pharmacist as blueprint is to ...|builder|patient|artist|banker|A pharmacist follows a prescription; a builder follows a blueprint.
+Nocturnal is to night as diurnal is to ...|day|dawn|dusk|year|Nocturnal animals are active at night; diurnal animals in the day.
+Verdict is to jury as diagnosis is to ...|doctor|patient|hospital|medicine|A jury gives a verdict; a doctor gives a diagnosis.
+Censor is to remove as edit is to ...|revise|print|publish|read|To censor is to remove; to edit is to revise.
+
+@analogies challenge
+Ephemeral is to permanent as scarce is to ...|abundant|rare|empty|small|Opposites in both pairs.
+Philanthropist is to give as miser is to ...|hoard|spend|share|lend|A philanthropist gives money away; a miser hoards it.
+Which word does not belong: eloquent, articulate, fluent, inarticulate?|inarticulate|eloquent|articulate|fluent|Inarticulate means unable to speak clearly.
+Which word does not belong: sonnet, haiku, limerick, novella?|novella|sonnet|haiku|limerick|The others are kinds of poem.
+Catalyst is to change as fuel is to ...|fire|ash|smoke|water|A catalyst drives change; fuel drives a fire.
+Archipelago is to islands as constellation is to ...|stars|planets|galaxies|moons|An archipelago is a group of islands; a constellation is a group of stars.
+Seismograph is to earthquakes as barometer is to ...|air pressure|temperature|rainfall|wind speed|A barometer measures air pressure.
+Prologue is to novel as overture is to ...|opera|orchestra|conductor|finale|An overture opens an opera as a prologue opens a novel.
+
+@logic normal
+Four houses in a row are painted red, blue, green and white. The red house is first. The white house is last. The blue house is next to the red house. Which house is third?|green|blue|red|white|Red, blue, green, white.
+A number is between 40 and 50. It is a prime number. Its digits add to 11. What is it?|47|41|43|49|4 + 7 = 11, and 47 is prime.
+
+@logic medium
+Only one of these is true: (1) The prize is in box A. (2) The prize is not in box B. (3) The prize is not in box A. There are three boxes: A, B and C. Where is the prize?|box B|box A|box C|You cannot tell|If the prize is in B, only (3) is true. In A, (1) and (2) are true. In C, (2) and (3) are true.
+Some cats are black. All black things absorb heat. Which must be true?|Some cats absorb heat.|All cats absorb heat.|All cats are black.|No cats absorb heat.|The black cats absorb heat.
+
+@logic challenge
+Five runners finished a race. Nia came first. Jo beat Ken. Ken beat Lea. Max finished between Jo and Ken. Who came last?|Lea|Ken|Max|Jo|Nia is first, then Jo, Max, Ken and Lea.
+Amy always tells the truth. Ben always lies. One of them says, "I am Amy." Who said it?|You cannot tell|Amy|Ben|Neither of them could say it|Amy would say it truthfully, and Ben could say it as a lie, so it could be either.
+
+@problems normal
+A school orders 7 boxes of pencils with 24 in each box. How many pencils is that?|168|148|172|154|7 × 24 = 168.
+A movie runs for 1 hour 50 minutes and starts at 6:45 pm. When does it end?|8:35 pm|8:25 pm|8:45 pm|7:35 pm|6:45 + 1 h = 7:45, + 50 min = 8:35 pm.
+
+@problems medium
+A jacket costs $80. It is on sale for 25% off. What is the sale price?|$60|$55|$20|$65|25% of $80 is $20. $80 - $20 = $60.
+Two taps fill a tank. One fills it in 6 hours, the other in 3 hours. How long do they take together?|2 hours|4.5 hours|3 hours|1.5 hours|Each hour they fill 1/6 + 2/6 = 1/2 of the tank, so 2 hours.
+
+@problems challenge
+In 5 years, Mum will be 3 times as old as Liam. Now Mum is 31. How old is Liam now?|7|12|9|5|In 5 years Mum is 36, so Liam will be 12. Now he is 7.
+A rectangle's length is twice its width. Its perimeter is 36 cm. What is its area?|72 square cm|36 square cm|81 square cm|64 square cm|Width w: 2w + 4w = 36, so w = 6 and length 12. Area = 72 square cm.

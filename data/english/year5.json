@@ -1,0 +1,2596 @@
+{
+ "year": 5,
+ "units": [
+  {
+   "id": "sounds",
+   "name": "Sounds"
+  },
+  {
+   "id": "spelling",
+   "name": "Spelling"
+  },
+  {
+   "id": "words",
+   "name": "Words"
+  },
+  {
+   "id": "grammar",
+   "name": "Grammar"
+  },
+  {
+   "id": "reading",
+   "name": "Reading"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en5-sounds-01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has a silent \"p\"?",
+   "options": [
+    "receipt",
+    "recipe",
+    "repeat",
+    "carpet"
+   ],
+   "answer": 1,
+   "explain": "We say \"re-seet\". The p is silent."
+  },
+  {
+   "id": "en5-sounds-02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "How many syllables are in \"refrigerator\"?",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "Re-frig-er-a-tor has 5 syllables."
+  },
+  {
+   "id": "en5-sounds-03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word sounds the same as \"principle\"?",
+   "options": [
+    "principal",
+    "prince",
+    "principally",
+    "print"
+   ],
+   "answer": 1,
+   "explain": "They are homophones with different meanings."
+  },
+  {
+   "id": "en5-sounds-04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word rhymes with \"bruise\"?",
+   "options": [
+    "lose",
+    "rose",
+    "rise",
+    "loose"
+   ],
+   "answer": 1,
+   "explain": "Bruise and lose both end with an \"ooze\" sound."
+  },
+  {
+   "id": "en5-sounds-05",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has a silent \"n\"?",
+   "options": [
+    "autumn",
+    "under",
+    "return",
+    "nature"
+   ],
+   "answer": 1,
+   "explain": "We say \"aw-tum\". The n is silent."
+  },
+  {
+   "id": "en5-sounds-06",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word sounds the same as \"allowed\"?",
+   "options": [
+    "aloud",
+    "alloyed",
+    "alone",
+    "loud"
+   ],
+   "answer": 1,
+   "explain": "Aloud means out loud."
+  },
+  {
+   "id": "en5-sounds-07",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "In which word does \"ough\" sound like \"uff\"?",
+   "options": [
+    "rough",
+    "dough",
+    "bought",
+    "through"
+   ],
+   "answer": 1,
+   "explain": "Rough sounds like \"ruff\"."
+  },
+  {
+   "id": "en5-sounds-08",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has the stress on the first syllable?",
+   "options": [
+    "photograph",
+    "photographer",
+    "photography",
+    "photographic"
+   ],
+   "answer": 1,
+   "explain": "We say PHO-to-graph."
+  },
+  {
+   "id": "en5-sounds-09",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "In which word does \"ei\" have the same sound as in \"vein\"?",
+   "options": [
+    "reign",
+    "ceiling",
+    "height",
+    "their"
+   ],
+   "answer": 1,
+   "explain": "Reign sounds like \"rain\"."
+  },
+  {
+   "id": "en5-sounds-10",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has a silent \"s\"?",
+   "options": [
+    "aisle",
+    "listen",
+    "insect",
+    "lesson"
+   ],
+   "answer": 1,
+   "explain": "Aisle sounds like \"isle\" or \"I'll\"."
+  },
+  {
+   "id": "en5-sounds-11",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word sounds the same as \"stationary\"?",
+   "options": [
+    "stationery",
+    "station",
+    "statue",
+    "stationed"
+   ],
+   "answer": 1,
+   "explain": "Stationery is paper and pens."
+  },
+  {
+   "id": "en5-sounds-12",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "In which word does \"ch\" sound like k?",
+   "options": [
+    "orchestra",
+    "orchard",
+    "archer",
+    "bench"
+   ],
+   "answer": 1,
+   "explain": "Orchestra sounds like \"or-kes-tra\"."
+  },
+  {
+   "id": "en5-sounds-n01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"trans\" mean in \"transport\"?",
+   "options": [
+    "across",
+    "under",
+    "before",
+    "against"
+   ],
+   "answer": 1,
+   "explain": "Transport means carry across."
+  },
+  {
+   "id": "en5-sounds-n02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"anti\" mean in \"antiseptic\"?",
+   "options": [
+    "against",
+    "before",
+    "after",
+    "with"
+   ],
+   "answer": 1,
+   "explain": "Antiseptic works against germs."
+  },
+  {
+   "id": "en5-sounds-n03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"semi\" mean in \"semicircle\"?",
+   "options": [
+    "half",
+    "whole",
+    "small",
+    "around"
+   ],
+   "answer": 1,
+   "explain": "A semicircle is half a circle."
+  },
+  {
+   "id": "en5-sounds-n04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"multi\" mean in \"multicoloured\"?",
+   "options": [
+    "many",
+    "one",
+    "no",
+    "two"
+   ],
+   "answer": 1,
+   "explain": "Multicoloured means having many colours."
+  },
+  {
+   "id": "en5-sounds-n05",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"post\" mean in \"postpone\"?",
+   "options": [
+    "after",
+    "before",
+    "above",
+    "again"
+   ],
+   "answer": 1,
+   "explain": "To postpone is to put after: delay."
+  },
+  {
+   "id": "en5-sounds-n06",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"mono\" mean in \"monorail\"?",
+   "options": [
+    "one",
+    "many",
+    "high",
+    "fast"
+   ],
+   "answer": 1,
+   "explain": "A monorail runs on one rail."
+  },
+  {
+   "id": "en5-sounds-n07",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which suffix turns \"create\" into an adjective?",
+   "options": [
+    "-ive",
+    "-ion",
+    "-or",
+    "-ed"
+   ],
+   "answer": 1,
+   "explain": "Creative is an adjective."
+  },
+  {
+   "id": "en5-sounds-n08",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word is formed with the suffix \"-ous\"?",
+   "options": [
+    "dangerous",
+    "danger",
+    "endanger",
+    "dangers"
+   ],
+   "answer": 1,
+   "explain": "Danger + ous = dangerous."
+  },
+  {
+   "id": "en5-sounds-m09",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"bio\" mean in \"biography\"?",
+   "options": [
+    "life",
+    "book",
+    "self",
+    "earth"
+   ],
+   "answer": 1,
+   "explain": "A biography is the story of someone's life."
+  },
+  {
+   "id": "en5-sounds-m10",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"audi\" mean in \"audience\" and \"audible\"?",
+   "options": [
+    "hear",
+    "see",
+    "speak",
+    "move"
+   ],
+   "answer": 1,
+   "explain": "Audi means hear."
+  },
+  {
+   "id": "en5-sounds-m11",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"vis\" mean in \"visible\" and \"vision\"?",
+   "options": [
+    "see",
+    "hear",
+    "touch",
+    "feel"
+   ],
+   "answer": 1,
+   "explain": "Vis means see."
+  },
+  {
+   "id": "en5-sounds-m12",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"struct\" mean in \"construct\"?",
+   "options": [
+    "build",
+    "break",
+    "write",
+    "throw"
+   ],
+   "answer": 1,
+   "explain": "To construct is to build."
+  },
+  {
+   "id": "en5-sounds-m13",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"rupt\" mean in \"erupt\" and \"interrupt\"?",
+   "options": [
+    "break",
+    "join",
+    "pour",
+    "shout"
+   ],
+   "answer": 1,
+   "explain": "Rupt means break."
+  },
+  {
+   "id": "en5-sounds-m14",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"photo\" mean in \"photograph\"?",
+   "options": [
+    "light",
+    "picture",
+    "camera",
+    "colour"
+   ],
+   "answer": 1,
+   "explain": "Photo means light."
+  },
+  {
+   "id": "en5-sounds-m15",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"hydro\" mean in \"hydroelectric\"?",
+   "options": [
+    "water",
+    "air",
+    "fire",
+    "power"
+   ],
+   "answer": 1,
+   "explain": "Hydroelectric power comes from moving water."
+  },
+  {
+   "id": "en5-sounds-m16",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"manu\" mean in \"manual\"?",
+   "options": [
+    "hand",
+    "man",
+    "many",
+    "machine"
+   ],
+   "answer": 1,
+   "explain": "Manual work is done by hand."
+  },
+  {
+   "id": "en5-sounds-c17",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"ped\" mean in \"pedestrian\" and \"pedal\"?",
+   "options": [
+    "foot",
+    "walk",
+    "road",
+    "child"
+   ],
+   "answer": 1,
+   "explain": "Ped means foot."
+  },
+  {
+   "id": "en5-sounds-c18",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"terr\" mean in \"terrain\" and \"territory\"?",
+   "options": [
+    "land",
+    "fear",
+    "stone",
+    "water"
+   ],
+   "answer": 1,
+   "explain": "Terr means land or earth."
+  },
+  {
+   "id": "en5-sounds-c19",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"magn\" mean in \"magnify\" and \"magnificent\"?",
+   "options": [
+    "great",
+    "small",
+    "metal",
+    "bright"
+   ],
+   "answer": 1,
+   "explain": "Magn means great or large."
+  },
+  {
+   "id": "en5-sounds-c20",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"vor\" mean in \"carnivore\" and \"herbivore\"?",
+   "options": [
+    "eat",
+    "meat",
+    "plant",
+    "animal"
+   ],
+   "answer": 1,
+   "explain": "Vor means eat."
+  },
+  {
+   "id": "en5-sounds-c21",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"cred\" mean in \"incredible\" and \"credit\"?",
+   "options": [
+    "believe",
+    "break",
+    "grow",
+    "give"
+   ],
+   "answer": 1,
+   "explain": "Incredible means hard to believe."
+  },
+  {
+   "id": "en5-sounds-c22",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"mort\" mean in \"mortal\"?",
+   "options": [
+    "death",
+    "life",
+    "war",
+    "age"
+   ],
+   "answer": 1,
+   "explain": "A mortal being will one day die."
+  },
+  {
+   "id": "en5-sounds-c23",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"ject\" mean in \"eject\" and \"project\"?",
+   "options": [
+    "throw",
+    "pull",
+    "look",
+    "speak"
+   ],
+   "answer": 1,
+   "explain": "Ject means throw."
+  },
+  {
+   "id": "en5-sounds-c24",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"sym\" or \"syn\" mean in \"sympathy\" and \"synchronise\"?",
+   "options": [
+    "together",
+    "apart",
+    "against",
+    "before"
+   ],
+   "answer": 1,
+   "explain": "Syn/sym means together or with."
+  },
+  {
+   "id": "en5-spelling-01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "definitely",
+    "definately",
+    "definitly",
+    "defiantely"
+   ],
+   "answer": 1,
+   "explain": "definitely: I will definitely come."
+  },
+  {
+   "id": "en5-spelling-02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "rhythm",
+    "rythm",
+    "rhythem",
+    "rythym"
+   ],
+   "answer": 1,
+   "explain": "rhythm: Clap to the rhythm."
+  },
+  {
+   "id": "en5-spelling-03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "embarrass",
+    "embarass",
+    "embaras",
+    "embarras"
+   ],
+   "answer": 1,
+   "explain": "embarrass: Don't embarrass me!"
+  },
+  {
+   "id": "en5-spelling-04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "accommodate",
+    "accomodate",
+    "acommodate",
+    "acomodate"
+   ],
+   "answer": 1,
+   "explain": "accommodate: The room can accommodate six."
+  },
+  {
+   "id": "en5-spelling-05",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "argument",
+    "arguement",
+    "argumant",
+    "arguemant"
+   ],
+   "answer": 1,
+   "explain": "argument: They had an argument."
+  },
+  {
+   "id": "en5-spelling-06",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "occurred",
+    "occured",
+    "ocurred",
+    "ocured"
+   ],
+   "answer": 1,
+   "explain": "occurred: It occurred last night."
+  },
+  {
+   "id": "en5-spelling-07",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "immediately",
+    "immediatly",
+    "imediately",
+    "immedietly"
+   ],
+   "answer": 1,
+   "explain": "immediately: Come here immediately."
+  },
+  {
+   "id": "en5-spelling-08",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "restaurant",
+    "restaraunt",
+    "resturant",
+    "restarant"
+   ],
+   "answer": 1,
+   "explain": "restaurant: We ate at a restaurant."
+  },
+  {
+   "id": "en5-spelling-09",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "temperature",
+    "temprature",
+    "temperture",
+    "tempriture"
+   ],
+   "answer": 1,
+   "explain": "temperature: The temperature is 30 degrees."
+  },
+  {
+   "id": "en5-spelling-10",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "parliament",
+    "parliment",
+    "parlament",
+    "parlaiment"
+   ],
+   "answer": 1,
+   "explain": "parliament: Parliament meets in Canberra."
+  },
+  {
+   "id": "en5-spelling-11",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "privilege",
+    "priviledge",
+    "privelege",
+    "privlege"
+   ],
+   "answer": 1,
+   "explain": "privilege: It is a privilege to be here."
+  },
+  {
+   "id": "en5-spelling-12",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "conscience",
+    "concience",
+    "consience",
+    "conshence"
+   ],
+   "answer": 1,
+   "explain": "conscience: My conscience is clear."
+  },
+  {
+   "id": "en5-spelling-n01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "environment",
+    "enviroment",
+    "enviromnent",
+    "environmint"
+   ],
+   "answer": 1,
+   "explain": "There is an n before the m: environ + ment."
+  },
+  {
+   "id": "en5-spelling-n02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "thermometer",
+    "thermomiter",
+    "thermometre",
+    "thermamoter"
+   ],
+   "answer": 1,
+   "explain": "Thermo (heat) + meter (measure)."
+  },
+  {
+   "id": "en5-spelling-n03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "vegetable",
+    "vegtable",
+    "vegetible",
+    "vegatable"
+   ],
+   "answer": 1,
+   "explain": "Veg-e-ta-ble."
+  },
+  {
+   "id": "en5-spelling-n04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "science",
+    "sience",
+    "scince",
+    "sciense"
+   ],
+   "answer": 1,
+   "explain": "Science has sc at the start."
+  },
+  {
+   "id": "en5-spelling-n05",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "bicycle",
+    "bycicle",
+    "bicicle",
+    "bysicle"
+   ],
+   "answer": 1,
+   "explain": "Bi + cycle."
+  },
+  {
+   "id": "en5-spelling-n06",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "average",
+    "averige",
+    "avarage",
+    "averege"
+   ],
+   "answer": 1,
+   "explain": "Average ends in -age."
+  },
+  {
+   "id": "en5-spelling-n07",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "curious",
+    "curiuos",
+    "curios",
+    "cureous"
+   ],
+   "answer": 1,
+   "explain": "Curious ends in -ous."
+  },
+  {
+   "id": "en5-spelling-n08",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "opposite",
+    "oposite",
+    "opposit",
+    "oppersite"
+   ],
+   "answer": 1,
+   "explain": "Opposite has double p."
+  },
+  {
+   "id": "en5-spelling-m09",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "conscious",
+    "concious",
+    "consious",
+    "conscous"
+   ],
+   "answer": 1,
+   "explain": "Conscious has sc in the middle."
+  },
+  {
+   "id": "en5-spelling-m10",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "appreciate",
+    "apreciate",
+    "appreshiate",
+    "apprecaite"
+   ],
+   "answer": 1,
+   "explain": "Appreciate has double p."
+  },
+  {
+   "id": "en5-spelling-m11",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "especially",
+    "especialy",
+    "expecially",
+    "espesially"
+   ],
+   "answer": 1,
+   "explain": "Especial + ly."
+  },
+  {
+   "id": "en5-spelling-m12",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "cupboard",
+    "cubboard",
+    "cupbord",
+    "cubbard"
+   ],
+   "answer": 1,
+   "explain": "Cup + board, even though the p is silent."
+  },
+  {
+   "id": "en5-spelling-m13",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "foreign",
+    "foriegn",
+    "forein",
+    "forreign"
+   ],
+   "answer": 1,
+   "explain": "Foreign breaks the \"i before e\" rule."
+  },
+  {
+   "id": "en5-spelling-m14",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "sincerely",
+    "sincerly",
+    "sinserely",
+    "sincerelly"
+   ],
+   "answer": 1,
+   "explain": "Sincere + ly keeps the e."
+  },
+  {
+   "id": "en5-spelling-m15",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "equipment",
+    "equiptment",
+    "equipmant",
+    "eqipment"
+   ],
+   "answer": 1,
+   "explain": "Equip + ment, no t in the middle."
+  },
+  {
+   "id": "en5-spelling-m16",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "achievement",
+    "acheivement",
+    "achievment",
+    "acheivment"
+   ],
+   "answer": 1,
+   "explain": "Achieve + ment keeps the e."
+  },
+  {
+   "id": "en5-spelling-c17",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "questionnaire",
+    "questionaire",
+    "questionnare",
+    "questionairre"
+   ],
+   "answer": 1,
+   "explain": "Questionnaire has double n."
+  },
+  {
+   "id": "en5-spelling-c18",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "miniature",
+    "miniture",
+    "minature",
+    "minuture"
+   ],
+   "answer": 1,
+   "explain": "Min-i-a-ture."
+  },
+  {
+   "id": "en5-spelling-c19",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "pronunciation",
+    "pronounciation",
+    "pronunsiation",
+    "pronunciasion"
+   ],
+   "answer": 1,
+   "explain": "Pronounce becomes pronunciation (no o)."
+  },
+  {
+   "id": "en5-spelling-c20",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "liaison",
+    "liason",
+    "liaision",
+    "laison"
+   ],
+   "answer": 1,
+   "explain": "Liaison has i on both sides of the a."
+  },
+  {
+   "id": "en5-spelling-c21",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "exaggerate",
+    "exagerate",
+    "exxagerate",
+    "exaggarate"
+   ],
+   "answer": 1,
+   "explain": "Exaggerate has double g."
+  },
+  {
+   "id": "en5-spelling-c22",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "millennium",
+    "millenium",
+    "milennium",
+    "millenniem"
+   ],
+   "answer": 1,
+   "explain": "Millennium has double l and double n."
+  },
+  {
+   "id": "en5-spelling-c23",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "harass",
+    "harrass",
+    "haras",
+    "harasss"
+   ],
+   "answer": 1,
+   "explain": "Harass has one r and double s."
+  },
+  {
+   "id": "en5-spelling-c24",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which sentence has a spelling mistake?",
+   "options": [
+    "The weather was unpredictible.",
+    "The weather was unpredictable.",
+    "The forecast was accurate.",
+    "It was definitely windy."
+   ],
+   "answer": 1,
+   "explain": "It should be unpredictable."
+  },
+  {
+   "id": "en5-words-01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What does \"transparent\" mean?",
+   "options": [
+    "see-through",
+    "very heavy",
+    "moving",
+    "colourful"
+   ],
+   "answer": 1,
+   "explain": "You can see through something transparent."
+  },
+  {
+   "id": "en5-words-02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"expand\"?",
+   "options": [
+    "shrink",
+    "grow",
+    "stretch",
+    "explain"
+   ],
+   "answer": 1,
+   "explain": "Expand means get bigger. Shrink means get smaller."
+  },
+  {
+   "id": "en5-words-03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which prefix makes \"possible\" mean \"not possible\"?",
+   "options": [
+    "im-",
+    "un-",
+    "dis-",
+    "non-"
+   ],
+   "answer": 1,
+   "explain": "The word is impossible."
+  },
+  {
+   "id": "en5-words-04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "\"Tele\" means far. What does a telescope help you do?",
+   "options": [
+    "see far away",
+    "hear music",
+    "measure heat",
+    "write quickly"
+   ],
+   "answer": 1,
+   "explain": "Tele (far) + scope (look)."
+  },
+  {
+   "id": "en5-words-05",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word fits?\nThe school ___ gave a speech.",
+   "options": [
+    "principal",
+    "principle",
+    "princess",
+    "prints"
+   ],
+   "answer": 1,
+   "explain": "The principal leads the school. A principle is a rule or belief."
+  },
+  {
+   "id": "en5-words-06",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which sentence uses personification?",
+   "options": [
+    "The wind whispered my name.",
+    "The wind was strong.",
+    "The wind was like ice.",
+    "It was windy at noon."
+   ],
+   "answer": 1,
+   "explain": "Whispering is something a person does."
+  },
+  {
+   "id": "en5-words-07",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"inevitable\" mean?",
+   "options": [
+    "certain to happen",
+    "impossible",
+    "easy to see",
+    "very old"
+   ],
+   "answer": 1,
+   "explain": "Something inevitable cannot be avoided."
+  },
+  {
+   "id": "en5-words-08",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word is closest in meaning to \"persevere\"?",
+   "options": [
+    "keep trying",
+    "give up",
+    "look around",
+    "show off"
+   ],
+   "answer": 1,
+   "explain": "To persevere is to keep going when it is hard."
+  },
+  {
+   "id": "en5-words-09",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "\"The ball is in your court\" means ___",
+   "options": [
+    "it is your turn to decide",
+    "you must play tennis",
+    "you lost something",
+    "you won the game"
+   ],
+   "answer": 1,
+   "explain": "The next step is up to you."
+  },
+  {
+   "id": "en5-words-10",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word has a negative feeling?",
+   "options": [
+    "stingy",
+    "thrifty",
+    "careful",
+    "sensible"
+   ],
+   "answer": 1,
+   "explain": "Stingy suggests someone is mean with money."
+  },
+  {
+   "id": "en5-words-11",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word means \"to make something seem bigger than it is\"?",
+   "options": [
+    "exaggerate",
+    "examine",
+    "exchange",
+    "exclude"
+   ],
+   "answer": 1,
+   "explain": "To exaggerate is to stretch the truth."
+  },
+  {
+   "id": "en5-words-12",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"bi-\" mean in \"bicycle\" and \"biannual\"?",
+   "options": [
+    "two",
+    "one",
+    "three",
+    "half"
+   ],
+   "answer": 1,
+   "explain": "A bicycle has two wheels."
+  },
+  {
+   "id": "en5-words-n01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"majority\"?",
+   "options": [
+    "minority",
+    "most",
+    "many",
+    "plenty"
+   ],
+   "answer": 1,
+   "explain": "A minority is the smaller part."
+  },
+  {
+   "id": "en5-words-n02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"maximum\"?",
+   "options": [
+    "minimum",
+    "most",
+    "largest",
+    "average"
+   ],
+   "answer": 1,
+   "explain": "The minimum is the smallest amount."
+  },
+  {
+   "id": "en5-words-n03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"conceal\"?",
+   "options": [
+    "hide",
+    "reveal",
+    "show",
+    "find"
+   ],
+   "answer": 1,
+   "explain": "To conceal is to hide."
+  },
+  {
+   "id": "en5-words-n04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"vacant\"?",
+   "options": [
+    "empty",
+    "full",
+    "busy",
+    "crowded"
+   ],
+   "answer": 1,
+   "explain": "A vacant seat is empty."
+  },
+  {
+   "id": "en5-words-n05",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"humble\"?",
+   "options": [
+    "arrogant",
+    "modest",
+    "quiet",
+    "polite"
+   ],
+   "answer": 1,
+   "explain": "An arrogant person thinks they are better than others."
+  },
+  {
+   "id": "en5-words-n06",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"accurate\"?",
+   "options": [
+    "correct",
+    "careless",
+    "rough",
+    "unclear"
+   ],
+   "answer": 1,
+   "explain": "Accurate means correct and exact."
+  },
+  {
+   "id": "en5-words-n07",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"ascend\"?",
+   "options": [
+    "descend",
+    "climb",
+    "rise",
+    "lift"
+   ],
+   "answer": 1,
+   "explain": "To descend is to go down."
+  },
+  {
+   "id": "en5-words-n08",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"vast\"?",
+   "options": [
+    "huge",
+    "tiny",
+    "narrow",
+    "crowded"
+   ],
+   "answer": 1,
+   "explain": "Vast means very large."
+  },
+  {
+   "id": "en5-words-m09",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"ambiguous\" mean?",
+   "options": [
+    "having more than one meaning",
+    "very clear",
+    "very large",
+    "very old"
+   ],
+   "answer": 1,
+   "explain": "An ambiguous sentence could be understood in two ways."
+  },
+  {
+   "id": "en5-words-m10",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"persuade\" mean?",
+   "options": [
+    "convince someone",
+    "confuse someone",
+    "ignore someone",
+    "copy someone"
+   ],
+   "answer": 1,
+   "explain": "To persuade is to convince."
+  },
+  {
+   "id": "en5-words-m11",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"obstacle\" mean?",
+   "options": [
+    "something in the way",
+    "a type of race",
+    "a reward",
+    "a map"
+   ],
+   "answer": 1,
+   "explain": "An obstacle blocks your path."
+  },
+  {
+   "id": "en5-words-m12",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"contradict\" mean?",
+   "options": [
+    "say the opposite",
+    "agree completely",
+    "repeat",
+    "whisper"
+   ],
+   "answer": 1,
+   "explain": "To contradict is to say the opposite."
+  },
+  {
+   "id": "en5-words-m13",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"sceptical\" mean?",
+   "options": [
+    "doubtful",
+    "certain",
+    "cheerful",
+    "careless"
+   ],
+   "answer": 1,
+   "explain": "A sceptical person needs proof before believing."
+  },
+  {
+   "id": "en5-words-m14",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"bite off more than you can chew\" mean?",
+   "options": [
+    "take on too much",
+    "eat too quickly",
+    "be rude",
+    "lose your teeth"
+   ],
+   "answer": 1,
+   "explain": "It means trying to do more than you can manage."
+  },
+  {
+   "id": "en5-words-m15",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"spill the beans\" mean?",
+   "options": [
+    "reveal a secret",
+    "make a mess",
+    "cook dinner",
+    "waste food"
+   ],
+   "answer": 1,
+   "explain": "It means to tell a secret."
+  },
+  {
+   "id": "en5-words-m16",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"indifferent\" mean?",
+   "options": [
+    "not caring either way",
+    "very different",
+    "very angry",
+    "extremely keen"
+   ],
+   "answer": 1,
+   "explain": "An indifferent person has no strong feelings about it."
+  },
+  {
+   "id": "en5-words-m17",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"vivid\" mean?",
+   "options": [
+    "bright and clear",
+    "dull",
+    "faded",
+    "silent"
+   ],
+   "answer": 1,
+   "explain": "A vivid dream feels very real."
+  },
+  {
+   "id": "en5-words-c18",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"benevolent\" mean?",
+   "options": [
+    "kind and generous",
+    "cruel",
+    "lazy",
+    "clever"
+   ],
+   "answer": 1,
+   "explain": "A benevolent person wants to do good."
+  },
+  {
+   "id": "en5-words-c19",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"candid\" mean?",
+   "options": [
+    "honest and direct",
+    "secretive",
+    "sweet",
+    "careless"
+   ],
+   "answer": 1,
+   "explain": "A candid answer is frank."
+  },
+  {
+   "id": "en5-words-c20",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"diligent\" mean?",
+   "options": [
+    "hardworking and careful",
+    "lazy",
+    "forgetful",
+    "noisy"
+   ],
+   "answer": 1,
+   "explain": "A diligent student works steadily."
+  },
+  {
+   "id": "en5-words-c21",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"lethargic\" mean?",
+   "options": [
+    "sluggish and lacking energy",
+    "lively",
+    "angry",
+    "cheerful"
+   ],
+   "answer": 1,
+   "explain": "Lethargic means tired and slow."
+  },
+  {
+   "id": "en5-words-c22",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"a blessing in disguise\" mean?",
+   "options": [
+    "something good that seemed bad at first",
+    "a secret present",
+    "a costume",
+    "bad luck"
+   ],
+   "answer": 1,
+   "explain": "It looked like bad luck but turned out well."
+  },
+  {
+   "id": "en5-words-c23",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word is closest in meaning to \"scrutinise\"?",
+   "options": [
+    "examine closely",
+    "ignore",
+    "praise",
+    "destroy"
+   ],
+   "answer": 1,
+   "explain": "To scrutinise is to inspect in detail."
+  },
+  {
+   "id": "en5-words-c24",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "\"Timid\" is to \"bold\" as \"generous\" is to ...",
+   "options": [
+    "stingy",
+    "kind",
+    "giving",
+    "wealthy"
+   ],
+   "answer": 1,
+   "explain": "Timid and bold are opposites; so are generous and stingy."
+  },
+  {
+   "id": "en5-words-c25",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"notorious\" mean?",
+   "options": [
+    "famous for something bad",
+    "famous for something good",
+    "unknown",
+    "shy"
+   ],
+   "answer": 1,
+   "explain": "A notorious criminal is well known for bad deeds."
+  },
+  {
+   "id": "en5-words-c26",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"tentative\" mean?",
+   "options": [
+    "uncertain or not final",
+    "very confident",
+    "angry",
+    "enormous"
+   ],
+   "answer": 1,
+   "explain": "A tentative plan may change."
+  },
+  {
+   "id": "en5-grammar-01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence is in the passive voice?",
+   "options": [
+    "The cake was eaten by Tim.",
+    "Tim ate the cake.",
+    "Tim is eating the cake.",
+    "Tim will eat the cake."
+   ],
+   "answer": 1,
+   "explain": "In the passive, the thing acted on comes first."
+  },
+  {
+   "id": "en5-grammar-02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which shows many students owning one room?",
+   "options": [
+    "the students' room",
+    "the student's room",
+    "the students room",
+    "the students room's"
+   ],
+   "answer": 1,
+   "explain": "Many owners ending in s: add the apostrophe after the s."
+  },
+  {
+   "id": "en5-grammar-03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which part is the main clause?\nWhen the bell rang, everyone cheered.",
+   "options": [
+    "everyone cheered",
+    "when the bell rang",
+    "the bell",
+    "when"
+   ],
+   "answer": 1,
+   "explain": "A main clause makes sense by itself."
+  },
+  {
+   "id": "en5-grammar-04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the best word.\nThe list of names ___ on the desk.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "The list is one thing, so we use is."
+  },
+  {
+   "id": "en5-grammar-05",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word is an abstract noun?",
+   "options": [
+    "courage",
+    "table",
+    "river",
+    "teacher"
+   ],
+   "answer": 1,
+   "explain": "You cannot touch courage. It is an idea."
+  },
+  {
+   "id": "en5-grammar-06",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence uses brackets correctly?",
+   "options": [
+    "My aunt (a pilot) lives in Cairns.",
+    "My aunt a (pilot lives) in Cairns.",
+    "(My aunt) a pilot lives in Cairns.",
+    "My aunt a pilot (lives in Cairns)."
+   ],
+   "answer": 1,
+   "explain": "Brackets hold extra information."
+  },
+  {
+   "id": "en5-grammar-07",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the best words.\nIf I ___ more time, I would help.",
+   "options": [
+    "had",
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": 1,
+   "explain": "If I had ..., I would ..."
+  },
+  {
+   "id": "en5-grammar-08",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which is correct?",
+   "options": [
+    "There are fewer cars today.",
+    "There are less cars today.",
+    "There is fewer cars today.",
+    "There is less cars today."
+   ],
+   "answer": 1,
+   "explain": "Use fewer for things you can count."
+  },
+  {
+   "id": "en5-grammar-09",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Its tail is wagging.",
+    "It's tail is wagging.",
+    "Its' tail is wagging.",
+    "It tail is wagging."
+   ],
+   "answer": 1,
+   "explain": "Its shows owning. It's means it is."
+  },
+  {
+   "id": "en5-grammar-10",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence uses a colon correctly?",
+   "options": [
+    "Bring these: a hat, a towel and lunch.",
+    "Bring: these a hat, a towel and lunch.",
+    "Bring these a hat: a towel and lunch.",
+    "Bring these a hat, a towel: and lunch."
+   ],
+   "answer": 1,
+   "explain": "A colon can introduce a list."
+  },
+  {
+   "id": "en5-grammar-11",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is a modal verb (shows how certain)?\nWe might go camping.",
+   "options": [
+    "might",
+    "we",
+    "go",
+    "camping"
+   ],
+   "answer": 1,
+   "explain": "Might shows it is possible, not certain."
+  },
+  {
+   "id": "en5-grammar-12",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "What is the adjectival clause?\nThe boy who lost his hat is crying.",
+   "options": [
+    "who lost his hat",
+    "the boy",
+    "is crying",
+    "his hat"
+   ],
+   "answer": 1,
+   "explain": "It gives more information about the boy."
+  },
+  {
+   "id": "en5-grammar-n01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Neither of the answers is right.",
+    "Neither of the answers are right.",
+    "Neither of the answer is right.",
+    "Neither of the answers be right."
+   ],
+   "answer": 1,
+   "explain": "Neither means not either one, so use is."
+  },
+  {
+   "id": "en5-grammar-n02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nShe sings ___ than her brother.",
+   "options": [
+    "better",
+    "gooder",
+    "more good",
+    "best"
+   ],
+   "answer": 1,
+   "explain": "Better compares two people."
+  },
+  {
+   "id": "en5-grammar-n03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is an abstract noun?",
+   "options": [
+    "friendship",
+    "friend",
+    "friendly",
+    "befriend"
+   ],
+   "answer": 1,
+   "explain": "Friendship is an idea you cannot touch."
+  },
+  {
+   "id": "en5-grammar-n04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nI ___ that book twice.",
+   "options": [
+    "have read",
+    "have red",
+    "had reading",
+    "has read"
+   ],
+   "answer": 1,
+   "explain": "I have read (past participle of read)."
+  },
+  {
+   "id": "en5-grammar-n05",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence uses brackets correctly?",
+   "options": [
+    "Our dog (a kelpie) loves to run.",
+    "Our dog a (kelpie loves) to run.",
+    "Our (dog a kelpie) loves to run.",
+    "Our dog a kelpie (loves to run."
+   ],
+   "answer": 1,
+   "explain": "Brackets hold extra information."
+  },
+  {
+   "id": "en5-grammar-n06",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nThis is the girl ___ helped me.",
+   "options": [
+    "who",
+    "which",
+    "whose",
+    "whom"
+   ],
+   "answer": 1,
+   "explain": "Use who for people as the subject."
+  },
+  {
+   "id": "en5-grammar-n07",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a determiner?",
+   "options": [
+    "several",
+    "swim",
+    "softly",
+    "surprise"
+   ],
+   "answer": 1,
+   "explain": "Several tells how many."
+  },
+  {
+   "id": "en5-grammar-n08",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nWe ___ to go now.",
+   "options": [
+    "need",
+    "needs",
+    "needing",
+    "needed to"
+   ],
+   "answer": 1,
+   "explain": "We need."
+  },
+  {
+   "id": "en5-grammar-m09",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence uses a semicolon correctly?",
+   "options": [
+    "I love the beach; my sister prefers the bush.",
+    "I love; the beach my sister prefers the bush.",
+    "I love the beach my; sister prefers the bush.",
+    "I; love the beach my sister prefers the bush."
+   ],
+   "answer": 1,
+   "explain": "A semicolon joins two related sentences."
+  },
+  {
+   "id": "en5-grammar-m10",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nIf she had studied, she ___ passed.",
+   "options": [
+    "would have",
+    "would of",
+    "will have",
+    "has"
+   ],
+   "answer": 1,
+   "explain": "It is always \"would have\", never \"would of\"."
+  },
+  {
+   "id": "en5-grammar-m11",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is in the past perfect tense?",
+   "options": [
+    "They had left before we arrived.",
+    "They left.",
+    "They are leaving.",
+    "They will leave."
+   ],
+   "answer": 1,
+   "explain": "Had left shows an earlier past action."
+  },
+  {
+   "id": "en5-grammar-m12",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nThe committee ___ meeting on Monday.",
+   "options": [
+    "is",
+    "are",
+    "were being",
+    "have"
+   ],
+   "answer": 1,
+   "explain": "A committee as one group takes is."
+  },
+  {
+   "id": "en5-grammar-m13",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence has correct direct speech?",
+   "options": [
+    "\"I'm ready,\" said Lee, \"let's go.\"",
+    "\"I'm ready, said Lee, let's go.\"",
+    "\"I'm ready\" said Lee \"let's go\".",
+    "I'm ready, said Lee, \"let's go.\""
+   ],
+   "answer": 1,
+   "explain": "Each spoken part has its own speech marks."
+  },
+  {
+   "id": "en5-grammar-m14",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word is a subordinating conjunction?",
+   "options": [
+    "whereas",
+    "and",
+    "but",
+    "or"
+   ],
+   "answer": 1,
+   "explain": "Whereas starts a dependent clause."
+  },
+  {
+   "id": "en5-grammar-m15",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence uses a hyphen correctly?",
+   "options": [
+    "She is a well-known author.",
+    "She is a well known-author.",
+    "She-is a well known author.",
+    "She is a-well known author."
+   ],
+   "answer": 1,
+   "explain": "Well-known is a compound adjective."
+  },
+  {
+   "id": "en5-grammar-m16",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nNone of the cake ___ left.",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "have been"
+   ],
+   "answer": 1,
+   "explain": "None of the cake (one thing) was left."
+  },
+  {
+   "id": "en5-grammar-c17",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is grammatically correct?",
+   "options": [
+    "Whom did you invite?",
+    "Who did you invited?",
+    "Whom invited you to?",
+    "Who you did invite?"
+   ],
+   "answer": 1,
+   "explain": "Whom is the object of invite."
+  },
+  {
+   "id": "en5-grammar-c18",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence contains a dangling modifier?",
+   "options": [
+    "Walking to school, the rain started.",
+    "Walking to school, I got wet.",
+    "As I walked to school, it rained.",
+    "The rain started as I walked."
+   ],
+   "answer": 1,
+   "explain": "It sounds like the rain was walking."
+  },
+  {
+   "id": "en5-grammar-c19",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence uses the subjunctive correctly?",
+   "options": [
+    "I suggest that he be on time.",
+    "I suggest that he is being on time.",
+    "I suggest that he were on time.",
+    "I suggest he been on time."
+   ],
+   "answer": 1,
+   "explain": "After suggest, the subjunctive uses be."
+  },
+  {
+   "id": "en5-grammar-c20",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Between you and me, it was easy.",
+    "Between you and I, it was easy.",
+    "Between I and you, it was easy.",
+    "Between yourself and I, it was easy."
+   ],
+   "answer": 1,
+   "explain": "After a preposition use me."
+  },
+  {
+   "id": "en5-grammar-c21",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is a verb form (participle) used as an adjective?\nThe running water was cold.",
+   "options": [
+    "running",
+    "water",
+    "was",
+    "cold"
+   ],
+   "answer": 1,
+   "explain": "Running comes from the verb run, but here it describes the water."
+  },
+  {
+   "id": "en5-grammar-c22",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence has parallel structure?",
+   "options": [
+    "She likes reading, swimming and cooking.",
+    "She likes reading, to swim and cooking.",
+    "She likes to read, swimming and cook.",
+    "She likes read, swim and cooking."
+   ],
+   "answer": 1,
+   "explain": "All three use the same -ing form."
+  },
+  {
+   "id": "en5-grammar-c23",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nThe effect / affect of the rain was huge.",
+   "options": [
+    "effect",
+    "affect",
+    "effected",
+    "affects"
+   ],
+   "answer": 1,
+   "explain": "Effect is usually a noun; affect is usually a verb."
+  },
+  {
+   "id": "en5-grammar-c24",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which is a nominalisation of \"decide\"?",
+   "options": [
+    "decision",
+    "decided",
+    "decisive",
+    "deciding"
+   ],
+   "answer": 1,
+   "explain": "Decision is the noun form."
+  },
+  {
+   "id": "en5-reading-01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What are corals?",
+   "options": [
+    "tiny animals",
+    "plants",
+    "rocks",
+    "fish"
+   ],
+   "answer": 1,
+   "explain": "They look like plants, but they are tiny animals.",
+   "passage": "The Great Barrier Reef is the largest coral reef system in the world. Corals look like plants, but they are tiny animals. Tiny algae live inside them and give them food and colour. When the sea gets too warm, corals push out the algae and turn white. This is called bleaching. Corals can recover if the water cools in time."
+  },
+  {
+   "id": "en5-reading-02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What causes bleaching?",
+   "options": [
+    "water that is too warm",
+    "too many fish",
+    "strong sunlight on sand",
+    "boats painting the coral"
+   ],
+   "answer": 1,
+   "explain": "When the sea gets too warm, corals push out the algae.",
+   "passage": "The Great Barrier Reef is the largest coral reef system in the world. Corals look like plants, but they are tiny animals. Tiny algae live inside them and give them food and colour. When the sea gets too warm, corals push out the algae and turn white. This is called bleaching. Corals can recover if the water cools in time."
+  },
+  {
+   "id": "en5-reading-03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Why does coral turn white?",
+   "options": [
+    "It loses the algae that give it colour.",
+    "It is covered in salt.",
+    "It is painted.",
+    "It grows too fast."
+   ],
+   "answer": 1,
+   "explain": "The algae give the coral its colour.",
+   "passage": "The Great Barrier Reef is the largest coral reef system in the world. Corals look like plants, but they are tiny animals. Tiny algae live inside them and give them food and colour. When the sea gets too warm, corals push out the algae and turn white. This is called bleaching. Corals can recover if the water cools in time."
+  },
+  {
+   "id": "en5-reading-04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What has probably happened?",
+   "options": [
+    "Omar was not picked for a team.",
+    "Omar won a prize.",
+    "Omar lost his ball.",
+    "Omar moved house."
+   ],
+   "answer": 1,
+   "explain": "His name was not on the list, and he went to practise soccer.",
+   "passage": "Omar read the list twice. His name was not there. Around him, children cheered and hugged. He folded his hands behind his back so nobody could see them shaking. \"Congratulations,\" he told Jess, and he almost meant it. That afternoon he took his soccer ball to the park and practised until the street lights came on."
+  },
+  {
+   "id": "en5-reading-05",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does \"he almost meant it\" suggest?",
+   "options": [
+    "He was pleased for Jess but still hurt.",
+    "He was lying to be cruel.",
+    "He did not know Jess.",
+    "He was joking."
+   ],
+   "answer": 1,
+   "explain": "He tried to be kind while feeling disappointed.",
+   "passage": "Omar read the list twice. His name was not there. Around him, children cheered and hugged. He folded his hands behind his back so nobody could see them shaking. \"Congratulations,\" he told Jess, and he almost meant it. That afternoon he took his soccer ball to the park and practised until the street lights came on."
+  },
+  {
+   "id": "en5-reading-06",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does the ending show about Omar?",
+   "options": [
+    "He is determined.",
+    "He has given up.",
+    "He is afraid of the dark.",
+    "He dislikes soccer."
+   ],
+   "answer": 1,
+   "explain": "He practised until dark, so he is not giving up.",
+   "passage": "Omar read the list twice. His name was not there. Around him, children cheered and hugged. He folded his hands behind his back so nobody could see them shaking. \"Congratulations,\" he told Jess, and he almost meant it. That afternoon he took his soccer ball to the park and practised until the street lights came on."
+  },
+  {
+   "id": "en5-reading-07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why did thousands of people leave their jobs?",
+   "options": [
+    "to look for gold",
+    "to build ships",
+    "to escape a flood",
+    "to open schools"
+   ],
+   "answer": 1,
+   "explain": "They left to dig for gold.",
+   "passage": "In 1851, gold was found near Bathurst in New South Wales. Within months, thousands of people left their jobs to dig for it. Ships arrived from Britain, China and America. Towns grew almost overnight. A few diggers became rich, but many found little. Shopkeepers who sold shovels and food often did better than the miners."
+  },
+  {
+   "id": "en5-reading-08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does \"almost overnight\" mean here?",
+   "options": [
+    "very quickly",
+    "only at night",
+    "very slowly",
+    "in one bed"
+   ],
+   "answer": 1,
+   "explain": "Towns grew very quickly.",
+   "passage": "In 1851, gold was found near Bathurst in New South Wales. Within months, thousands of people left their jobs to dig for it. Ships arrived from Britain, China and America. Towns grew almost overnight. A few diggers became rich, but many found little. Shopkeepers who sold shovels and food often did better than the miners."
+  },
+  {
+   "id": "en5-reading-09",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why did shopkeepers often do better than miners?",
+   "options": [
+    "Everyone needed to buy their goods.",
+    "They found more gold.",
+    "They worked at night.",
+    "They owned the ships."
+   ],
+   "answer": 1,
+   "explain": "Every miner needed food and tools, even without finding gold.",
+   "passage": "In 1851, gold was found near Bathurst in New South Wales. Within months, thousands of people left their jobs to dig for it. Ships arrived from Britain, China and America. Towns grew almost overnight. A few diggers became rich, but many found little. Shopkeepers who sold shovels and food often did better than the miners."
+  },
+  {
+   "id": "en5-reading-10",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is this text mainly about?",
+   "options": [
+    "screens and sleep",
+    "how to make games",
+    "why books are old",
+    "scientists at work"
+   ],
+   "answer": 1,
+   "explain": "It discusses how screens affect sleep.",
+   "passage": "Screens before bed: good or bad? Many scientists say bright screens can make it harder to fall asleep. An exciting game also keeps your brain busy. On the other hand, some children find a calm audiobook helps them relax. A simple rule is to put bright screens away an hour before bed."
+  },
+  {
+   "id": "en5-reading-11",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which words show the writer is giving another side?",
+   "options": [
+    "on the other hand",
+    "before bed",
+    "a simple rule",
+    "many scientists"
+   ],
+   "answer": 1,
+   "explain": "On the other hand introduces a different view.",
+   "passage": "Screens before bed: good or bad? Many scientists say bright screens can make it harder to fall asleep. An exciting game also keeps your brain busy. On the other hand, some children find a calm audiobook helps them relax. A simple rule is to put bright screens away an hour before bed."
+  },
+  {
+   "id": "en5-reading-12",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does the writer suggest?",
+   "options": [
+    "Put screens away an hour before bed.",
+    "Never use screens.",
+    "Play games in bed.",
+    "Sleep less."
+   ],
+   "answer": 1,
+   "explain": "That is the simple rule at the end.",
+   "passage": "Screens before bed: good or bad? Many scientists say bright screens can make it harder to fall asleep. An exciting game also keeps your brain busy. On the other hand, some children find a calm audiobook helps them relax. A simple rule is to put bright screens away an hour before bed."
+  },
+  {
+   "id": "en5-reading-n01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "How high is Mount Kosciuszko?",
+   "options": [
+    "2228 metres",
+    "2228 kilometres",
+    "228 metres",
+    "22 metres"
+   ],
+   "answer": 1,
+   "explain": "It is 2228 metres high.",
+   "passage": "Mount Kosciuszko is the highest mountain in mainland Australia, at 2228 metres. It was named by the explorer Paul Strzelecki after a Polish hero. In winter it is covered in snow, and in summer thousands of people walk to the top on a well-made track."
+  },
+  {
+   "id": "en5-reading-n02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Who was the mountain named after?",
+   "options": [
+    "a Polish hero",
+    "Paul Strzelecki",
+    "an Aboriginal elder",
+    "a British king"
+   ],
+   "answer": 1,
+   "explain": "Strzelecki named it after a Polish hero.",
+   "passage": "Mount Kosciuszko is the highest mountain in mainland Australia, at 2228 metres. It was named by the explorer Paul Strzelecki after a Polish hero. In winter it is covered in snow, and in summer thousands of people walk to the top on a well-made track."
+  },
+  {
+   "id": "en5-reading-n03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What do people do there in summer?",
+   "options": [
+    "walk to the top",
+    "ski",
+    "swim",
+    "go fishing"
+   ],
+   "answer": 1,
+   "explain": "In summer thousands walk to the top.",
+   "passage": "Mount Kosciuszko is the highest mountain in mainland Australia, at 2228 metres. It was named by the explorer Paul Strzelecki after a Polish hero. In winter it is covered in snow, and in summer thousands of people walk to the top on a well-made track."
+  },
+  {
+   "id": "en5-reading-n04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What did Isla's group want?",
+   "options": [
+    "a flying fox",
+    "a climbing wall",
+    "a sandpit",
+    "a slide"
+   ],
+   "answer": 1,
+   "explain": "Isla's group wanted a flying fox.",
+   "passage": "Ms Chen asked the class to design a new playground. Isla's group wanted a flying fox. Jaxon's group wanted a climbing wall. In the end, they agreed to combine the ideas: a climbing wall with a flying fox at the top."
+  },
+  {
+   "id": "en5-reading-n05",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "How did the class solve the disagreement?",
+   "options": [
+    "They combined both ideas.",
+    "They had a vote.",
+    "The teacher chose.",
+    "They gave up."
+   ],
+   "answer": 1,
+   "explain": "They combined both ideas into one design.",
+   "passage": "Ms Chen asked the class to design a new playground. Isla's group wanted a flying fox. Jaxon's group wanted a climbing wall. In the end, they agreed to combine the ideas: a climbing wall with a flying fox at the top."
+  },
+  {
+   "id": "en5-reading-n06",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What lesson does the story show?",
+   "options": [
+    "Working together can lead to better ideas.",
+    "You should always get your own way.",
+    "Playgrounds are boring.",
+    "Teachers decide everything."
+   ],
+   "answer": 1,
+   "explain": "The combined design was a compromise.",
+   "passage": "Ms Chen asked the class to design a new playground. Isla's group wanted a flying fox. Jaxon's group wanted a climbing wall. In the end, they agreed to combine the ideas: a climbing wall with a flying fox at the top."
+  },
+  {
+   "id": "en5-reading-m07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why were scientists puzzled?",
+   "options": [
+    "The colony grew while food was scarce.",
+    "Penguins disappeared.",
+    "The ice melted.",
+    "The penguins stopped swimming."
+   ],
+   "answer": 1,
+   "explain": "They did not expect growth when food was scarce.",
+   "passage": "At first, the scientists were puzzled. The penguin colony was growing, even though food was scarce. Then they noticed something strange: some penguins were travelling far further than expected, swimming over 100 kilometres to reach new fishing grounds. The colony had adapted."
+  },
+  {
+   "id": "en5-reading-m08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What explained the mystery?",
+   "options": [
+    "Penguins travelled further to find food.",
+    "Scientists fed the penguins.",
+    "New penguins arrived by boat.",
+    "Food suddenly increased."
+   ],
+   "answer": 1,
+   "explain": "Some swam over 100 km to new fishing grounds.",
+   "passage": "At first, the scientists were puzzled. The penguin colony was growing, even though food was scarce. Then they noticed something strange: some penguins were travelling far further than expected, swimming over 100 kilometres to reach new fishing grounds. The colony had adapted."
+  },
+  {
+   "id": "en5-reading-m09",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does \"adapted\" mean here?",
+   "options": [
+    "changed their behaviour to survive",
+    "moved to a zoo",
+    "stopped eating",
+    "grew bigger"
+   ],
+   "answer": 1,
+   "explain": "The penguins changed how they found food.",
+   "passage": "At first, the scientists were puzzled. The penguin colony was growing, even though food was scarce. Then they noticed something strange: some penguins were travelling far further than expected, swimming over 100 kilometres to reach new fishing grounds. The colony had adapted."
+  },
+  {
+   "id": "en5-reading-m10",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What is the purpose of the letter?",
+   "options": [
+    "to persuade the council to keep the pool open",
+    "to complain about swimming lessons",
+    "to ask for a job",
+    "to thank the council"
+   ],
+   "answer": 1,
+   "explain": "Priya asks them to keep the pool open.",
+   "passage": "Dear Councillors, I am writing to ask you to keep our local pool open. It is the only place in town where children can learn to swim, and every summer it is packed. Closing it would save money now, but it may cost far more later if fewer people learn water safety. Yours faithfully, Priya Nair (Year 5)"
+  },
+  {
+   "id": "en5-reading-m11",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Which argument does Priya use?",
+   "options": [
+    "Closing it could cost more later if fewer people learn water safety.",
+    "The pool is too crowded.",
+    "Swimming is boring.",
+    "The pool needs repainting."
+   ],
+   "answer": 1,
+   "explain": "She argues it may cost more later.",
+   "passage": "Dear Councillors, I am writing to ask you to keep our local pool open. It is the only place in town where children can learn to swim, and every summer it is packed. Closing it would save money now, but it may cost far more later if fewer people learn water safety. Yours faithfully, Priya Nair (Year 5)"
+  },
+  {
+   "id": "en5-reading-m12",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why does she mention it is \"packed\" every summer?",
+   "options": [
+    "to show the pool is popular and used",
+    "to complain it is too busy",
+    "to suggest building a second pool",
+    "to say she cannot get in"
+   ],
+   "answer": 1,
+   "explain": "It shows many people need it.",
+   "passage": "Dear Councillors, I am writing to ask you to keep our local pool open. It is the only place in town where children can learn to swim, and every summer it is packed. Closing it would save money now, but it may cost far more later if fewer people learn water safety. Yours faithfully, Priya Nair (Year 5)"
+  },
+  {
+   "id": "en5-reading-c13",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why did the fox sense danger?",
+   "options": [
+    "The forest had gone silent.",
+    "She saw a hunter.",
+    "It started to rain.",
+    "She smelt smoke."
+   ],
+   "answer": 1,
+   "explain": "The usual birdsong had stopped.",
+   "passage": "The fox paused at the edge of the clearing, one paw raised. Something was wrong. The forest, usually alive with birdsong, had fallen utterly silent. A twig snapped somewhere behind her. She did not wait to discover its cause; in a flash of rust-coloured fur, she was gone."
+  },
+  {
+   "id": "en5-reading-c14",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"she did not wait to discover its cause\" show?",
+   "options": [
+    "She trusted her instincts and fled.",
+    "She was curious.",
+    "She was lazy.",
+    "She did not hear the twig."
+   ],
+   "answer": 1,
+   "explain": "She ran without finding out what snapped the twig.",
+   "passage": "The fox paused at the edge of the clearing, one paw raised. Something was wrong. The forest, usually alive with birdsong, had fallen utterly silent. A twig snapped somewhere behind her. She did not wait to discover its cause; in a flash of rust-coloured fur, she was gone."
+  },
+  {
+   "id": "en5-reading-c15",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What effect does the short sentence \"Something was wrong.\" have?",
+   "options": [
+    "It builds suspense.",
+    "It makes the story funny.",
+    "It describes the weather.",
+    "It slows the reader down to relax."
+   ],
+   "answer": 1,
+   "explain": "Short sentences create tension.",
+   "passage": "The fox paused at the edge of the clearing, one paw raised. Something was wrong. The forest, usually alive with birdsong, had fallen utterly silent. A twig snapped somewhere behind her. She did not wait to discover its cause; in a flash of rust-coloured fur, she was gone."
+  },
+  {
+   "id": "en5-reading-c16",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"rust-coloured\" describe?",
+   "options": [
+    "the colour of the fox's fur",
+    "a metal gate",
+    "autumn leaves",
+    "the sunset"
+   ],
+   "answer": 1,
+   "explain": "It describes her reddish-brown fur.",
+   "passage": "The fox paused at the edge of the clearing, one paw raised. Something was wrong. The forest, usually alive with birdsong, had fallen utterly silent. A twig snapped somewhere behind her. She did not wait to discover its cause; in a flash of rust-coloured fur, she was gone."
+  },
+  {
+   "id": "en5-reading-c17",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What do both texts mention?",
+   "options": [
+    "ways to help animals",
+    "the cost of zoo tickets",
+    "the history of zoos",
+    "how to build enclosures"
+   ],
+   "answer": 1,
+   "explain": "Both discuss how best to protect animals.",
+   "passage": "Text 1: Zoos protect endangered species. Breeding programs have saved animals such as the Tasmanian devil from disease, and zoos teach millions of visitors about conservation.\nText 2: Even the best zoo enclosure is tiny compared to a wild habitat. Some animals, like elephants, may suffer stress in captivity. Money might be better spent protecting habitats in the wild."
+  },
+  {
+   "id": "en5-reading-c18",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which statement would the writer of Text 2 most likely agree with?",
+   "options": [
+    "Protecting wild habitats is more important.",
+    "Every animal should live in a zoo.",
+    "Zoos never cause stress.",
+    "Elephants love small spaces."
+   ],
+   "answer": 1,
+   "explain": "Text 2 says money is better spent on wild habitats.",
+   "passage": "Text 1: Zoos protect endangered species. Breeding programs have saved animals such as the Tasmanian devil from disease, and zoos teach millions of visitors about conservation.\nText 2: Even the best zoo enclosure is tiny compared to a wild habitat. Some animals, like elephants, may suffer stress in captivity. Money might be better spent protecting habitats in the wild."
+  },
+  {
+   "id": "en5-reading-c19",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which detail from Text 1 supports zoos?",
+   "options": [
+    "Breeding programs helped the Tasmanian devil.",
+    "Enclosures are small.",
+    "Elephants may suffer stress.",
+    "Habitats need money."
+   ],
+   "answer": 1,
+   "explain": "This is evidence zoos help endangered animals.",
+   "passage": "Text 1: Zoos protect endangered species. Breeding programs have saved animals such as the Tasmanian devil from disease, and zoos teach millions of visitors about conservation.\nText 2: Even the best zoo enclosure is tiny compared to a wild habitat. Some animals, like elephants, may suffer stress in captivity. Money might be better spent protecting habitats in the wild."
+  },
+  {
+   "id": "en5-reading-c20",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "How do the two texts differ?",
+   "options": [
+    "They take opposite views on zoos.",
+    "They are both against zoos.",
+    "They are both for zoos.",
+    "They are about different animals only."
+   ],
+   "answer": 1,
+   "explain": "Text 1 supports zoos; Text 2 questions them.",
+   "passage": "Text 1: Zoos protect endangered species. Breeding programs have saved animals such as the Tasmanian devil from disease, and zoos teach millions of visitors about conservation.\nText 2: Even the best zoo enclosure is tiny compared to a wild habitat. Some animals, like elephants, may suffer stress in captivity. Money might be better spent protecting habitats in the wild."
+  },
+  {
+   "id": "en5-reading-c21",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why do people still argue about Ned Kelly?",
+   "options": [
+    "People see him in very different ways.",
+    "No one knows his name.",
+    "He is still alive.",
+    "His armour was lost."
+   ],
+   "answer": 1,
+   "explain": "Some see a villain, others a symbol of resistance.",
+   "passage": "In 1880, the bushranger Ned Kelly made his last stand at Glenrowan, wearing homemade armour of iron. Some people see him as a villain who killed police officers. Others see him as a symbol of resistance against unfair treatment of poor Irish settlers. More than a century later, Australians still argue about which description is more accurate."
+  },
+  {
+   "id": "en5-reading-c22",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"symbol of resistance\" mean?",
+   "options": [
+    "someone who stands for fighting back against unfairness",
+    "a type of armour",
+    "a police badge",
+    "a famous painting"
+   ],
+   "answer": 1,
+   "explain": "He represents standing up against unfair treatment.",
+   "passage": "In 1880, the bushranger Ned Kelly made his last stand at Glenrowan, wearing homemade armour of iron. Some people see him as a villain who killed police officers. Others see him as a symbol of resistance against unfair treatment of poor Irish settlers. More than a century later, Australians still argue about which description is more accurate."
+  },
+  {
+   "id": "en5-reading-c23",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is the writer's point of view?",
+   "options": [
+    "The writer presents both views without choosing.",
+    "The writer thinks Kelly was a hero.",
+    "The writer thinks Kelly was a villain.",
+    "The writer is not interested."
+   ],
+   "answer": 1,
+   "explain": "Both opinions are explained neutrally.",
+   "passage": "In 1880, the bushranger Ned Kelly made his last stand at Glenrowan, wearing homemade armour of iron. Some people see him as a villain who killed police officers. Others see him as a symbol of resistance against unfair treatment of poor Irish settlers. More than a century later, Australians still argue about which description is more accurate."
+  }
+ ]
+}

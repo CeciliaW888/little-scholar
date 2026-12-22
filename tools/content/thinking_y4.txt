@@ -1,0 +1,85 @@
+// Year 4 Thinking skills (hand-written). Challenge items are OC-test style.
+
+@arguments normal
+The sign says: "Dogs must be on a lead in the park." Max's dog is running free in the park. Which is true?|Max is breaking the rule.|Max is following the rule.|Dogs are not allowed in the park.|The sign is about cats.|The dog should be on a lead.
+All Year 4 students went on the camp. Priya is in Year 4. Which must be true?|Priya went on the camp.|Priya stayed at school.|Priya is in Year 5.|The camp was cancelled.|Every Year 4 student went.
+"Our class should get a class pet because it teaches responsibility." Which statement best supports this?|Caring for a pet means feeding and cleaning it every day.|Pets are cute.|Some pets are expensive.|Fish can live for years.|Daily care is what teaches responsibility.
+If the shop is open, the lights are on. The lights are off. Which is true?|The shop is closed.|The shop is open.|The lights are broken.|It is night.|If it were open the lights would be on.
+A school only allows hats with a wide brim outside. Leo wears a cap outside. Which is true?|Leo is not following the rule.|Leo is following the rule.|Caps have a wide brim.|Leo has no hat.|A cap does not have a wide brim.
+Which statement is a fact, not an opinion?|Canberra is the capital of Australia.|Canberra is the best city.|Canberra is boring.|Everyone should visit Canberra.|A fact can be checked as true.
+Which statement is an opinion?|Chocolate ice cream is the tastiest.|Ice cream is cold.|Ice cream melts in the sun.|Ice cream contains milk.|"Tastiest" is a personal view.
+Ava: "We should recycle because it reduces rubbish in landfill." What is Ava's reason?|Recycling reduces landfill rubbish.|Recycling bins are yellow.|Landfill is far away.|Ava likes recycling.|Her reason is that recycling reduces rubbish.
+
+@arguments medium
+Jack: "Our school should start at 10 am because students would be less tired." Which statement most weakens Jack's argument?|Starting later means finishing later, so students would get home in the dark.|Some students like mornings.|School starts at 9 am now.|Students eat lunch at 12.|This gives a serious downside.
+Zoe: "The new playground is unsafe because two students fell over this week." Which statement most strengthens Zoe's argument?|Both falls were caused by a loose step on the new equipment.|The playground is colourful.|Students like the slide.|It rained this week.|A loose step shows a real safety problem.
+Every student who scored over 90 got a certificate. Mia got a certificate. Lee scored 95. Which must be true?|Lee got a certificate.|Mia scored over 90.|Mia scored 95.|Lee did not get a certificate.|Scoring over 90 always earns a certificate, so Lee got one. Mia may have earned hers another way.
+A survey of 200 students found 150 want a longer lunch. Which conclusion is best supported?|Most students surveyed want a longer lunch.|All students want a longer lunch.|Teachers want a longer lunch.|Nobody wants a longer lunch.|150 out of 200 is most, but not all.
+Omar: "Carrots help you see in the dark. My grandpa eats carrots and drives at night." What is wrong with Omar's reasoning?|One example does not prove that carrots cause better night vision.|Grandpa does not drive.|Carrots are orange.|Nothing is wrong.|One person's habits do not prove cause and effect.
+"If you practise every day, you will improve." Kai improved. His sister says: "So Kai practised every day." Why is her reasoning weak?|Kai could have improved another way.|Kai did not improve.|Practice never helps.|Kai's sister is younger.|Improving does not prove daily practice.
+A bakery claims: "Our bread is the freshest in town." Which evidence would best support this?|They bake every morning and sell out by noon.|Their shop is painted blue.|They sell cakes too.|They have been open for 20 years.|Baking daily and selling out means the bread is fresh.
+Liam says the town needs a new bridge. Which fact would best support his argument?|The old bridge has cracks and is closed half the year for repairs.|Bridges are expensive.|The river is wide.|Liam likes bridges.|A damaged, often-closed bridge shows a real need.
+
+@arguments challenge
+Ms Kaur: "Students who complete all homework will get a reward. Students who get a reward will go on the special excursion." Sienna completed all her homework. Which must be true?|Sienna will go on the special excursion.|Sienna will not get a reward.|Only Sienna will go.|Sienna did not do her homework.|Homework leads to a reward, and a reward leads to the excursion.
+Tom: "Every time I wear my red shirt, my team wins. So my red shirt makes the team win." Which statement best shows the flaw?|Two things happening together does not mean one causes the other.|Red is a bright colour.|Tom's team trains hard.|Tom should buy more shirts.|This is mixing up correlation with cause.
+Ruby: "Everyone in the choir can sing well. Ben can sing well, so Ben must be in the choir." Mia: "Ben is in the choir, so he must sing well." Who is reasoning correctly?|Mia only|Ruby only|Both|Neither|Choir members sing well, so Mia is right. Others outside the choir may also sing well, so Ruby is wrong.
+A council wants to reduce traffic jams near the school. Which plan would most likely work?|Create a walking bus so students walk to school in groups.|Paint the road a new colour.|Build a taller school fence.|Start school 5 minutes earlier.|Fewer cars on the road reduces jams.
+The principal said: "If it rains, sport will be cancelled. If sport is cancelled, we will watch a movie." The class did not watch a movie. Which must be true?|It did not rain.|It rained.|Sport was cancelled.|The movie was too long.|Rain would have led to a movie. No movie means no rain.
+"Students who eat breakfast do better in tests, so breakfast makes students smarter." Which statement most weakens this claim?|Students who eat breakfast also tend to get more sleep.|Breakfast is the first meal.|Cereal is popular.|Tests are on Fridays.|Sleep could be the real reason, not breakfast.
+Max wants to test whether a new fertiliser helps tomatoes grow. Which plan is the fairest test?|Grow two groups of the same tomatoes in the same conditions, with fertiliser for only one group.|Use fertiliser on all his tomatoes.|Grow one tomato with fertiliser in the sun and one without in the shade.|Ask friends which fertiliser is best.|Only one thing should change between the groups.
+Leah: "We should not have a school uniform because students should express themselves." Which statement would most weaken Leah's argument?|Students can express themselves through their art, writing and hobbies.|Uniforms are blue.|Some uniforms are expensive.|Leah dislikes her uniform.|It shows students can express themselves without choosing clothes.
+
+@analogies normal
+Lens is to camera as screen is to ...|television|picture|remote|channel|A lens is part of a camera; a screen is part of a television.
+Gallery is to paintings as library is to ...|books|librarians|shelves|silence|A gallery shows paintings; a library holds books.
+Fin is to fish as wing is to ...|bird|feather|air|sky|Fish use fins to move; birds use wings.
+Ocean is to salty as river is to ...|fresh|wet|long|deep|Ocean water is salty; river water is fresh.
+Which word does not belong: copper, iron, wood, silver?|wood|copper|iron|silver|Wood is not a metal.
+Which word does not belong: anxious, worried, nervous, relaxed?|relaxed|anxious|worried|nervous|The others describe worry.
+Calf is to cow as cub is to ...|lion|kangaroo|horse|dog|A young cow is a calf; a young lion is a cub.
+Sculptor is to statue as architect is to ...|building|clay|brick|city|A sculptor makes statues; an architect designs buildings.
+
+@analogies medium
+Hungry is to starving as cold is to ...|freezing|cool|warm|wet|Starving is very hungry; freezing is very cold.
+Pencil is to graphite as candle is to ...|wax|flame|light|wick|A pencil is made with graphite; a candle with wax.
+Which word does not belong: delighted, thrilled, overjoyed, gloomy?|gloomy|delighted|thrilled|overjoyed|The others mean very happy.
+Which word does not belong: bicycle, scooter, skateboard, helicopter?|helicopter|bicycle|scooter|skateboard|A helicopter flies; the others travel on the ground.
+Composer is to music as poet is to ...|poems|songs|books|pens|A composer writes music; a poet writes poems.
+Stethoscope is to doctor as easel is to ...|painter|builder|teacher|chef|A doctor uses a stethoscope; a painter uses an easel.
+Herd is to cattle as pod is to ...|whales|cows|wolves|birds|A group of cattle is a herd; a group of whales is a pod.
+Rare is to common as ancient is to ...|modern|old|antique|historic|Rare/common and ancient/modern are opposites.
+
+@analogies challenge
+Prologue is to beginning as epilogue is to ...|end|middle|chapter|title|A prologue comes at the beginning; an epilogue at the end.
+Telescope is to stars as microscope is to ...|cells|mirrors|planets|glass|Telescopes see distant stars; microscopes see tiny cells.
+Which word does not belong: transparent, clear, see-through, opaque?|opaque|transparent|clear|see-through|Opaque means you cannot see through.
+Which word does not belong: tsunami, cyclone, earthquake, rainbow?|rainbow|tsunami|cyclone|earthquake|A rainbow is not a natural disaster.
+Anthem is to country as logo is to ...|company|song|flag|picture|An anthem represents a country; a logo represents a company.
+Kilometre is to distance as kilogram is to ...|mass|length|time|metre|A kilometre measures distance; a kilogram measures mass.
+Fragile is to break as flammable is to ...|burn|melt|bend|freeze|Fragile things break easily; flammable things burn easily.
+Herbivore is to plants as carnivore is to ...|meat|teeth|animals|hunting|Herbivores eat plants; carnivores eat meat.
+
+@logic normal
+Four friends are in a line. Ava is in front of Ben. Ben is in front of Cara. Dan is behind Cara. Who is last?|Dan|Ava|Ben|Cara|The order is Ava, Ben, Cara, Dan.
+I am a 2-digit number. My digits add to 9. My tens digit is twice my ones digit. What am I?|63|36|54|72|6 + 3 = 9 and 6 is twice 3.
+
+@logic medium
+Sam, Lily and Noah each play one instrument: piano, drums or violin. The drummer is Sam's cousin. Lily does not play piano. Noah is an only child and has no cousins. Who plays the drums?|Lily|Sam|Noah|You cannot tell|Sam is not his own cousin and Noah has no cousins, so Lily plays drums.
+No reptiles have feathers. All snakes are reptiles. Which must be true?|No snakes have feathers.|Some snakes have feathers.|All reptiles are snakes.|Some feathers are snakes.|Snakes are reptiles, and no reptile has feathers.
+
+@logic challenge
+Some of the students in the art club also play netball. Everyone in the art club likes painting. Which must be true?|Some netball players like painting.|All netball players like painting.|No netball players like painting.|All painters play netball.|The art club members who play netball like painting.
+In a race, Ava finished ahead of Ben but behind Cara. Dan finished ahead of Cara. Eli finished last. Who came second?|Cara|Ava|Dan|Ben|Order: Dan, Cara, Ava, Ben, Eli.
+
+@problems normal
+A pack of 6 juice boxes costs $4. How much do 18 juice boxes cost?|$12|$8|$18|$24|18 is 3 packs: 3 × $4 = $12.
+A garden is 8 m long and 5 m wide. How much fencing is needed to go all the way around?|26 m|40 m|13 m|21 m|8 + 5 + 8 + 5 = 26 m.
+
+@problems medium
+Lily saves $5 each week. She has $20 now. How many more weeks until she has $55?|7|11|6|8|She needs $35 more. $35 ÷ $5 = 7 weeks.
+A clock gains 2 minutes every hour. It is set correctly at 8 am. What time will it show at 2 pm?|2:12 pm|2:02 pm|2:06 pm|1:48 pm|6 hours × 2 minutes = 12 minutes fast.
+
+@problems challenge
+In a group of 25 children, 15 like apples, 12 like bananas and 4 like neither. How many like both?|6|2|4|8|21 like at least one. 15 + 12 = 27, so 27 - 21 = 6 are counted twice.
+A shop sells pens at 3 for $2. Mia has $10. What is the greatest number of pens she can buy?|15|12|10|20|$10 buys 5 groups of 3: 15 pens.

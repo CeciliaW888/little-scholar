@@ -1,0 +1,2611 @@
+{
+ "year": 6,
+ "units": [
+  {
+   "id": "sounds",
+   "name": "Sounds"
+  },
+  {
+   "id": "spelling",
+   "name": "Spelling"
+  },
+  {
+   "id": "words",
+   "name": "Words"
+  },
+  {
+   "id": "grammar",
+   "name": "Grammar"
+  },
+  {
+   "id": "reading",
+   "name": "Reading"
+  }
+ ],
+ "questions": [
+  {
+   "id": "en6-sounds-01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has a silent \"c\"?",
+   "options": [
+    "muscle",
+    "music",
+    "circus",
+    "cactus"
+   ],
+   "answer": 1,
+   "explain": "We say \"mus-sel\". The c is silent."
+  },
+  {
+   "id": "en6-sounds-02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "How many syllables are in \"responsibility\"?",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "Re-spon-si-bil-i-ty has 6 syllables."
+  },
+  {
+   "id": "en6-sounds-03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word sounds the same as \"compliment\"?",
+   "options": [
+    "complement",
+    "complaint",
+    "complete",
+    "comply"
+   ],
+   "answer": 1,
+   "explain": "A complement completes something."
+  },
+  {
+   "id": "en6-sounds-04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which word has a silent \"l\"?",
+   "options": [
+    "salmon",
+    "silver",
+    "felt",
+    "melon"
+   ],
+   "answer": 1,
+   "explain": "We say \"sam-un\". The l is silent."
+  },
+  {
+   "id": "en6-sounds-05",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "In which word does \"qu\" sound like k?",
+   "options": [
+    "mosquito",
+    "queen",
+    "quick",
+    "liquid"
+   ],
+   "answer": 1,
+   "explain": "Mosquito sounds like \"mos-kee-to\"."
+  },
+  {
+   "id": "en6-sounds-06",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word sounds the same as \"council\"?",
+   "options": [
+    "counsel",
+    "cancel",
+    "consul",
+    "counter"
+   ],
+   "answer": 1,
+   "explain": "To counsel is to give advice."
+  },
+  {
+   "id": "en6-sounds-07",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word rhymes with \"quay\" (a place for boats)?",
+   "options": [
+    "tree",
+    "day",
+    "buy",
+    "grey"
+   ],
+   "answer": 1,
+   "explain": "Quay sounds like \"key\"."
+  },
+  {
+   "id": "en6-sounds-08",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "Which word has the stress on the second syllable?",
+   "options": [
+    "develop",
+    "energy",
+    "company",
+    "furniture"
+   ],
+   "answer": 1,
+   "explain": "We say de-VEL-op."
+  },
+  {
+   "id": "en6-sounds-09",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "In \"I will record a song\", how do you say \"record\"?",
+   "options": [
+    "re-CORD",
+    "REC-ord",
+    "reek-ERD",
+    "RE-cared"
+   ],
+   "answer": 1,
+   "explain": "The verb is re-CORD. The noun is REC-ord."
+  },
+  {
+   "id": "en6-sounds-10",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "In which word does \"x\" sound like z?",
+   "options": [
+    "xylophone",
+    "box",
+    "exit",
+    "mixture"
+   ],
+   "answer": 1,
+   "explain": "Xylophone starts with a z sound."
+  },
+  {
+   "id": "en6-sounds-11",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word has a silent \"m\"?",
+   "options": [
+    "mnemonic",
+    "memory",
+    "summit",
+    "column"
+   ],
+   "answer": 1,
+   "explain": "We say \"ne-mon-ic\". The first m is silent."
+  },
+  {
+   "id": "en6-sounds-12",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "Which word sounds the same as \"draught\" (a flow of cool air)?",
+   "options": [
+    "draft",
+    "drought",
+    "drawn",
+    "daughter"
+   ],
+   "answer": 1,
+   "explain": "Draught is said \"draft\"."
+  },
+  {
+   "id": "en6-sounds-n01",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"super\" mean in \"supervise\"?",
+   "options": [
+    "over or above",
+    "under",
+    "beside",
+    "without"
+   ],
+   "answer": 1,
+   "explain": "A supervisor watches over others."
+  },
+  {
+   "id": "en6-sounds-n02",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"ex\" mean in \"exit\" and \"export\"?",
+   "options": [
+    "out",
+    "in",
+    "again",
+    "with"
+   ],
+   "answer": 1,
+   "explain": "Ex- means out."
+  },
+  {
+   "id": "en6-sounds-n03",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"co\" mean in \"cooperate\"?",
+   "options": [
+    "together",
+    "against",
+    "before",
+    "alone"
+   ],
+   "answer": 1,
+   "explain": "Co- means with or together."
+  },
+  {
+   "id": "en6-sounds-n04",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"over\" mean in \"overflow\"?",
+   "options": [
+    "too much",
+    "under",
+    "again",
+    "around"
+   ],
+   "answer": 1,
+   "explain": "To overflow is to flow too much."
+  },
+  {
+   "id": "en6-sounds-n05",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"non\" mean in \"nonsense\"?",
+   "options": [
+    "not",
+    "very",
+    "half",
+    "again"
+   ],
+   "answer": 1,
+   "explain": "Nonsense means not making sense."
+  },
+  {
+   "id": "en6-sounds-n06",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"uni\" mean in \"unicycle\"?",
+   "options": [
+    "one",
+    "two",
+    "three",
+    "wheel"
+   ],
+   "answer": 1,
+   "explain": "A unicycle has one wheel."
+  },
+  {
+   "id": "en6-sounds-n07",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "Which suffix makes \"able\" into a noun?",
+   "options": [
+    "-ity",
+    "-ly",
+    "-er",
+    "-ful"
+   ],
+   "answer": 1,
+   "explain": "Ability is a noun."
+  },
+  {
+   "id": "en6-sounds-n08",
+   "unit": "sounds",
+   "difficulty": 1,
+   "stem": "What does \"-ward\" mean in \"homeward\"?",
+   "options": [
+    "in the direction of",
+    "away from",
+    "full of",
+    "without"
+   ],
+   "answer": 1,
+   "explain": "Homeward means towards home."
+  },
+  {
+   "id": "en6-sounds-m09",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"fract\" mean in \"fracture\" and \"fraction\"?",
+   "options": [
+    "break",
+    "join",
+    "count",
+    "bend"
+   ],
+   "answer": 1,
+   "explain": "Fract means break."
+  },
+  {
+   "id": "en6-sounds-m10",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"jud\" mean in \"judge\" and \"judicial\"?",
+   "options": [
+    "law or judgement",
+    "food",
+    "joy",
+    "young"
+   ],
+   "answer": 1,
+   "explain": "Jud relates to law and judging."
+  },
+  {
+   "id": "en6-sounds-m11",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"voc\" mean in \"vocal\" and \"vocabulary\"?",
+   "options": [
+    "voice or call",
+    "view",
+    "vote",
+    "travel"
+   ],
+   "answer": 1,
+   "explain": "Voc means voice."
+  },
+  {
+   "id": "en6-sounds-m12",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"path\" mean in \"sympathy\" and \"empathy\"?",
+   "options": [
+    "feeling",
+    "road",
+    "danger",
+    "thought"
+   ],
+   "answer": 1,
+   "explain": "Path means feeling."
+  },
+  {
+   "id": "en6-sounds-m13",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"sequ\" mean in \"sequence\" and \"consequence\"?",
+   "options": [
+    "follow",
+    "separate",
+    "equal",
+    "secret"
+   ],
+   "answer": 1,
+   "explain": "Sequ means follow."
+  },
+  {
+   "id": "en6-sounds-m14",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"cent\" mean in \"century\" and \"percent\"?",
+   "options": [
+    "hundred",
+    "thousand",
+    "ten",
+    "middle"
+   ],
+   "answer": 1,
+   "explain": "Cent means one hundred."
+  },
+  {
+   "id": "en6-sounds-m15",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"loc\" mean in \"location\" and \"local\"?",
+   "options": [
+    "place",
+    "lock",
+    "lot",
+    "light"
+   ],
+   "answer": 1,
+   "explain": "Loc means place."
+  },
+  {
+   "id": "en6-sounds-m16",
+   "unit": "sounds",
+   "difficulty": 2,
+   "stem": "What does \"pop\" mean in \"population\" and \"popular\"?",
+   "options": [
+    "people",
+    "noise",
+    "bubble",
+    "parent"
+   ],
+   "answer": 1,
+   "explain": "Pop comes from the Latin word for people."
+  },
+  {
+   "id": "en6-sounds-c17",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"chron\" mean in \"synchronise\" and \"chronic\"?",
+   "options": [
+    "time",
+    "colour",
+    "order",
+    "chain"
+   ],
+   "answer": 1,
+   "explain": "Chron means time."
+  },
+  {
+   "id": "en6-sounds-c18",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"anthrop\" mean in \"anthropology\"?",
+   "options": [
+    "human",
+    "animal",
+    "ancient",
+    "plant"
+   ],
+   "answer": 1,
+   "explain": "Anthropology is the study of humans."
+  },
+  {
+   "id": "en6-sounds-c19",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"philo\" or \"phil\" mean in \"philosophy\"?",
+   "options": [
+    "love",
+    "wise",
+    "word",
+    "friendly"
+   ],
+   "answer": 1,
+   "explain": "Philosophy means love of wisdom."
+  },
+  {
+   "id": "en6-sounds-c20",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"ver\" mean in \"verify\" and \"verdict\"?",
+   "options": [
+    "truth",
+    "turn",
+    "green",
+    "word"
+   ],
+   "answer": 1,
+   "explain": "Verify means check the truth."
+  },
+  {
+   "id": "en6-sounds-c21",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"dem\" mean in \"democracy\" and \"epidemic\"?",
+   "options": [
+    "people",
+    "power",
+    "disease",
+    "government"
+   ],
+   "answer": 1,
+   "explain": "Dem means people."
+  },
+  {
+   "id": "en6-sounds-c22",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"pseudo\" mean in \"pseudonym\"?",
+   "options": [
+    "false",
+    "real",
+    "secret",
+    "famous"
+   ],
+   "answer": 1,
+   "explain": "A pseudonym is a false name."
+  },
+  {
+   "id": "en6-sounds-c23",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"ben\" mean in \"benefactor\"?",
+   "options": [
+    "good",
+    "money",
+    "giver",
+    "friend"
+   ],
+   "answer": 1,
+   "explain": "A benefactor does good by giving help."
+  },
+  {
+   "id": "en6-sounds-c24",
+   "unit": "sounds",
+   "difficulty": 3,
+   "stem": "What does \"luc\" or \"lum\" mean in \"lucid\" and \"luminous\"?",
+   "options": [
+    "light",
+    "lucky",
+    "wet",
+    "heavy"
+   ],
+   "answer": 1,
+   "explain": "Luc/lum means light."
+  },
+  {
+   "id": "en6-spelling-01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "conscious",
+    "concious",
+    "consious",
+    "conshous"
+   ],
+   "answer": 1,
+   "explain": "conscious: The patient was conscious."
+  },
+  {
+   "id": "en6-spelling-02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "committee",
+    "commitee",
+    "comittee",
+    "committe"
+   ],
+   "answer": 1,
+   "explain": "committee: The committee met today."
+  },
+  {
+   "id": "en6-spelling-03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "millennium",
+    "millenium",
+    "milennium",
+    "milenium"
+   ],
+   "answer": 1,
+   "explain": "millennium: A millennium is 1000 years."
+  },
+  {
+   "id": "en6-spelling-04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "mischievous",
+    "mischievious",
+    "mischevous",
+    "mischeivous"
+   ],
+   "answer": 1,
+   "explain": "mischievous: The puppy was mischievous."
+  },
+  {
+   "id": "en6-spelling-05",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "pronunciation",
+    "pronounciation",
+    "pronunceation",
+    "pronounsiation"
+   ],
+   "answer": 1,
+   "explain": "pronunciation: Check the pronunciation."
+  },
+  {
+   "id": "en6-spelling-06",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "occasionally",
+    "occasionaly",
+    "ocassionally",
+    "occassionally"
+   ],
+   "answer": 1,
+   "explain": "occasionally: We occasionally eat out."
+  },
+  {
+   "id": "en6-spelling-07",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "guarantee",
+    "garantee",
+    "guarentee",
+    "gaurantee"
+   ],
+   "answer": 1,
+   "explain": "guarantee: I guarantee it works."
+  },
+  {
+   "id": "en6-spelling-08",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "exaggerate",
+    "exagerate",
+    "exaggarate",
+    "exadgerate"
+   ],
+   "answer": 1,
+   "explain": "exaggerate: Don't exaggerate!"
+  },
+  {
+   "id": "en6-spelling-09",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "persuade",
+    "pursuade",
+    "perswade",
+    "persaude"
+   ],
+   "answer": 1,
+   "explain": "persuade: Try to persuade them."
+  },
+  {
+   "id": "en6-spelling-10",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "sufficient",
+    "suficient",
+    "sufficiant",
+    "suffecient"
+   ],
+   "answer": 1,
+   "explain": "sufficient: We have sufficient time."
+  },
+  {
+   "id": "en6-spelling-11",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "questionnaire",
+    "questionaire",
+    "questionnair",
+    "questionare"
+   ],
+   "answer": 1,
+   "explain": "questionnaire: Fill in the questionnaire."
+  },
+  {
+   "id": "en6-spelling-12",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "lieutenant",
+    "leutenant",
+    "lieutenent",
+    "liuetenant"
+   ],
+   "answer": 1,
+   "explain": "lieutenant: The lieutenant gave an order."
+  },
+  {
+   "id": "en6-spelling-n01",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "correspond",
+    "corespond",
+    "corrispond",
+    "correspund"
+   ],
+   "answer": 1,
+   "explain": "Correspond has double r."
+  },
+  {
+   "id": "en6-spelling-n02",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "government",
+    "goverment",
+    "govermint",
+    "guvernment"
+   ],
+   "answer": 1,
+   "explain": "Govern + ment."
+  },
+  {
+   "id": "en6-spelling-n03",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "dictionary",
+    "dictionery",
+    "dictionry",
+    "dicshonary"
+   ],
+   "answer": 1,
+   "explain": "Dic-tion-ar-y."
+  },
+  {
+   "id": "en6-spelling-n04",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "category",
+    "catagory",
+    "categorey",
+    "catigory"
+   ],
+   "answer": 1,
+   "explain": "Cat-e-gor-y."
+  },
+  {
+   "id": "en6-spelling-n05",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "frequently",
+    "frequintly",
+    "freqently",
+    "frequentley"
+   ],
+   "answer": 1,
+   "explain": "Frequent + ly."
+  },
+  {
+   "id": "en6-spelling-n06",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "communicate",
+    "comunicate",
+    "communicait",
+    "commuicate"
+   ],
+   "answer": 1,
+   "explain": "Communicate has double m."
+  },
+  {
+   "id": "en6-spelling-n07",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "stomach",
+    "stomache",
+    "stumach",
+    "stommach"
+   ],
+   "answer": 1,
+   "explain": "Stomach ends in -ach."
+  },
+  {
+   "id": "en6-spelling-n08",
+   "unit": "spelling",
+   "difficulty": 1,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "marriage",
+    "marrige",
+    "marraige",
+    "mariage"
+   ],
+   "answer": 1,
+   "explain": "Marry changes y to i: marriage."
+  },
+  {
+   "id": "en6-spelling-m09",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "hindrance",
+    "hinderance",
+    "hindrence",
+    "hindrace"
+   ],
+   "answer": 1,
+   "explain": "Hinder drops its e: hindrance."
+  },
+  {
+   "id": "en6-spelling-m10",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which spelling names the flash of light in a storm?",
+   "options": [
+    "lightning",
+    "lightening",
+    "lighting",
+    "litening"
+   ],
+   "answer": 1,
+   "explain": "Lightning is the flash. Lightening means making lighter."
+  },
+  {
+   "id": "en6-spelling-m11",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "rhyme",
+    "ryhme",
+    "rime",
+    "rhime"
+   ],
+   "answer": 1,
+   "explain": "Rhyme starts with rh."
+  },
+  {
+   "id": "en6-spelling-m12",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "nuisance",
+    "nusance",
+    "nuisence",
+    "newsance"
+   ],
+   "answer": 1,
+   "explain": "Nuisance has ui in the middle."
+  },
+  {
+   "id": "en6-spelling-m13",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "vehicle",
+    "vehical",
+    "vehicel",
+    "veicle"
+   ],
+   "answer": 1,
+   "explain": "Vehicle has a silent h."
+  },
+  {
+   "id": "en6-spelling-m14",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "signature",
+    "signiture",
+    "sigature",
+    "signachure"
+   ],
+   "answer": 1,
+   "explain": "Sign + ature."
+  },
+  {
+   "id": "en6-spelling-m15",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "cemetery",
+    "cemetary",
+    "cematery",
+    "cemetry"
+   ],
+   "answer": 1,
+   "explain": "All three vowels are e."
+  },
+  {
+   "id": "en6-spelling-m16",
+   "unit": "spelling",
+   "difficulty": 2,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "yacht",
+    "yaht",
+    "yatch",
+    "yot"
+   ],
+   "answer": 1,
+   "explain": "Yacht has a silent ch."
+  },
+  {
+   "id": "en6-spelling-c17",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "conscientious",
+    "consciencious",
+    "conscientous",
+    "concientious"
+   ],
+   "answer": 1,
+   "explain": "Con-sci-en-tious."
+  },
+  {
+   "id": "en6-spelling-c18",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "unnecessary",
+    "unneccessary",
+    "unecessary",
+    "unnecesary"
+   ],
+   "answer": 1,
+   "explain": "Un + necessary."
+  },
+  {
+   "id": "en6-spelling-c19",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "bureaucracy",
+    "beaurocracy",
+    "bureacracy",
+    "buraucracy"
+   ],
+   "answer": 1,
+   "explain": "Bureau + cracy."
+  },
+  {
+   "id": "en6-spelling-c20",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "entrepreneur",
+    "entrepeneur",
+    "enterpreneur",
+    "entrepreneure"
+   ],
+   "answer": 1,
+   "explain": "En-tre-pre-neur."
+  },
+  {
+   "id": "en6-spelling-c21",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "idiosyncrasy",
+    "idiosyncracy",
+    "idiosincrasy",
+    "ideosyncrasy"
+   ],
+   "answer": 1,
+   "explain": "It ends in -asy, not -acy."
+  },
+  {
+   "id": "en6-spelling-c22",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "supersede",
+    "supercede",
+    "superseed",
+    "superceed"
+   ],
+   "answer": 1,
+   "explain": "Supersede is the only common word ending in -sede."
+  },
+  {
+   "id": "en6-spelling-c23",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which word is spelled correctly?",
+   "options": [
+    "threshold",
+    "threshhold",
+    "thresold",
+    "threschold"
+   ],
+   "answer": 1,
+   "explain": "Only one h in the middle: thresh + old."
+  },
+  {
+   "id": "en6-spelling-c24",
+   "unit": "spelling",
+   "difficulty": 3,
+   "stem": "Which sentence has a spelling mistake?",
+   "options": [
+    "The results were truely amazing.",
+    "The results were truly amazing.",
+    "The view was breathtaking.",
+    "It was a memorable trip."
+   ],
+   "answer": 1,
+   "explain": "True drops the e: truly."
+  },
+  {
+   "id": "en6-words-01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What does \"ambiguous\" mean?",
+   "options": [
+    "having more than one meaning",
+    "very clear",
+    "large",
+    "unfriendly"
+   ],
+   "answer": 1,
+   "explain": "Something ambiguous can be understood in different ways."
+  },
+  {
+   "id": "en6-words-02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"optimistic\"?",
+   "options": [
+    "pessimistic",
+    "hopeful",
+    "realistic",
+    "energetic"
+   ],
+   "answer": 1,
+   "explain": "A pessimistic person expects the worst."
+  },
+  {
+   "id": "en6-words-03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "\"Bene\" means good. What does \"beneficial\" mean?",
+   "options": [
+    "helpful",
+    "harmful",
+    "expensive",
+    "boring"
+   ],
+   "answer": 1,
+   "explain": "Something beneficial does good."
+  },
+  {
+   "id": "en6-words-04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word fits?\nPlease ___ my apology.",
+   "options": [
+    "accept",
+    "except",
+    "expect",
+    "exempt"
+   ],
+   "answer": 1,
+   "explain": "Accept means take. Except means not including."
+  },
+  {
+   "id": "en6-words-05",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word fits?\nThe desert was hot and dry, but we ate ___ after dinner.",
+   "options": [
+    "dessert",
+    "desert",
+    "deserts",
+    "deserted"
+   ],
+   "answer": 1,
+   "explain": "Dessert is the sweet course."
+  },
+  {
+   "id": "en6-words-06",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"chronological order\" mean?",
+   "options": [
+    "in order of time",
+    "in order of size",
+    "from A to Z",
+    "by importance"
+   ],
+   "answer": 1,
+   "explain": "\"Chron\" means time."
+  },
+  {
+   "id": "en6-words-07",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which sentence uses hyperbole (big exaggeration)?",
+   "options": [
+    "I've told you a million times!",
+    "I told you twice.",
+    "I will tell you later.",
+    "Tell me once more."
+   ],
+   "answer": 1,
+   "explain": "Nobody really says it a million times."
+  },
+  {
+   "id": "en6-words-08",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word is the most formal?",
+   "options": [
+    "request",
+    "ask for",
+    "beg",
+    "bug"
+   ],
+   "answer": 1,
+   "explain": "Request suits formal writing."
+  },
+  {
+   "id": "en6-words-09",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"reading between the lines\" mean?",
+   "options": [
+    "working out what is not said",
+    "reading quickly",
+    "reading small print",
+    "skipping pages"
+   ],
+   "answer": 1,
+   "explain": "You find the hidden meaning."
+  },
+  {
+   "id": "en6-words-10",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word is an antonym of \"scarce\"?",
+   "options": [
+    "plentiful",
+    "rare",
+    "frightened",
+    "hidden"
+   ],
+   "answer": 1,
+   "explain": "Scarce means hard to find. Plentiful means there is lots."
+  },
+  {
+   "id": "en6-words-11",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word describes \"Crash! Bang! Hiss!\"?",
+   "options": [
+    "onomatopoeia",
+    "metaphor",
+    "simile",
+    "rhyme"
+   ],
+   "answer": 1,
+   "explain": "These words sound like what they mean."
+  },
+  {
+   "id": "en6-words-12",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "Which word means \"to make less severe\"?",
+   "options": [
+    "alleviate",
+    "aggravate",
+    "accumulate",
+    "anticipate"
+   ],
+   "answer": 1,
+   "explain": "Medicine can alleviate pain."
+  },
+  {
+   "id": "en6-words-n01",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"reluctant\"?",
+   "options": [
+    "willing",
+    "hesitant",
+    "unsure",
+    "slow"
+   ],
+   "answer": 1,
+   "explain": "Reluctant means unwilling."
+  },
+  {
+   "id": "en6-words-n02",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"rigid\"?",
+   "options": [
+    "flexible",
+    "stiff",
+    "hard",
+    "firm"
+   ],
+   "answer": 1,
+   "explain": "Rigid things do not bend; flexible things do."
+  },
+  {
+   "id": "en6-words-n03",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"abandon\"?",
+   "options": [
+    "desert",
+    "keep",
+    "protect",
+    "rescue"
+   ],
+   "answer": 1,
+   "explain": "To abandon is to leave behind."
+  },
+  {
+   "id": "en6-words-n04",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"frequent\"?",
+   "options": [
+    "regular",
+    "rare",
+    "single",
+    "late"
+   ],
+   "answer": 1,
+   "explain": "Frequent means happening often."
+  },
+  {
+   "id": "en6-words-n05",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"transparent\"?",
+   "options": [
+    "opaque",
+    "clear",
+    "glassy",
+    "thin"
+   ],
+   "answer": 1,
+   "explain": "You cannot see through something opaque."
+  },
+  {
+   "id": "en6-words-n06",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"comprehend\"?",
+   "options": [
+    "understand",
+    "forget",
+    "confuse",
+    "explain"
+   ],
+   "answer": 1,
+   "explain": "To comprehend is to understand."
+  },
+  {
+   "id": "en6-words-n07",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "What is the opposite of \"praise\"?",
+   "options": [
+    "criticise",
+    "compliment",
+    "admire",
+    "thank"
+   ],
+   "answer": 1,
+   "explain": "To criticise is to point out faults."
+  },
+  {
+   "id": "en6-words-n08",
+   "unit": "words",
+   "difficulty": 1,
+   "stem": "Which word means the same as \"evident\"?",
+   "options": [
+    "obvious",
+    "hidden",
+    "doubtful",
+    "recent"
+   ],
+   "answer": 1,
+   "explain": "Evident means clear to see."
+  },
+  {
+   "id": "en6-words-m09",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"advocate\" mean as a verb?",
+   "options": [
+    "publicly support",
+    "argue against",
+    "ignore",
+    "replace"
+   ],
+   "answer": 1,
+   "explain": "To advocate for a cause is to support it."
+  },
+  {
+   "id": "en6-words-m10",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"hypothesis\" mean?",
+   "options": [
+    "an idea to be tested",
+    "a proven fact",
+    "a type of experiment",
+    "a result"
+   ],
+   "answer": 1,
+   "explain": "Scientists test hypotheses."
+  },
+  {
+   "id": "en6-words-m11",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"redundant\" mean?",
+   "options": [
+    "no longer needed",
+    "very important",
+    "brand new",
+    "repeated loudly"
+   ],
+   "answer": 1,
+   "explain": "A redundant part is not needed."
+  },
+  {
+   "id": "en6-words-m12",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"plausible\" mean?",
+   "options": [
+    "believable",
+    "impossible",
+    "silly",
+    "boring"
+   ],
+   "answer": 1,
+   "explain": "A plausible excuse could be true."
+  },
+  {
+   "id": "en6-words-m13",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"consensus\" mean?",
+   "options": [
+    "general agreement",
+    "a count of people",
+    "an argument",
+    "a vote against"
+   ],
+   "answer": 1,
+   "explain": "Reaching consensus means most agree."
+  },
+  {
+   "id": "en6-words-m14",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"a wolf in sheep's clothing\" mean?",
+   "options": [
+    "someone dangerous who seems harmless",
+    "a costume party",
+    "a farmer",
+    "a brave person"
+   ],
+   "answer": 1,
+   "explain": "It describes a hidden threat."
+  },
+  {
+   "id": "en6-words-m15",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"burn the midnight oil\" mean?",
+   "options": [
+    "work late into the night",
+    "waste energy",
+    "start a fire",
+    "wake up early"
+   ],
+   "answer": 1,
+   "explain": "It means staying up late working."
+  },
+  {
+   "id": "en6-words-m16",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "Which word is closest in meaning to \"mundane\"?",
+   "options": [
+    "ordinary and dull",
+    "exciting",
+    "worldwide",
+    "magical"
+   ],
+   "answer": 1,
+   "explain": "Mundane tasks are everyday chores."
+  },
+  {
+   "id": "en6-words-m17",
+   "unit": "words",
+   "difficulty": 2,
+   "stem": "What does \"impartial\" mean?",
+   "options": [
+    "fair and not taking sides",
+    "incomplete",
+    "biased",
+    "partly done"
+   ],
+   "answer": 1,
+   "explain": "A judge must be impartial."
+  },
+  {
+   "id": "en6-words-c18",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"ephemeral\" mean?",
+   "options": [
+    "lasting a very short time",
+    "lasting forever",
+    "very large",
+    "invisible"
+   ],
+   "answer": 1,
+   "explain": "Mayflies are ephemeral: they live only a day."
+  },
+  {
+   "id": "en6-words-c19",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"ubiquitous\" mean?",
+   "options": [
+    "found everywhere",
+    "very rare",
+    "unknown",
+    "ancient"
+   ],
+   "answer": 1,
+   "explain": "Smartphones are ubiquitous."
+  },
+  {
+   "id": "en6-words-c20",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"magnanimous\" mean?",
+   "options": [
+    "generous and forgiving",
+    "large and heavy",
+    "angry",
+    "proud and boastful"
+   ],
+   "answer": 1,
+   "explain": "A magnanimous winner is gracious to the loser."
+  },
+  {
+   "id": "en6-words-c21",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"pragmatic\" mean?",
+   "options": [
+    "practical and realistic",
+    "dreamy",
+    "dramatic",
+    "stubborn"
+   ],
+   "answer": 1,
+   "explain": "A pragmatic solution works in real life."
+  },
+  {
+   "id": "en6-words-c22",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"to throw caution to the wind\" mean?",
+   "options": [
+    "to take a big risk",
+    "to be very careful",
+    "to fly a kite",
+    "to complain"
+   ],
+   "answer": 1,
+   "explain": "It means acting boldly without worrying."
+  },
+  {
+   "id": "en6-words-c23",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "\"Verbose\" is to \"concise\" as \"frugal\" is to ...",
+   "options": [
+    "extravagant",
+    "thrifty",
+    "careful",
+    "poor"
+   ],
+   "answer": 1,
+   "explain": "Verbose and concise are opposites; so are frugal and extravagant."
+  },
+  {
+   "id": "en6-words-c24",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"candour\" mean?",
+   "options": [
+    "honesty and frankness",
+    "sweetness",
+    "anger",
+    "politeness"
+   ],
+   "answer": 1,
+   "explain": "She spoke with candour about her mistakes."
+  },
+  {
+   "id": "en6-words-c25",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"superfluous\" mean?",
+   "options": [
+    "more than is needed",
+    "very strong",
+    "essential",
+    "super fast"
+   ],
+   "answer": 1,
+   "explain": "Superfluous words can be cut."
+  },
+  {
+   "id": "en6-words-c26",
+   "unit": "words",
+   "difficulty": 3,
+   "stem": "What does \"obsolete\" mean?",
+   "options": [
+    "out of date and no longer used",
+    "newly invented",
+    "very valuable",
+    "hidden"
+   ],
+   "answer": 1,
+   "explain": "Fax machines are almost obsolete."
+  },
+  {
+   "id": "en6-grammar-01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence uses a semicolon correctly?",
+   "options": [
+    "It was late; we went home.",
+    "It was; late we went home.",
+    "It was late we; went home.",
+    "It; was late we went home."
+   ],
+   "answer": 1,
+   "explain": "A semicolon can join two related complete sentences."
+  },
+  {
+   "id": "en6-grammar-02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the correct word.\nTo ___ did you give the book?",
+   "options": [
+    "whom",
+    "who",
+    "whose",
+    "who's"
+   ],
+   "answer": 1,
+   "explain": "Use whom after a preposition such as to."
+  },
+  {
+   "id": "en6-grammar-03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence is in the active voice?",
+   "options": [
+    "The chef cooked the meal.",
+    "The meal was cooked by the chef.",
+    "The meal was cooked.",
+    "The meal is being cooked."
+   ],
+   "answer": 1,
+   "explain": "In the active voice, the subject does the action."
+  },
+  {
+   "id": "en6-grammar-04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence has a dangling mistake?",
+   "options": [
+    "Running for the bus, my hat fell off.",
+    "As I ran for the bus, my hat fell off.",
+    "My hat fell off as I ran.",
+    "I ran, and my hat fell off."
+   ],
+   "answer": 1,
+   "explain": "It sounds as if the hat was running."
+  },
+  {
+   "id": "en6-grammar-05",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Each of the boys has a bike.",
+    "Each of the boys have a bike.",
+    "Each of the boys are riding.",
+    "Each of the boys were late."
+   ],
+   "answer": 1,
+   "explain": "Each means one at a time, so we use has."
+  },
+  {
+   "id": "en6-grammar-06",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence uses dashes correctly?",
+   "options": [
+    "The winner - a Year 6 girl - smiled.",
+    "The - winner a Year 6 girl - smiled.",
+    "The winner a - Year 6 girl smiled -.",
+    "- The winner a Year 6 girl smiled."
+   ],
+   "answer": 1,
+   "explain": "A pair of dashes holds extra information."
+  },
+  {
+   "id": "en6-grammar-07",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is reported (indirect) speech?",
+   "options": [
+    "Ali said that he was tired.",
+    "\"I am tired,\" said Ali.",
+    "Ali said, \"I am tired.\"",
+    "\"Tired!\" said Ali."
+   ],
+   "answer": 1,
+   "explain": "Reported speech has no speech marks."
+  },
+  {
+   "id": "en6-grammar-08",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which word is a nominalisation (a verb turned into a noun)?",
+   "options": [
+    "discovery",
+    "discover",
+    "discovered",
+    "discovering"
+   ],
+   "answer": 1,
+   "explain": "Discovery is the noun made from discover."
+  },
+  {
+   "id": "en6-grammar-09",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is a complex sentence?",
+   "options": [
+    "Although it rained, we played.",
+    "It rained and we played.",
+    "It rained.",
+    "We played in the rain."
+   ],
+   "answer": 1,
+   "explain": "It has a main clause and a dependent clause."
+  },
+  {
+   "id": "en6-grammar-10",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the correct words.\nShe ___ already left when I arrived.",
+   "options": [
+    "had",
+    "has",
+    "have",
+    "was"
+   ],
+   "answer": 1,
+   "explain": "Had left happened before I arrived."
+  },
+  {
+   "id": "en6-grammar-11",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which comma makes the meaning clear?",
+   "options": [
+    "Let's eat, Grandma!",
+    "Let's eat Grandma!",
+    "Lets, eat Grandma!",
+    "Let's eat Grandma,"
+   ],
+   "answer": 1,
+   "explain": "The comma shows we are talking to Grandma."
+  },
+  {
+   "id": "en6-grammar-12",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word links two opposite ideas?",
+   "options": [
+    "however",
+    "therefore",
+    "similarly",
+    "furthermore"
+   ],
+   "answer": 1,
+   "explain": "However introduces a contrast."
+  },
+  {
+   "id": "en6-grammar-n01",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nThe data clearly ___ the trend.",
+   "options": [
+    "shows",
+    "show",
+    "showing",
+    "shown"
+   ],
+   "answer": 1,
+   "explain": "In everyday Australian English, data takes a singular verb."
+  },
+  {
+   "id": "en6-grammar-n02",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Everyone has finished their work.",
+    "Everyone have finished their work.",
+    "Everyone finish their work.",
+    "Everyone are finished."
+   ],
+   "answer": 1,
+   "explain": "Everyone takes a singular verb: has."
+  },
+  {
+   "id": "en6-grammar-n03",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a relative pronoun?",
+   "options": [
+    "which",
+    "witch",
+    "wish",
+    "with"
+   ],
+   "answer": 1,
+   "explain": "Which can start a relative clause."
+  },
+  {
+   "id": "en6-grammar-n04",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nThe effect of the medicine was ___.",
+   "options": [
+    "immediate",
+    "immediately",
+    "immediacy",
+    "immediates"
+   ],
+   "answer": 1,
+   "explain": "After was, we need an adjective."
+  },
+  {
+   "id": "en6-grammar-n05",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence uses an ellipsis to build suspense?",
+   "options": [
+    "She opened the door slowly...",
+    "She opened the door.",
+    "She opened the door!",
+    "She opened the door?"
+   ],
+   "answer": 1,
+   "explain": "An ellipsis ... leaves the reader waiting."
+  },
+  {
+   "id": "en6-grammar-n06",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Choose the right word.\nI could ___ helped if you had asked.",
+   "options": [
+    "have",
+    "of",
+    "has",
+    "had"
+   ],
+   "answer": 1,
+   "explain": "Could have, never could of."
+  },
+  {
+   "id": "en6-grammar-n07",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which word is a modal verb of low certainty?",
+   "options": [
+    "might",
+    "will",
+    "must",
+    "shall"
+   ],
+   "answer": 1,
+   "explain": "Might shows possibility."
+  },
+  {
+   "id": "en6-grammar-n08",
+   "unit": "grammar",
+   "difficulty": 1,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Its shell was cracked.",
+    "It's shell was cracked.",
+    "Its' shell was cracked.",
+    "Its's shell was cracked."
+   ],
+   "answer": 1,
+   "explain": "Its shows ownership; it's means it is."
+  },
+  {
+   "id": "en6-grammar-m09",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence correctly uses a colon to introduce an explanation?",
+   "options": [
+    "There was one problem: we had no map.",
+    "There was: one problem we had no map.",
+    "There was one: problem we had no map.",
+    "There: was one problem we had no map."
+   ],
+   "answer": 1,
+   "explain": "The colon introduces the explanation."
+  },
+  {
+   "id": "en6-grammar-m10",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nShe is one of the students who ___ always early.",
+   "options": [
+    "are",
+    "is",
+    "was",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "\"Who\" refers to students (plural), so use are."
+  },
+  {
+   "id": "en6-grammar-m11",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence shows cohesion using a connective of contrast?",
+   "options": [
+    "The plan was cheap. However, it was risky.",
+    "The plan was cheap. Also, it was quick.",
+    "The plan was cheap. Therefore, we chose it.",
+    "The plan was cheap. Next, we began."
+   ],
+   "answer": 1,
+   "explain": "However shows contrast."
+  },
+  {
+   "id": "en6-grammar-m12",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is in the passive voice?",
+   "options": [
+    "The results were announced on Friday.",
+    "The principal announced the results.",
+    "We heard the results.",
+    "They will announce the results."
+   ],
+   "answer": 1,
+   "explain": "The receiver of the action comes first."
+  },
+  {
+   "id": "en6-grammar-m13",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence is a compound-complex sentence?",
+   "options": [
+    "Although it rained, we played, and we won.",
+    "It rained and we played.",
+    "Although it rained, we played.",
+    "We played in the rain."
+   ],
+   "answer": 1,
+   "explain": "It has two main clauses and one dependent clause."
+  },
+  {
+   "id": "en6-grammar-m14",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Choose the right word.\nThe jury ___ reached its verdict.",
+   "options": [
+    "has",
+    "have",
+    "are",
+    "were"
+   ],
+   "answer": 1,
+   "explain": "The jury acting as one group: has, with its."
+  },
+  {
+   "id": "en6-grammar-m15",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which phrase is an adverbial of place?",
+   "options": [
+    "beneath the old bridge",
+    "very quickly",
+    "last Tuesday",
+    "with great care"
+   ],
+   "answer": 1,
+   "explain": "It tells where."
+  },
+  {
+   "id": "en6-grammar-m16",
+   "unit": "grammar",
+   "difficulty": 2,
+   "stem": "Which sentence avoids a comma splice?",
+   "options": [
+    "It was late; we went home.",
+    "It was late, we went home.",
+    "It was late we went home.",
+    "It was, late we went home."
+   ],
+   "answer": 1,
+   "explain": "Two sentences cannot be joined with only a comma."
+  },
+  {
+   "id": "en6-grammar-c17",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is correct?",
+   "options": [
+    "Had I known, I would have come.",
+    "If I would have known, I would have come.",
+    "Had I knew, I would have come.",
+    "If I had knew, I would come."
+   ],
+   "answer": 1,
+   "explain": "Had I known is a formal way to say if I had known."
+  },
+  {
+   "id": "en6-grammar-c18",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence uses \"fewer\" and \"less\" correctly?",
+   "options": [
+    "There were fewer cars and less noise.",
+    "There were less cars and fewer noise.",
+    "There were less cars and less noise.",
+    "There were fewer cars and fewer noise."
+   ],
+   "answer": 1,
+   "explain": "Fewer for countable cars; less for uncountable noise."
+  },
+  {
+   "id": "en6-grammar-c19",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence is ambiguous?",
+   "options": [
+    "I saw the man with the telescope.",
+    "I saw a man holding a telescope.",
+    "Using a telescope, I saw the man.",
+    "The man had a telescope, and I saw him."
+   ],
+   "answer": 1,
+   "explain": "It could mean the man had the telescope, or I used it."
+  },
+  {
+   "id": "en6-grammar-c20",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which word is used as a noun in this sentence?\nHer swimming has improved.",
+   "options": [
+    "swimming",
+    "has",
+    "improved",
+    "her"
+   ],
+   "answer": 1,
+   "explain": "Swimming is the subject here, so it acts as a noun."
+  },
+  {
+   "id": "en6-grammar-c21",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence uses a dash for dramatic effect?",
+   "options": [
+    "He opened the box and there it was - empty.",
+    "He opened - the box and there it was empty.",
+    "He - opened the box and there it was empty.",
+    "He opened the box - and - there it was empty."
+   ],
+   "answer": 1,
+   "explain": "The dash creates a pause before the surprise."
+  },
+  {
+   "id": "en6-grammar-c22",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Choose the right word.\nThe principal, along with the teachers, ___ attending.",
+   "options": [
+    "is",
+    "are",
+    "were",
+    "have been"
+   ],
+   "answer": 1,
+   "explain": "The subject is the principal (one person), so is."
+  },
+  {
+   "id": "en6-grammar-c23",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which sentence has a misplaced modifier?",
+   "options": [
+    "She almost drove her kids to school every day.",
+    "She drove her kids to school almost every day.",
+    "Almost every day, she drove her kids to school.",
+    "She drove her kids to school most days."
+   ],
+   "answer": 1,
+   "explain": "\"Almost drove\" means she nearly drove but did not."
+  },
+  {
+   "id": "en6-grammar-c24",
+   "unit": "grammar",
+   "difficulty": 3,
+   "stem": "Which is the most formal way to begin a request?",
+   "options": [
+    "I would be grateful if you could...",
+    "Can you just...",
+    "Hey, give me...",
+    "You gotta..."
+   ],
+   "answer": 1,
+   "explain": "Formal writing uses polite, complete phrases."
+  },
+  {
+   "id": "en6-reading-01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What did Eddie Mabo fight for?",
+   "options": [
+    "recognition of land ownership",
+    "a new school",
+    "better roads",
+    "lower taxes"
+   ],
+   "answer": 1,
+   "explain": "He wanted the law to recognise that his people owned their land.",
+   "passage": "Eddie Mabo was a Torres Strait Islander man from Mer Island. He was shocked to learn that the law said his family did not own their land. He and others took the matter to court. In 1992, the High Court agreed that Indigenous people had owned land long before the British arrived. Sadly, Mabo had died five months earlier. Mabo Day is marked on 3 June."
+  },
+  {
+   "id": "en6-reading-02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Why is the word \"sadly\" used?",
+   "options": [
+    "He did not live to see the result.",
+    "He lost the case.",
+    "He left the island.",
+    "The court closed."
+   ],
+   "answer": 1,
+   "explain": "He died five months before the decision.",
+   "passage": "Eddie Mabo was a Torres Strait Islander man from Mer Island. He was shocked to learn that the law said his family did not own their land. He and others took the matter to court. In 1992, the High Court agreed that Indigenous people had owned land long before the British arrived. Sadly, Mabo had died five months earlier. Mabo Day is marked on 3 June."
+  },
+  {
+   "id": "en6-reading-03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What was decided in 1992?",
+   "options": [
+    "Indigenous people had owned land before the British came.",
+    "Mer Island was sold.",
+    "Mabo Day was cancelled.",
+    "The law should stay the same."
+   ],
+   "answer": 1,
+   "explain": "The High Court agreed with Mabo's argument.",
+   "passage": "Eddie Mabo was a Torres Strait Islander man from Mer Island. He was shocked to learn that the law said his family did not own their land. He and others took the matter to court. In 1992, the High Court agreed that Indigenous people had owned land long before the British arrived. Sadly, Mabo had died five months earlier. Mabo Day is marked on 3 June."
+  },
+  {
+   "id": "en6-reading-04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What does the narrator decide to do?",
+   "options": [
+    "give Nan time",
+    "ask every question",
+    "leave the house",
+    "take the photograph"
+   ],
+   "answer": 1,
+   "explain": "The narrator pours the tea and waits.",
+   "passage": "The kettle clicked off, but Nan did not move. She held the photograph at arm's length, then close, then at arm's length again. \"That's him,\" she said at last. Outside, a magpie warbled. I had a hundred questions. I poured the tea instead, and waited."
+  },
+  {
+   "id": "en6-reading-05",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "How is Nan probably feeling?",
+   "options": [
+    "lost in memories",
+    "bored",
+    "hungry",
+    "furious"
+   ],
+   "answer": 1,
+   "explain": "She studies the photo and forgets the kettle.",
+   "passage": "The kettle clicked off, but Nan did not move. She held the photograph at arm's length, then close, then at arm's length again. \"That's him,\" she said at last. Outside, a magpie warbled. I had a hundred questions. I poured the tea instead, and waited."
+  },
+  {
+   "id": "en6-reading-06",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why does the author mention the magpie?",
+   "options": [
+    "to show how quiet the room is",
+    "because it is in the photo",
+    "to make the story funny",
+    "because Nan is afraid of birds"
+   ],
+   "answer": 1,
+   "explain": "We notice small sounds when a room is silent.",
+   "passage": "The kettle clicked off, but Nan did not move. She held the photograph at arm's length, then close, then at arm's length again. \"That's him,\" she said at last. Outside, a magpie warbled. I had a hundred questions. I poured the tea instead, and waited."
+  },
+  {
+   "id": "en6-reading-07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why are the cups hard to recycle?",
+   "options": [
+    "They have a plastic lining.",
+    "They are too small.",
+    "They are made of glass.",
+    "They are too hot."
+   ],
+   "answer": 1,
+   "explain": "The plastic lining makes recycling hard.",
+   "passage": "Some towns have banned plastic bags, and shoppers soon got used to it. Now some people want to ban single-use coffee cups. Supporters say billions of cups end up in landfill because their plastic lining is hard to recycle. Cafe owners worry about the cost and about washing reusable cups. One town is trying a swap system: pay a deposit, return the cup to any cafe and get your money back."
+  },
+  {
+   "id": "en6-reading-08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "How does the writer treat the topic?",
+   "options": [
+    "shows more than one side",
+    "attacks cafe owners",
+    "tells a joke",
+    "only gives one view"
+   ],
+   "answer": 1,
+   "explain": "We read what supporters and cafe owners think.",
+   "passage": "Some towns have banned plastic bags, and shoppers soon got used to it. Now some people want to ban single-use coffee cups. Supporters say billions of cups end up in landfill because their plastic lining is hard to recycle. Cafe owners worry about the cost and about washing reusable cups. One town is trying a swap system: pay a deposit, return the cup to any cafe and get your money back."
+  },
+  {
+   "id": "en6-reading-09",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is the purpose of the deposit?",
+   "options": [
+    "to encourage people to return cups",
+    "to make coffee cheaper",
+    "to pay for plastic bags",
+    "to close cafes"
+   ],
+   "answer": 1,
+   "explain": "You get your money back when you return the cup.",
+   "passage": "Some towns have banned plastic bags, and shoppers soon got used to it. Now some people want to ban single-use coffee cups. Supporters say billions of cups end up in landfill because their plastic lining is hard to recycle. Cafe owners worry about the cost and about washing reusable cups. One town is trying a swap system: pay a deposit, return the cup to any cafe and get your money back."
+  },
+  {
+   "id": "en6-reading-10",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which detail best supports the idea that octopuses are clever?",
+   "options": [
+    "They have solved mazes.",
+    "They have blue blood.",
+    "They live one or two years.",
+    "They live in the sea."
+   ],
+   "answer": 1,
+   "explain": "Solving a maze takes thinking.",
+   "passage": "Octopuses are among the cleverest animals in the sea. They have three hearts and blue blood, and most of their brain cells are in their arms. In aquariums, they have opened jars, solved mazes and even squirted water at lights to switch them off. Yet most live for only one or two years, so almost everything they know must be learned quickly and alone."
+  },
+  {
+   "id": "en6-reading-11",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"yet\" signal in the last sentence?",
+   "options": [
+    "a surprising contrast",
+    "an example",
+    "a cause",
+    "a list"
+   ],
+   "answer": 1,
+   "explain": "Clever animals might be expected to live longer.",
+   "passage": "Octopuses are among the cleverest animals in the sea. They have three hearts and blue blood, and most of their brain cells are in their arms. In aquariums, they have opened jars, solved mazes and even squirted water at lights to switch them off. Yet most live for only one or two years, so almost everything they know must be learned quickly and alone."
+  },
+  {
+   "id": "en6-reading-12",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why must octopuses learn quickly?",
+   "options": [
+    "Their lives are short.",
+    "They have three hearts.",
+    "They live in aquariums.",
+    "They are slow swimmers."
+   ],
+   "answer": 1,
+   "explain": "Most live for only one or two years.",
+   "passage": "Octopuses are among the cleverest animals in the sea. They have three hearts and blue blood, and most of their brain cells are in their arms. In aquariums, they have opened jars, solved mazes and even squirted water at lights to switch them off. Yet most live for only one or two years, so almost everything they know must be learned quickly and alone."
+  },
+  {
+   "id": "en6-reading-n01",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "Why is the bridge called \"the Coathanger\"?",
+   "options": [
+    "because of its arch shape",
+    "because it holds clothes",
+    "because of its colour",
+    "because it was cheap"
+   ],
+   "answer": 1,
+   "explain": "The arch looks like a coathanger.",
+   "passage": "The Sydney Harbour Bridge opened in 1932. Locals nicknamed it \"the Coathanger\" because of its arch shape. It took eight years to build and around 1400 workers helped. Today, visitors can climb to the top of the arch for views across the city."
+  },
+  {
+   "id": "en6-reading-n02",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "How long did it take to build?",
+   "options": [
+    "eight years",
+    "fourteen years",
+    "one year",
+    "thirty-two years"
+   ],
+   "answer": 1,
+   "explain": "It took eight years to build.",
+   "passage": "The Sydney Harbour Bridge opened in 1932. Locals nicknamed it \"the Coathanger\" because of its arch shape. It took eight years to build and around 1400 workers helped. Today, visitors can climb to the top of the arch for views across the city."
+  },
+  {
+   "id": "en6-reading-n03",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What can visitors do today?",
+   "options": [
+    "climb to the top of the arch",
+    "swim under it",
+    "drive trains across",
+    "paint it"
+   ],
+   "answer": 1,
+   "explain": "Visitors can climb the arch.",
+   "passage": "The Sydney Harbour Bridge opened in 1932. Locals nicknamed it \"the Coathanger\" because of its arch shape. It took eight years to build and around 1400 workers helped. Today, visitors can climb to the top of the arch for views across the city."
+  },
+  {
+   "id": "en6-reading-n04",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "How did Leo respond to losing?",
+   "options": [
+    "He asked to learn from his mistakes.",
+    "He gave up chess.",
+    "He sulked.",
+    "He blamed Grandpa."
+   ],
+   "answer": 1,
+   "explain": "He asked Grandpa to explain each mistake.",
+   "passage": "Leo had lost three games of chess in a row to his grandfather. Instead of sulking, he asked Grandpa to explain each mistake. Over the summer, they played every afternoon. On the last day of the holidays, Leo finally won, and Grandpa shook his hand like a true champion."
+  },
+  {
+   "id": "en6-reading-n05",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What helped Leo improve?",
+   "options": [
+    "practising every afternoon",
+    "reading a book",
+    "playing a computer",
+    "watching TV"
+   ],
+   "answer": 1,
+   "explain": "They played every afternoon.",
+   "passage": "Leo had lost three games of chess in a row to his grandfather. Instead of sulking, he asked Grandpa to explain each mistake. Over the summer, they played every afternoon. On the last day of the holidays, Leo finally won, and Grandpa shook his hand like a true champion."
+  },
+  {
+   "id": "en6-reading-n06",
+   "unit": "reading",
+   "difficulty": 1,
+   "stem": "What does Grandpa's handshake show?",
+   "options": [
+    "respect",
+    "anger",
+    "sadness",
+    "boredom"
+   ],
+   "answer": 1,
+   "explain": "Shaking hands like a champion shows respect.",
+   "passage": "Leo had lost three games of chess in a row to his grandfather. Instead of sulking, he asked Grandpa to explain each mistake. Over the summer, they played every afternoon. On the last day of the holidays, Leo finally won, and Grandpa shook his hand like a true champion."
+  },
+  {
+   "id": "en6-reading-m07",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Why was the Easter Bilby idea created?",
+   "options": [
+    "to raise money and awareness for bilbies",
+    "to sell more chocolate rabbits",
+    "because rabbits are native",
+    "to replace Easter"
+   ],
+   "answer": 1,
+   "explain": "It aimed to raise money and awareness.",
+   "passage": "The bilby is a small desert marsupial with long ears and a pointed snout. Once found across 70 percent of Australia, it now survives in only small areas. Foxes and feral cats hunt bilbies, and rabbits compete for their food. In the 1990s, campaigners suggested the Easter Bilby as an Australian alternative to the Easter Bunny, to raise money and awareness."
+  },
+  {
+   "id": "en6-reading-m08",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "Which is NOT a threat to bilbies mentioned in the text?",
+   "options": [
+    "floods",
+    "foxes",
+    "feral cats",
+    "rabbits"
+   ],
+   "answer": 1,
+   "explain": "Floods are not mentioned.",
+   "passage": "The bilby is a small desert marsupial with long ears and a pointed snout. Once found across 70 percent of Australia, it now survives in only small areas. Foxes and feral cats hunt bilbies, and rabbits compete for their food. In the 1990s, campaigners suggested the Easter Bilby as an Australian alternative to the Easter Bunny, to raise money and awareness."
+  },
+  {
+   "id": "en6-reading-m09",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What is ironic about using the bilby instead of the bunny?",
+   "options": [
+    "Rabbits are one of the bilby's threats.",
+    "Bilbies like chocolate.",
+    "Bunnies live in deserts.",
+    "Bilbies cannot hear."
+   ],
+   "answer": 1,
+   "explain": "Rabbits compete with bilbies, so swapping them makes a point.",
+   "passage": "The bilby is a small desert marsupial with long ears and a pointed snout. Once found across 70 percent of Australia, it now survives in only small areas. Foxes and feral cats hunt bilbies, and rabbits compete for their food. In the 1990s, campaigners suggested the Easter Bilby as an Australian alternative to the Easter Bunny, to raise money and awareness."
+  },
+  {
+   "id": "en6-reading-m10",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What does \"postponed\" mean?",
+   "options": [
+    "delayed to a later time",
+    "cancelled forever",
+    "moved to a new place",
+    "made shorter"
+   ],
+   "answer": 1,
+   "explain": "Postponed means put off until later.",
+   "passage": "\"Due to unforeseen circumstances, today's excursion has been postponed.\" Mr Okafor read the note twice, then looked at thirty disappointed faces. \"But,\" he said, a slow grin spreading, \"nobody said we couldn't have the picnic in the hall.\""
+  },
+  {
+   "id": "en6-reading-m11",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "How does Mr Okafor feel at the end?",
+   "options": [
+    "pleased with his idea",
+    "angry",
+    "nervous",
+    "disappointed"
+   ],
+   "answer": 1,
+   "explain": "His grin shows he has a good idea.",
+   "passage": "\"Due to unforeseen circumstances, today's excursion has been postponed.\" Mr Okafor read the note twice, then looked at thirty disappointed faces. \"But,\" he said, a slow grin spreading, \"nobody said we couldn't have the picnic in the hall.\""
+  },
+  {
+   "id": "en6-reading-m12",
+   "unit": "reading",
+   "difficulty": 2,
+   "stem": "What can you infer about Mr Okafor?",
+   "options": [
+    "He wants his students to be happy.",
+    "He dislikes picnics.",
+    "He wrote the note.",
+    "He is strict and unkind."
+   ],
+   "answer": 1,
+   "explain": "He finds a way to cheer the class up.",
+   "passage": "\"Due to unforeseen circumstances, today's excursion has been postponed.\" Mr Okafor read the note twice, then looked at thirty disappointed faces. \"But,\" he said, a slow grin spreading, \"nobody said we couldn't have the picnic in the hall.\""
+  },
+  {
+   "id": "en6-reading-c13",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why did the street come out to stare?",
+   "options": [
+    "The mill showed signs of life after many years.",
+    "There was a fire.",
+    "The swallows had left.",
+    "A famous person arrived."
+   ],
+   "answer": 1,
+   "explain": "Smoke from the chimney was unexpected.",
+   "passage": "The town had grown used to the silence of the mill. For twenty years its great wheel had not turned, its windows had been boarded up, and the only visitors were swallows. So when, one autumn morning, smoke rose again from its chimney, the whole street came out to stare - some with hope, others with suspicion."
+  },
+  {
+   "id": "en6-reading-c14",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why might some people feel suspicion?",
+   "options": [
+    "They did not know who had reopened it or why.",
+    "They hated swallows.",
+    "They wanted the mill destroyed.",
+    "Smoke is always dangerous."
+   ],
+   "answer": 1,
+   "explain": "An unexplained change can make people wary.",
+   "passage": "The town had grown used to the silence of the mill. For twenty years its great wheel had not turned, its windows had been boarded up, and the only visitors were swallows. So when, one autumn morning, smoke rose again from its chimney, the whole street came out to stare - some with hope, others with suspicion."
+  },
+  {
+   "id": "en6-reading-c15",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"the silence of the mill\" suggest?",
+   "options": [
+    "The mill had been unused for a long time.",
+    "The mill made no noise even when working.",
+    "The town was asleep.",
+    "The mill was a library."
+   ],
+   "answer": 1,
+   "explain": "It had not worked for twenty years.",
+   "passage": "The town had grown used to the silence of the mill. For twenty years its great wheel had not turned, its windows had been boarded up, and the only visitors were swallows. So when, one autumn morning, smoke rose again from its chimney, the whole street came out to stare - some with hope, others with suspicion."
+  },
+  {
+   "id": "en6-reading-c16",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why does the writer mention the swallows?",
+   "options": [
+    "to emphasise how abandoned the mill was",
+    "because swallows built the mill",
+    "to show it was spring",
+    "to introduce a main character"
+   ],
+   "answer": 1,
+   "explain": "Only birds visited, showing it was deserted.",
+   "passage": "The town had grown used to the silence of the mill. For twenty years its great wheel had not turned, its windows had been boarded up, and the only visitors were swallows. So when, one autumn morning, smoke rose again from its chimney, the whole street came out to stare - some with hope, others with suspicion."
+  },
+  {
+   "id": "en6-reading-c17",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is the difference between \"a link\" and \"a cause\"?",
+   "options": [
+    "A link means two things happen together; a cause means one makes the other happen.",
+    "They mean the same.",
+    "A cause is weaker than a link.",
+    "A link is always proven."
+   ],
+   "answer": 1,
+   "explain": "Correlation is not the same as causation.",
+   "passage": "Some scientists argue that social media harms young people's sleep and concentration. Others point out that most studies only show a link, not a cause: tired, anxious teenagers might simply use their phones more. Until stronger evidence is found, the writer suggests, families should set sensible limits rather than ban phones entirely."
+  },
+  {
+   "id": "en6-reading-c18",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does the writer recommend?",
+   "options": [
+    "sensible limits rather than a total ban",
+    "banning phones",
+    "no rules at all",
+    "more social media"
+   ],
+   "answer": 1,
+   "explain": "The writer suggests sensible limits.",
+   "passage": "Some scientists argue that social media harms young people's sleep and concentration. Others point out that most studies only show a link, not a cause: tired, anxious teenagers might simply use their phones more. Until stronger evidence is found, the writer suggests, families should set sensible limits rather than ban phones entirely."
+  },
+  {
+   "id": "en6-reading-c19",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Which statement best describes the writer's tone?",
+   "options": [
+    "balanced and cautious",
+    "angry",
+    "humorous",
+    "careless"
+   ],
+   "answer": 1,
+   "explain": "The writer considers both sides and waits for evidence.",
+   "passage": "Some scientists argue that social media harms young people's sleep and concentration. Others point out that most studies only show a link, not a cause: tired, anxious teenagers might simply use their phones more. Until stronger evidence is found, the writer suggests, families should set sensible limits rather than ban phones entirely."
+  },
+  {
+   "id": "en6-reading-c20",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "Why might tired teenagers use phones more, according to the passage?",
+   "options": [
+    "Being tired or anxious might lead to more phone use.",
+    "Phones give energy.",
+    "Schools require it.",
+    "Parents insist."
+   ],
+   "answer": 1,
+   "explain": "The passage suggests the effect could run the other way.",
+   "passage": "Some scientists argue that social media harms young people's sleep and concentration. Others point out that most studies only show a link, not a cause: tired, anxious teenagers might simply use their phones more. Until stronger evidence is found, the writer suggests, families should set sensible limits rather than ban phones entirely."
+  },
+  {
+   "id": "en6-reading-c21",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What does \"The stars his only roof at night\" tell us?",
+   "options": [
+    "He slept outdoors.",
+    "He lived in a planetarium.",
+    "His house had a glass roof.",
+    "He studied astronomy."
+   ],
+   "answer": 1,
+   "explain": "With no roof but the stars, he slept outside.",
+   "passage": "from \"The Swagman\" (a poem)\nHe tramped the dusty roads alone,\nHis swag upon his back;\nThe stars his only roof at night,\nThe sun his only track."
+  },
+  {
+   "id": "en6-reading-c22",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is a \"swag\"?",
+   "options": [
+    "a bedroll carried by a traveller",
+    "a type of hat",
+    "a horse",
+    "a walking stick"
+   ],
+   "answer": 1,
+   "explain": "A swag is a traveller's rolled bedding.",
+   "passage": "from \"The Swagman\" (a poem)\nHe tramped the dusty roads alone,\nHis swag upon his back;\nThe stars his only roof at night,\nThe sun his only track."
+  },
+  {
+   "id": "en6-reading-c23",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What feeling does the poem mainly create?",
+   "options": [
+    "loneliness and freedom",
+    "fear",
+    "excitement about a party",
+    "anger"
+   ],
+   "answer": 1,
+   "explain": "He travels alone under the open sky.",
+   "passage": "from \"The Swagman\" (a poem)\nHe tramped the dusty roads alone,\nHis swag upon his back;\nThe stars his only roof at night,\nThe sun his only track."
+  },
+  {
+   "id": "en6-reading-c24",
+   "unit": "reading",
+   "difficulty": 3,
+   "stem": "What is the rhyme pattern of the lines?",
+   "options": [
+    "lines 2 and 4 rhyme",
+    "every line rhymes",
+    "no lines rhyme",
+    "lines 1 and 2 rhyme"
+   ],
+   "answer": 1,
+   "explain": "Back and track rhyme.",
+   "passage": "from \"The Swagman\" (a poem)\nHe tramped the dusty roads alone,\nHis swag upon his back;\nThe stars his only roof at night,\nThe sun his only track."
+  }
+ ]
+}

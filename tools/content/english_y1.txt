@@ -1,0 +1,161 @@
+// Year 1 English. Format: question|right|wrong|wrong|wrong|explanation
+// Spelling may use: right|wrong|wrong|wrong|example sentence
+
+@sounds normal
+Which word starts with the same sound as "moon"?|mat|nut|sun|pig|Moon and mat both start with m.
+Which word starts with the same sound as "fish"?|fox|dish|wish|van|Fish and fox both start with f.
+Which word ends with the same sound as "bus"?|yes|bun|but|bug|Bus and yes both end with s.
+Which word rhymes with "hen"?|pen|hat|hop|ham|Hen and pen both end in -en.
+Which word rhymes with "pig"?|wig|peg|pin|pot|Pig and wig both end in -ig.
+Which word rhymes with "sun"?|run|sat|sit|sip|Sun and run both end in -un.
+Which word starts with "th"?|thumb|tumble|fun|sum|Thumb starts with the sound th.
+Which word has the short "a" sound, like in "cat"?|map|cake|car|saw|Map has the short a sound.
+Which word has the short "o" sound, like in "dog"?|hot|home|boot|cow|Hot has the short o sound.
+
+@sounds medium
+Which word rhymes with "boat"?|coat|boot|bat|bite|Boat and coat both end in -oat.
+Which word rhymes with "rain"?|train|ran|rim|rock|Rain and train both end in -ain.
+Which word has the "oo" sound, like in "moon"?|spoon|book|son|on|Spoon has the long oo sound.
+Which word starts with a blend of two sounds, "fr"?|frog|fog|rug|fur|Frog starts with f and r blended together.
+Which word ends with "ck"?|duck|ducks|dug|dusk|Duck ends with ck.
+How many sounds can you hear in "ship"? (sh-i-p)|3|4|2|5|Sh-i-p has 3 sounds, even though it has 4 letters.
+Which word has the "ow" sound, like in "cow"?|town|tow|toe|tone|Town has the ow sound, like cow.
+Which word has the "ar" sound, like in "car"?|park|pack|pork|perk|Park has the ar sound.
+How many syllables (beats) are in "elephant"?|3|2|4|1|El-e-phant has 3 beats.
+
+@sounds challenge
+Which word rhymes with "bear"?|chair|beer|bean|bird|Bear and chair end with the same sound, even though they are spelled differently.
+Which word has a silent letter?|knee|net|nest|nap|The k in knee is silent.
+Which word has the same vowel sound as "light"?|kite|lit|late|lot|Light and kite both have the long i sound.
+Which word has the "er" sound, like in "her"?|bird|bed|bad|bud|The ir in bird sounds like er.
+Which two letters make the sound in the middle of "rain"?|ai|ra|in|an|The letters ai make the long a sound.
+Which word has the same vowel sound as "snow"?|goat|got|gate|cow|Snow and goat both have the long o sound.
+How many sounds can you hear in "night"? (n-igh-t)|3|5|4|2|N-igh-t has 3 sounds. The letters igh make one sound.
+How many syllables (beats) are in "caterpillar"?|4|3|5|2|Cat-er-pil-lar has 4 beats.
+
+@spelling normal
+was|woz|wos|wass|It was a sunny day.
+come|kum|cum|comm|Come and play with me.
+some|sum|som|sume|I want some juice.
+the|teh|tha|thee|The cat sat on the mat.
+are|ar|arr|aer|We are happy.
+one|won|wun|onne|I have one brother.
+you|yu|yoo|yuo|Do you like ice cream?
+look|luk|lok|lukk|Look at the bird!
+
+@spelling medium
+there|thare|ther|thear|The ball is over there.
+again|agen|agian|agane|Let's do it again.
+water|warter|wotter|watter|I drink water.
+people|peeple|pepul|peopel|Many people came.
+could|cood|cud|colud|Could you help me?
+very|vary|verry|vere|It is very cold.
+after|arfter|aftr|afther|We play after lunch.
+night|nite|niht|nihgt|We sleep at night.
+
+@spelling challenge
+know|no|knoe|nkow|I know the answer.
+their|thier|thir|theyr|The kids took their bags.
+laugh|larf|lagh|laff|The joke made me laugh.
+were|wer|whir|wure|We were at the beach.
+eight|ate|eihgt|aight|A spider has eight legs.
+any|eny|ennie|anny|Do you have any pencils?
+many|meny|manny|menny|There are many stars.
+write|rite|wright|writ|I can write my name.
+
+@words normal
+What is the opposite of "big"?|small|huge|tall|wide|Small is the opposite of big.
+What is the opposite of "open"?|shut|wide|empty|full|Shut is the opposite of open.
+What is the opposite of "day"?|night|week|sun|morning|Night is the opposite of day.
+Which word is a fruit?|banana|potato|bread|cheese|A banana is a fruit.
+Which word is a number?|six|sock|sick|sit|Six is a number.
+Which one can fly?|bird|fish|dog|snail|Birds can fly.
+What is a baby cat called?|kitten|puppy|cub|chick|A baby cat is a kitten.
+Which word names a body part?|elbow|pillow|window|yellow|Your elbow is part of your arm.
+
+@words medium
+Which word means the same as "small"?|little|large|loud|long|Little means small.
+Which word means the same as "shout"?|yell|whisper|sing|sleep|To yell is to shout.
+Which word means the same as "happy"?|glad|cross|tired|sorry|Glad means happy.
+Which word does not belong: apple, pear, carrot, plum?|carrot|apple|pear|plum|A carrot is a vegetable. The others are fruit.
+Which word does not belong: red, blue, green, cat?|cat|red|blue|green|Cat is an animal. The others are colours.
+Which Australian animal has a pouch?|wombat|emu|kookaburra|dingo|Wombats carry their babies in a pouch.
+A wet day is ...|rainy|sunny|windy|snowy|Rain makes the day wet.
+Where does a bird live?|nest|hive|burrow|kennel|Birds make nests.
+What do you use to cut paper?|scissors|glue|crayon|ruler|Scissors cut paper.
+
+@words challenge
+What does "tiny" mean?|very small|very big|very fast|very loud|Tiny means very small.
+What does "giggle" mean?|laugh softly|cry loudly|jump high|eat quickly|To giggle is to laugh in a light, silly way.
+Which word means the opposite of "brave"?|scared|bold|strong|kind|Someone who is scared is not brave.
+Which word means "to look at something carefully"?|examine|ignore|forget|throw|To examine something is to look at it closely.
+Which word is a compound word (two words joined)?|sunflower|flower|sunny|funny|Sunflower is sun + flower.
+Which word fits?\nA group of cows is a ___.|herd|flock|swarm|school|A group of cows is a herd.
+What is a baby koala called?|joey|cub|chick|kid|Baby koalas, like baby kangaroos, are called joeys.
+Which word means "not ever"?|never|always|often|sometimes|Never means not ever.
+
+@grammar normal
+Which word should start with a capital letter?|sydney|park|beach|city|Sydney is the name of a place, so it needs a capital S.
+What goes at the end of this sentence?\nI like my dog|.|?|,|"|A telling sentence ends with a full stop.
+What goes at the end of this sentence?\nWhere is my hat|?|.|,|!|A question ends with a question mark.
+Which is a naming word (noun)?|tree|run|happy|quickly|A tree is a thing, so it is a noun.
+Which is a doing word (verb)?|jump|cup|blue|soft|Jump is something you do.
+Choose the right word.\nI ___ a cat.|have|has|haves|having|We say "I have".
+Choose the right word.\nShe ___ to school.|walks|walk|walking|walker|We say "she walks".
+Which word means more than one?|dogs|dog|doggy|dog's|Dogs means more than one dog.
+
+@grammar medium
+Which sentence is correct?|The sun is hot.|the sun is hot.|The sun is hot|the Sun is hot|A sentence starts with a capital letter and ends with a full stop.
+Choose the right word.\nYesterday I ___ to the park.|went|go|goes|going|Yesterday is in the past, so we use went.
+Which word describes (adjective)?|fluffy|kitten|sleep|under|Fluffy tells us what something is like.
+Choose the right word.\nThere are two ___.|boxes|boxs|box|boxies|Words ending in x add -es: boxes.
+Choose the right word.\nThe dog wagged ___ tail.|its|it|it's|his's|Its means belonging to it.
+Choose the joining word.\nI was hungry ___ I ate an apple.|so|but|or|if|So shows what happened because I was hungry.
+Choose the right word.\nThe children ___ playing.|are|is|am|be|Children means more than one, so we use are.
+Which word should have a capital letter?|monday|morning|day|week|Days of the week start with a capital letter.
+
+@grammar challenge
+Choose the right word.\nMy sister and ___ went shopping.|I|me|my|mine|Take away "my sister and": "I went shopping" is right.
+Which sentence needs an exclamation mark?|Watch out|What is your name|I like apples|The cat is black|"Watch out!" is said with strong feeling.
+Choose the right word.\nThere are three ___ in the pond.|fish|fishes's|fishs|fishy|We say one fish and three fish.
+Choose the right word.\nI ___ my lunch already.|ate|eated|eat|eaten|The past of eat is ate.
+Which word is a pronoun (it can take the place of a name)?|she|Sara|girl|sister|She can be used instead of a name.
+Choose the joining word.\nI wanted to play ___ it was raining.|but|and|so|because|But shows something got in the way.
+Choose the right word.\nTwo ___ ran across the field.|mice|mouses|mouse|mices|One mouse, two mice.
+Choose the right word.\nThis apple is ___ than that one.|bigger|more big|biggest|bigly|We add -er to compare two things.
+
+@reading normal
+#Pip is a little brown dog. Pip likes to dig in the sand. One day, Pip dug up an old red ball. Pip was so happy that he ran around in circles.
+What colour is Pip?|brown|red|black|white|Pip is a little brown dog.
+What did Pip find?|a red ball|a bone|a shoe|a shell|Pip dug up an old red ball.
+How did Pip feel?|happy|sad|cross|sleepy|Pip was so happy that he ran around in circles.
+#Mum packed a picnic. There were sandwiches, apples and a big bottle of water. We sat under a gum tree. A kookaburra watched us from a branch.
+Where did they sit?|under a gum tree|on the beach|in the car|in the kitchen|They sat under a gum tree.
+What was watching them?|a kookaburra|a dog|a koala|a cat|A kookaburra watched from a branch.
+Which food was in the picnic?|apples|cake|pizza|chips|There were sandwiches, apples and water.
+
+@reading medium
+#Zara planted a seed in a pot. She put the pot near the window so it could get sun. Every morning she gave it a little water. After two weeks, a tiny green shoot poked out of the soil.
+Why did Zara put the pot near the window?|so it could get sun|so she could see it|because it was cold|to keep it dry|She put it there so it could get sun.
+How often did Zara water the seed?|every morning|once a week|never|every night|Every morning she gave it a little water.
+How long did it take for the shoot to appear?|two weeks|two days|one day|a year|After two weeks, a shoot poked out.
+#Ben could not find his school hat. He looked under his bed. He looked in his bag. Then his little sister walked in wearing it! "That's mine!" Ben laughed.
+Where was Ben's hat?|His sister was wearing it.|under the bed|in his bag|at school|His sister walked in wearing it.
+How did Ben feel at the end?|amused|angry|scared|lonely|Ben laughed, so he thought it was funny.
+Where did Ben look first?|under his bed|in his bag|in the car|at school|He looked under his bed first.
+
+@reading challenge
+#Emus are big birds that cannot fly. They have long, strong legs and can run very fast. The dad emu sits on the eggs to keep them warm. He does not eat for about eight weeks, until the chicks hatch.
+What can emus not do?|fly|run|eat|walk|Emus are big birds that cannot fly.
+Who looks after the eggs?|the dad emu|the mum emu|the chicks|a farmer|The dad emu sits on the eggs.
+Why does the dad emu sit on the eggs?|to keep them warm|to hide them|to break them|to count them|He sits on them to keep them warm.
+Which word tells us emus can run very fast?|strong legs|big birds|eggs|eight weeks|Their long, strong legs help them run fast.
+#Lily woke up and looked out the window. The ground was white and the trees were sparkling. She grabbed her coat, gloves and beanie. "Can we build a snowman?" she shouted.
+What season is it most likely to be?|winter|summer|spring|autumn|Snow falls in cold weather, in winter.
+Why did Lily grab her coat and gloves?|It was cold outside.|She was going to school.|It was raining.|She was hot.|Snow means it is cold.
+What made the ground white?|snow|sand|paint|flowers|Lily wants to build a snowman, so it is snow.
+How does Lily feel?|excited|bored|scared|grumpy|She shouts and wants to play in the snow.
+#Sam's grandpa keeps bees. Sam wears a special suit and a hat with a net when he visits the hives. The bees make honey from the nectar of flowers. In autumn, Grandpa gives Sam a jar of golden honey to take home.
+Why does Sam wear a special suit?|to stay safe from stings|because it is cold|to look funny|to catch the bees|The suit and net protect him from bee stings.
+What do bees use to make honey?|nectar from flowers|leaves|water|sugar from shops|The bees make honey from the nectar of flowers.
+When does Grandpa give Sam honey?|in autumn|in summer|every day|at Christmas|In autumn, Grandpa gives Sam a jar of honey.

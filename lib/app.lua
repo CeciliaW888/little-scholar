@@ -1,0 +1,723 @@
+--[[--
+Little Scholar's full-screen window and all of its screens.
+
+One window stays open and its body is rebuilt for each screen, which is far
+kinder to an e-ink panel than opening a new window per question.
+--]]--
+
+local Blitbuffer = require("ffi/blitbuffer")
+local ConfirmBox = require("ui/widget/confirmbox")
+local Device = require("device")
+local Event = require("ui/event")
+local Font = require("ui/font")
+local FrameContainer = require("ui/widget/container/framecontainer")
+local Geom = require("ui/geometry")
+local HorizontalGroup = require("ui/widget/horizontalgroup")
+local HorizontalSpan = require("ui/widget/horizontalspan")
+local InfoMessage = require("ui/widget/infomessage")
+local InputContainer = require("ui/widget/container/inputcontainer")
+local ScrollableContainer = require("ui/widget/container/scrollablecontainer")
+local TitleBar = require("ui/widget/titlebar")
+local UIManager = require("ui/uimanager")
+local VerticalGroup = require("ui/widget/verticalgroup")
+
+local Bank = require("lib.bank")
+local MathGen = require("lib.mathgen")
+local Quiz = require("lib.quiz")
+local Rewards = require("lib.rewards")
+local Store = require("lib.store")
+local UI = require("lib.ui")
+
+local Screen = Device.screen
+
+local SUBJECT = {
+    english = { name = "English", icon = "open_book" },
+    math = { name = "Maths", icon = "abacus" },
+    thinking = { name = "Thinking", icon = "brain" },
+}
+local LEVEL = {
+    normal = { name = "Normal", hint = "Just right for everyday practice." },
+    medium = { name = "Medium", hint = "A bit harder. Ready to stretch?" },
+    challenge = { name = "Challenge yourself", hint = "Tough questions in the style of the OC and selective tests." },
+}
+local PRAISE = { "Brilliant!", "Great job!", "You got it!", "Super smart!", "Awesome!", "Nailed it!", "Fantastic!", "Way to go!" }
+local PRAISE_ICON = { "party_popper", "glowing_star", "thumbs_up", "hundred_points", "sparkling_heart" }
+local NUDGE = { "So close! Have another go.", "Nearly! Try once more.", "Good thinking. Try again!" }
+local LETTERS = { "A", "B", "C", "D" }
+local GOALS = { 5, 10, 15, 20 }
+local PER_PAGE = 12
+
+local App = InputContainer:extend{
+    covers_fullscreen = true,
+    path = nil,          -- plugin folder, for data and pictures
+    from_launcher = false, -- opened from its own Library icon: closing exits to the Kindle
+}
+
+function App:init()
+    self.dimen = Geom:new{ x = 0, y = 0, w = Screen:getWidth(), h = Screen:getHeight() }
+    self.store = Store.open()
+    if Device:hasKeys() then self.key_events.Close = { { Device.input.group.Back } } end
+    self:home()
+end
+
+-- ------------------------------------------------------------------ frame --
+
+function App:icon(name, size)
+    return UI.image(string.format("%s/art/icons/%s.png", self.path, name), size)
+end
+
+function App:confetti(width)
+    return UI.banner(self.path .. "/art/icons/confetti.png", width, math.floor(width * 0.18))
+end
+
+function App:card_image(id, size)
+    return UI.image(string.format("%s/art/cards/%s.png", self.path, id or "back"), size)
+end
+
+--- Show a screen. build(width) returns its content; if that is taller than
+-- the screen it is rebuilt narrower (room for a scrollbar) and scrolls.
+function App:show(title, build, refresh)
+    local bar = TitleBar:new{
+        fullscreen = true, width = Screen:getWidth(), align = "left", title = title,
+        title_face = Font:getFace("smalltfont", 24), close_callback = function() self:close() end,
+        show_parent = self,
+    }
+    local room = Screen:getHeight() - bar:getSize().h - 2 * UI.GAP
+    local width = UI.page_width()
+    local body = build(width)
+    self.scrolls = body:getSize().h > room
+    if self.scrolls then
+        body = ScrollableContainer:new{
+            dimen = Geom:new{ w = width, h = room }, show_parent = self,
+            build(width - ScrollableContainer:getScrollbarWidth()),
+        }
+    end
+    self[1] = FrameContainer:new{
+        width = Screen:getWidth(), height = Screen:getHeight(), padding = 0, bordersize = 0,
+        background = Blitbuffer.COLOR_WHITE,
+        VerticalGroup:new{ align = "center", bar, UI.space(), body },
+    }
+    UIManager:setDirty(self, refresh or "flashui")
+end
+
+function App:close()
+    self.store:save()
+    UIManager:close(self)
+    if self.from_launcher then
+        UIManager:nextTick(function() UIManager:broadcastEvent(Event:new("Exit")) end)
+    end
+end
+
+function App:onClose()
+    self:close()
+    return true
+end
+
+function App:tell(text)
+    UIManager:show(InfoMessage:new{ text = text, timeout = 4 })
+end
+
+--- A big picture button.
+function App:tile(icon, label, width, callback, o)
+    o = o or {}
+    local inner = width - 2 * UI.px(10)
+    local content = UI.column(
+        o.image or self:icon(icon, UI.px(o.icon_size or 64)),
+        UI.space(UI.px(4)),
+        UI.para(label, inner, { size = o.size or 21, bold = true, align = "center" })
+    )
+    return UI.tappable(UI.box(content, width, { padding = UI.px(10), border = UI.px(2) }), callback)
+end
+
+--- A low picture button: picture on the left, words on the right.
+function App:wide_tile(icon, label, width, callback, image)
+    local pic = UI.px(50)
+    local inner = width - pic - UI.HGAP - 2 * UI.px(10) - 2 * UI.px(2)
+    return UI.tappable(UI.box(HorizontalGroup:new{ align = "center",
+        image or self:icon(icon, pic), HorizontalSpan:new{ width = UI.HGAP },
+        UI.para(label, inner, { size = 19, bold = true }),
+    }, width, { padding = UI.px(10), border = UI.px(2) }), callback)
+end
+
+-- ------------------------------------------------------------------- home --
+
+function App:hoot_says()
+    local d, today = self.store.data, self.store:today()
+    local goal = d.settings.daily_goal
+    if d.packs.ready > 0 then
+        return "Hoot! You have a card pack waiting. Open it!"
+    elseif today.answered == 0 then
+        return "Hoot hoot! Ready to learn something new today?"
+    elseif today.answered < goal then
+        local left = goal - today.answered
+        return string.format("Hoot! %d more question%s to reach today's goal.", left, left == 1 and "" or "s")
+    end
+    return "Hoot! Today's goal is done. You're a superstar!"
+end
+
+function App:home()
+    local d = self.store.data
+    local today = self.store:today()
+    local rank, next_rank = Rewards.rank(d.stars)
+    local mistakes = #self.store:mistakes()
+    self:show("Little Scholar", function(w)
+        local owl = UI.px(110)
+        local bubble = UI.box(UI.para(self:hoot_says(), w - owl - UI.HGAP - 2 * UI.px(16), { size = 21, bold = true }),
+            w - owl - UI.HGAP, { padding = UI.px(14) })
+        local hoot = HorizontalGroup:new{ align = "center", self:icon("owl", owl), HorizontalSpan:new{ width = UI.HGAP }, bubble }
+
+        local to_next = next_rank and string.format("%d more stars to become a %s", next_rank.stars - d.stars, next_rank.name)
+            or "You reached the top rank!"
+        local progress = next_rank and (d.stars - rank.stars) / (next_rank.stars - rank.stars) or 1
+        local inner = w - 2 * UI.px(16)
+        local stats = UI.box(UI.column(
+            UI.text(rank.name, { size = 25, bold = true }),
+            UI.space(UI.px(4)),
+            HorizontalGroup:new{ align = "center",
+                UI.text(string.format("★ %d", d.stars), { size = 21, bold = true }),
+                HorizontalSpan:new{ width = UI.px(24) },
+                self:icon("fire", UI.px(28)),
+                UI.text(string.format(" %d day%s", d.streak.current, d.streak.current == 1 and "" or "s"), { size = 21, bold = true }),
+                HorizontalSpan:new{ width = UI.px(24) },
+                UI.text(string.format("Today %d/%d", math.min(today.answered, d.settings.daily_goal), d.settings.daily_goal), { size = 21, bold = true }),
+            },
+            UI.space(UI.px(6)),
+            UI.bar(progress, inner),
+            UI.space(UI.px(2)),
+            UI.text(to_next, { size = 16, color = UI.GREY })
+        ), w, { padding = UI.px(12) })
+
+        local pack_label = d.packs.ready > 0 and string.format("Open a card pack! (%d)", d.packs.ready)
+            or string.format("Next card: %d to go", Store.PACK_EVERY - d.packs.progress)
+        local buddy = d.buddy and Rewards.card(d.buddy) and self:card_image(d.buddy, UI.px(50))
+        return UI.column(
+            hoot, UI.space(),
+            stats, UI.space(),
+            UI.button("▶  Today's mix: English, maths and thinking", w, function() self:start("mix") end, { height = 72, size = 23 }),
+            UI.space(),
+            UI.row(w, {
+                function(cw) return self:tile("open_book", "English", cw, function() self:subject("english") end, { icon_size = 80, size = 24 }) end,
+                function(cw) return self:tile("abacus", "Maths", cw, function() self:subject("math") end, { icon_size = 80, size = 24 }) end,
+                function(cw) return self:tile("brain", "Thinking", cw, function() self:subject("thinking") end, { icon_size = 80, size = 24 }) end,
+            }),
+            UI.space(),
+            UI.row(w, {
+                function(cw) return self:wide_tile("wrapped_gift", pack_label, cw, function() self:pack() end) end,
+                function(cw) return self:wide_tile("glowing_star", string.format("My cards %d/48", self.store:card_count()), cw,
+                    function() self:album(1) end, buddy) end,
+            }),
+            UI.space(),
+            UI.row(w, {
+                function(cw) return self:wide_tile("trophy", string.format("Trophies %d/%d", Rewards.trophy_count(self.store), #Rewards.TROPHIES), cw, function() self:trophies() end) end,
+                function(cw) return self:wide_tile("thinking_face", string.format("Fix mistakes (%d)", mistakes), cw, function()
+                    if mistakes == 0 then return self:tell("No mistakes to fix. Well done!") end
+                    self:start("mistakes")
+                end) end,
+            }),
+            UI.space(),
+            UI.button("⚙  Grown-ups: settings", w, function() self:settings() end, { size = 19, height = 48 })
+        )
+    end)
+end
+
+-- --------------------------------------------------------------- subjects --
+
+function App:subject(name)
+    local store = self.store
+    local year, level = store:year(name), store:level(name)
+    local topics, err
+    if name == "math" then topics = MathGen.units(year) else topics, err = Bank.units(self.path, name, year) end
+    if not topics then return self:tell("Could not load the questions: " .. tostring(err)) end
+    self:show(SUBJECT[name].name, function(w)
+        local half = math.floor((w - UI.HGAP) / 2)
+        local content = UI.column(
+            HorizontalGroup:new{ align = "center",
+                self:icon(SUBJECT[name].icon, UI.px(56)), HorizontalSpan:new{ width = UI.HGAP },
+                UI.text(string.format("Year %d · %s", year, LEVEL[level].name), { size = 26, bold = true }) },
+            UI.text(LEVEL[level].hint, { size = 18, color = UI.GREY, max_width = w }),
+            UI.space(),
+            UI.row(w, {
+                function(cw) return UI.button("Change year", cw, function() self:pick_year(name) end, { size = 20 }) end,
+                function(cw) return UI.button("Change level", cw, function() self:pick_level(name) end, { size = 20 }) end,
+            }),
+            UI.space(),
+            UI.button("▶  Mixed practice (all topics)", w, function() self:start("subject", name, "all") end, { height = 60, size = 23 })
+        )
+        if name == "math" then
+            table.insert(content, UI.space())
+            table.insert(content, UI.button("★  Brain teasers", w, function() self:start("puzzles") end, { height = 54, size = 22 }))
+        end
+        table.insert(content, UI.space())
+        for i = 1, #topics, 2 do
+            local row = { function(cw) return UI.button(topics[i].name, cw, function() self:start("subject", name, topics[i].id) end, { size = 19, height = 48 }) end }
+            if topics[i + 1] then
+                table.insert(row, function(cw) return UI.button(topics[i + 1].name, cw, function() self:start("subject", name, topics[i + 1].id) end, { size = 19, height = 48 }) end)
+            end
+            table.insert(content, #row == 2 and UI.row(w, row) or row[1](half))
+            table.insert(content, UI.space(UI.px(6)))
+        end
+        table.insert(content, UI.button("⌂  Home", w, function() self:home() end, { size = 20, height = 48 }))
+        return content
+    end)
+end
+
+function App:pick_level(name)
+    self:show(SUBJECT[name].name .. ": choose a level", function(w)
+        local content = UI.column()
+        for _, level in ipairs(Store.LEVELS) do
+            local current = self.store:level(name) == level
+            local inner = w - 2 * UI.px(16)
+            local option = UI.box(UI.column(
+                UI.text((current and "✓  " or "") .. LEVEL[level].name, { size = 26, bold = true, max_width = inner }),
+                UI.space(UI.px(4)),
+                UI.para(LEVEL[level].hint, inner, { size = 19, align = "center" })
+            ), w, { padding = UI.px(16), border = UI.px(current and 4 or 2) })
+            table.insert(content, UI.tappable(option, function()
+                self.store:set_level(name, level)
+                self:subject(name)
+            end))
+            table.insert(content, UI.space())
+        end
+        table.insert(content, UI.button("Back", w, function() self:subject(name) end, { size = 20, height = 48 }))
+        return content
+    end)
+end
+
+function App:pick_year(name)
+    self:show(SUBJECT[name].name .. ": choose a year", function(w)
+        local content = UI.column()
+        for year = 1, 6 do
+            local label = (self.store:year(name) == year and "✓  " or "") .. "Year " .. year
+            table.insert(content, UI.button(label, w, function() self.store:set_year(name, year); self:subject(name) end, { align = "left" }))
+            table.insert(content, UI.space())
+        end
+        table.insert(content, UI.button("Back", w, function() self:subject(name) end, { size = 20, height = 48 }))
+        return content
+    end)
+end
+
+-- ------------------------------------------------------------------ rounds --
+
+function App:start(kind, subject, unit)
+    local quiz, err = Quiz.new({ store = self.store, path = self.path }, kind, subject, unit)
+    if not quiz then return self:tell("Can't start: " .. tostring(err)) end
+    self.quiz, self.round = quiz, { kind = kind, subject = subject, unit = unit }
+    self.rank_before = Rewards.rank(self.store.data.stars).name
+    self:question()
+end
+
+function App:round_title()
+    local q = self.quiz
+    if q.kind == "mix" then return "Today's mix" end
+    if q.kind == "puzzles" then return "Brain teasers" end
+    if q.kind == "mistakes" then return "Fix my mistakes" end
+    return SUBJECT[q.subject].name
+end
+
+function App:quiz_header(w)
+    local q = self.quiz
+    local third = math.floor(w / 3)
+    return UI.column(
+        HorizontalGroup:new{ align = "center",
+            UI.center(UI.text(string.format("Question %d of %d", q.index, q:count()), { size = 19, bold = true }), third),
+            UI.center(HorizontalGroup:new{ align = "center", self:icon("fire", UI.px(28)),
+                UI.text(" " .. q.run .. " in a row", { size = 19, color = UI.GREY }) }, third),
+            UI.center(UI.text(string.format("★ %d", self.store.data.stars), { size = 19, bold = true }), third),
+        },
+        UI.space(UI.px(6)),
+        UI.bar((q.index - 1) / q:count(), w)
+    )
+end
+
+function App:question_box(q, w)
+    local inner = w - 2 * UI.px(18)
+    local tag = q.challenge and ("Brain teaser · " .. (q.competency or "")) or (q.unit_name or "")
+    local box = UI.column(UI.text(tag, { size = 17, color = UI.GREY, max_width = inner }), UI.space(UI.px(6)))
+    if q.passage and q.passage ~= "" then
+        table.insert(box, UI.box(UI.column(
+            UI.text("Read this", { size = 17, bold = true }), UI.space(UI.px(4)),
+            UI.para(q.passage, inner - 2 * UI.px(14), { size = 19 })
+        ), inner, { padding = UI.px(12) }))
+        table.insert(box, UI.space())
+    end
+    table.insert(box, UI.para(q.stem, inner, { size = 27, line_height = 0.35 }))
+    return UI.box(box, w, { padding = UI.px(18) })
+end
+
+function App:question()
+    self.choice, self.typed = nil, ""
+    self:draw_question("flashui")
+end
+
+function App:draw_question(refresh)
+    local q = self.quiz:current()
+    self:show(self:round_title(), function(w)
+        local content = UI.column(self:quiz_header(w), UI.space(), self:question_box(q, w), UI.space())
+        if q.answer_mode == "number" then
+            table.insert(content, self:keypad(q, w))
+        else
+            for i, option in ipairs(q.options) do
+                local chosen = self.choice == i
+                table.insert(content, UI.button((chosen and "▶ " or "") .. LETTERS[i] .. ".  " .. option, w, function()
+                    self.choice = i
+                    self:draw_question("ui")
+                end, { align = "left", height = 62, background = chosen and UI.LIGHT or nil }))
+                table.insert(content, UI.space())
+            end
+            table.insert(content, UI.button("Check my answer", w, function() self:mark(self.choice) end,
+                { height = 62, size = 24, enabled = self.choice ~= nil }))
+        end
+        return content
+    end, refresh)
+end
+
+function App:keypad(q, w)
+    local extra = q.answer_format == "decimal" and "." or (q.answer_format == "fraction" and "/" or "")
+    local shown = self.typed == "" and "?" or self.typed
+    if q.unit_hint == "$" then shown = "$" .. shown elseif q.unit_hint then shown = shown .. " " .. q.unit_hint end
+    local press = function(key)
+        return function()
+            if key == "del" then
+                self.typed = self.typed:sub(1, -2)
+            elseif #self.typed < 8 then
+                self.typed = self.typed .. key
+            end
+            self:draw_question("ui")
+        end
+    end
+    local keys = { "1", "2", "3", "4", "5", "6", "7", "8", "9", extra, "0", "del" }
+    local pad = UI.column(UI.box(UI.text("Your answer:  " .. shown, { size = 26, bold = true }), w, { padding = UI.px(10) }), UI.space())
+    for r = 0, 3 do
+        local row = {}
+        for c = 1, 3 do
+            local key = keys[r * 3 + c]
+            table.insert(row, function(cw)
+                local label = key == "del" and "⌫" or key
+                return UI.button(label == "" and " " or label, cw, label ~= "" and press(key) or nil,
+                    { size = 28, height = 62, enabled = label ~= "" })
+            end)
+        end
+        table.insert(pad, UI.row(w, row))
+        table.insert(pad, UI.space(UI.px(6)))
+    end
+    table.insert(pad, UI.button("Check my answer", w, function() self:mark(self.typed) end,
+        { height = 62, size = 24, enabled = self.typed ~= "" }))
+    return pad
+end
+
+local function answer_text(q)
+    if q.answer_mode == "number" then
+        local a = tostring(q.answer)
+        if q.unit_hint == "$" then return "$" .. a end
+        return a .. (q.unit_hint and (" " .. q.unit_hint) or "")
+    end
+    return LETTERS[q.answer] .. ". " .. (q.options[q.answer] or "")
+end
+
+function App:mark(value)
+    if value == nil then return end
+    self.result = self.quiz:answer(value)
+    self:feedback()
+end
+
+function App:feedback()
+    local r, q = self.result, self.result.question
+    self:show(self:round_title(), function(w)
+        local inner = w - UI.px(110) - UI.HGAP - 2 * UI.px(16)
+        local icon, title, lines
+        if r.right then
+            icon, title = PRAISE_ICON[math.random(#PRAISE_ICON)], PRAISE[math.random(#PRAISE)]
+            lines = { string.format("+%d ★", r.stars) }
+            if r.run > 0 and r.run % 5 == 0 then
+                icon = "fire"
+                table.insert(lines, string.format("%d in a row! Bonus stars!", r.run))
+            end
+        elseif r.can_retry then
+            icon, title, lines = "thinking_face", NUDGE[math.random(#NUDGE)], { "Read it again slowly. You can do it!" }
+        else
+            icon, title, lines = "light_bulb", "Let's learn this one", { "The answer is:  " .. answer_text(q) }
+        end
+        local text = UI.column(UI.text(title, { size = 30, bold = true, max_width = inner }))
+        for _, line in ipairs(lines) do
+            table.insert(text, UI.space(UI.px(4)))
+            table.insert(text, UI.para(line, inner, { size = 22, bold = true }))
+        end
+        if not r.can_retry and q.explain and q.explain ~= "" then
+            table.insert(text, UI.space(UI.px(8)))
+            table.insert(text, UI.para(q.explain, inner, { size = 19 }))
+        end
+        local message = UI.box(HorizontalGroup:new{ align = "center",
+            self:icon(icon, UI.px(110)), HorizontalSpan:new{ width = UI.HGAP }, text }, w, { padding = UI.px(16), border = UI.px(3) })
+        local content = UI.column(self:quiz_header(w), UI.space(), self:question_box(q, w), UI.space(), message, UI.space())
+        if r.can_retry then
+            table.insert(content, UI.row(w, {
+                function(cw) return UI.button("Try again", cw, function() self.quiz:retry(); self:question() end, { height = 62, size = 23 }) end,
+                function(cw) return UI.button("Show me", cw, function()
+                    self.quiz:give_up()
+                    self.result.can_retry = false
+                    self:feedback()
+                end, { height = 62, size = 23 }) end,
+            }))
+        else
+            local last = self.quiz.index >= self.quiz:count()
+            table.insert(content, UI.button(last and "See my results  ▶" or "Next question  ▶", w, function()
+                if self.quiz:next() then self:question() else self:results() end
+            end, { height = 62, size = 24 }))
+        end
+        return content
+    end)
+end
+
+function App:results()
+    local s = self.quiz:finish()
+    local trophies = Rewards.check_trophies(self.store)
+    local rank = Rewards.rank(self.store.data.stars).name
+    local icon = s.perfect and "trophy" or (s.right >= 7 and "glowing_star" or "flexed_biceps")
+    local headline = s.perfect and "Perfect round!" or (s.right >= 7 and "Great work!" or "Good effort. Keep going!")
+    self:show("Round complete", function(w)
+        local party = s.right >= 7 or rank ~= self.rank_before
+        local content = UI.column(
+            party and self:confetti(w) or UI.space(0),
+            self:icon(icon, UI.px(party and 120 or 150)), UI.space(),
+            UI.text(headline, { size = 32, bold = true, max_width = w }),
+            UI.space(),
+            UI.text(string.format("%d out of %d right first time", s.right, s.total), { size = 24 }),
+            UI.text(string.format("+%d stars this round", s.stars), { size = 24, bold = true }),
+            UI.space()
+        )
+        local extras = {}
+        if rank ~= self.rank_before then table.insert(extras, { "glowing_star", "New rank: " .. rank .. "!" }) end
+        if s.packs > 0 then table.insert(extras, { "wrapped_gift", s.packs == 1 and "You earned a card pack!" or string.format("You earned %d card packs!", s.packs) }) end
+        if s.fixed > 0 then table.insert(extras, { "flexed_biceps", string.format("You fixed %d mistake%s for good!", s.fixed, s.fixed == 1 and "" or "s") }) end
+        for _, t in ipairs(trophies) do table.insert(extras, { "1st_place_medal", "New trophy: " .. t.name }) end
+        for _, e in ipairs(extras) do
+            table.insert(content, UI.box(HorizontalGroup:new{ align = "center", self:icon(e[1], UI.px(56)),
+                HorizontalSpan:new{ width = UI.HGAP }, UI.para(e[2], w - UI.px(56) - UI.HGAP - 2 * UI.px(12), { size = 21, bold = true }) },
+                w, { padding = UI.px(12) }))
+            table.insert(content, UI.space())
+        end
+        if self.store.data.packs.ready > 0 then
+            table.insert(content, UI.button("Open my card pack  ▶", w, function() self:pack() end, { height = 66, size = 23 }))
+            table.insert(content, UI.space())
+        end
+        table.insert(content, UI.row(w, {
+            function(cw) return UI.button("Play again", cw, function()
+                local r = self.round
+                if r.kind == "mistakes" and #self.store:mistakes() == 0 then return self:home() end
+                self:start(r.kind, r.subject, r.unit)
+            end, { height = 60 }) end,
+            function(cw) return UI.button("⌂  Home", cw, function() self:home() end, { height = 60 }) end,
+        }))
+        return content
+    end)
+end
+
+-- ------------------------------------------------------------------- cards --
+
+function App:pack()
+    local ready = self.store.data.packs.ready
+    if ready <= 0 then
+        return self:tell(string.format("Answer %d more questions to earn your next card pack!", Store.PACK_EVERY - self.store.data.packs.progress))
+    end
+    self:show("Card pack", function(w)
+        return UI.column(
+            UI.space(UI.px(40)),
+            UI.text("A mystery card!", { size = 32, bold = true }),
+            UI.space(),
+            UI.tappable(self:card_image(nil, UI.px(320)), function() self:reveal() end),
+            UI.space(),
+            UI.text("Tap the card to open it", { size = 24 }),
+            UI.space(UI.px(40)),
+            UI.button("⌂  Home", w, function() self:home() end, { size = 20, height = 48 })
+        )
+    end)
+end
+
+function App:reveal()
+    local card, is_new = Rewards.open_pack(self.store)
+    if not card then return self:home() end
+    local new_trophies = Rewards.check_trophies(self.store)
+    self:show("Card pack", function(w)
+        local content = UI.column(
+            is_new and self:confetti(w) or UI.space(0),
+            UI.text(is_new and "NEW CARD!" or "You found another one!", { size = 32, bold = true }),
+            UI.space(),
+            UI.box(UI.column(
+                self:card_image(card.id, UI.px(is_new and 230 or 280)),
+                UI.text(card.name, { size = 28, bold = true, max_width = w }),
+                UI.text(Rewards.rarity_stars(card) .. "  " .. Rewards.RARITY[card.rarity].label, { size = 22 })
+            ), w, { padding = UI.px(16), border = UI.px(3) }),
+            UI.space(),
+            UI.box(UI.para("Did you know? " .. card.fact, w - 2 * UI.px(16), { size = 21 }), w, { padding = UI.px(16) }),
+            UI.space()
+        )
+        if not is_new then
+            table.insert(content, UI.text(string.format("+%d stars for a double", Rewards.DUPLICATE_STARS), { size = 22, bold = true }))
+            table.insert(content, UI.space())
+        end
+        for _, t in ipairs(new_trophies) do
+            table.insert(content, UI.text("New trophy: " .. t.name .. "!", { size = 22, bold = true }))
+            table.insert(content, UI.space())
+        end
+        local buttons = {}
+        if self.store.data.packs.ready > 0 then
+            table.insert(buttons, function(cw) return UI.button(string.format("Open another (%d)", self.store.data.packs.ready), cw, function() self:pack() end, { height = 60 }) end)
+        end
+        table.insert(buttons, function(cw) return UI.button("My cards", cw, function() self:album(1) end, { height = 60 }) end)
+        table.insert(buttons, function(cw) return UI.button("⌂  Home", cw, function() self:home() end, { height = 60 }) end)
+        table.insert(content, UI.row(w, buttons))
+        return content
+    end)
+end
+
+function App:album(page)
+    local cards, owned = Rewards.CARDS, self.store.data.cards
+    local pages = math.ceil(#cards / PER_PAGE)
+    page = math.max(1, math.min(pages, page))
+    self:show("My cards", function(w)
+        local content = UI.column(
+            UI.text(string.format("%d of %d cards collected", self.store:card_count(), #cards), { size = 24, bold = true }),
+            UI.space()
+        )
+        local first = (page - 1) * PER_PAGE
+        for r = 0, PER_PAGE / 3 - 1 do
+            local row = {}
+            for c = 1, 3 do
+                local card = cards[first + r * 3 + c]
+                if card then
+                    table.insert(row, function(cw)
+                        local have = (owned[card.id] or 0) > 0
+                        local label = (have and (card.name:gsub(" the .*", "")) or "???") .. "  " .. Rewards.rarity_stars(card)
+                        local cell = UI.column(
+                            self:card_image(have and card.id or nil, UI.px(86)),
+                            UI.text(label, { size = 16, bold = true, max_width = cw - UI.px(12) })
+                        )
+                        return UI.tappable(UI.box(cell, cw, { padding = UI.px(6) }), function()
+                            if have then self:card(card.id, page) else self:tell("Keep learning to find this card!") end
+                        end)
+                    end)
+                end
+            end
+            if #row > 0 then
+                while #row < 3 do table.insert(row, function(cw) return HorizontalSpan:new{ width = cw } end) end
+                table.insert(content, UI.row(w, row))
+                table.insert(content, UI.space())
+            end
+        end
+        table.insert(content, UI.row(w, {
+            function(cw) return UI.button("◀", cw, function() self:album(page - 1) end, { enabled = page > 1, size = 26 }) end,
+            function(cw) return UI.center(UI.text(string.format("Page %d of %d", page, pages), { size = 20 }), cw) end,
+            function(cw) return UI.button("▶", cw, function() self:album(page + 1) end, { enabled = page < pages, size = 26 }) end,
+        }))
+        table.insert(content, UI.space())
+        table.insert(content, UI.button("⌂  Home", w, function() self:home() end, { size = 20, height = 48 }))
+        return content
+    end)
+end
+
+function App:card(id, page)
+    local card = Rewards.card(id)
+    local d = self.store.data
+    self:show(card.name, function(w)
+        local is_buddy = d.buddy == id
+        return UI.column(
+            self:card_image(id, UI.px(340)),
+            UI.text(card.name, { size = 30, bold = true, max_width = w }),
+            UI.text(Rewards.rarity_stars(card) .. "  " .. Rewards.RARITY[card.rarity].label, { size = 22 }),
+            UI.text(string.format("You have %d", d.cards[id] or 0), { size = 19, color = UI.GREY }),
+            UI.space(),
+            UI.box(UI.para("Did you know? " .. card.fact, w - 2 * UI.px(16), { size = 22 }), w, { padding = UI.px(16) }),
+            UI.space(),
+            UI.button(is_buddy and "✓  This is my buddy" or "♥  Make this my buddy", w, function()
+                d.buddy = id
+                self.store:save()
+                self:card(id, page)
+            end, { height = 60, enabled = not is_buddy }),
+            UI.space(),
+            UI.button("◀  Back to my cards", w, function() self:album(page) end, { size = 20, height = 48 })
+        )
+    end)
+end
+
+-- ---------------------------------------------------------------- trophies --
+
+function App:trophies()
+    local d = self.store.data
+    self:show("Trophies", function(w)
+        local rank = Rewards.rank(d.stars)
+        local ladder = UI.column(UI.text("Scholar ranks", { size = 24, bold = true }), UI.space(UI.px(6)))
+        for _, r in ipairs(Rewards.RANKS) do
+            local mark = d.stars >= r.stars and (r == rank and "▶ " or "✓ ") or "   "
+            table.insert(ladder, UI.text(string.format("%s%s  (%d ★)", mark, r.name, r.stars),
+                { size = 20, bold = r == rank, color = d.stars >= r.stars and nil or UI.GREY }))
+        end
+        local content = UI.column(UI.box(ladder, w, { padding = UI.px(14) }), UI.space())
+        local inner = w - UI.px(56) - UI.HGAP - 2 * UI.px(12)
+        for _, t in ipairs(Rewards.TROPHIES) do
+            local got = d.trophies[t.id] ~= nil
+            local value = math.min(t.value(d, self.store), t.goal)
+            local text = UI.column(
+                UI.text(t.name, { size = 21, bold = true, max_width = inner }),
+                UI.para(t.text .. (got and "" or string.format("  (%d/%d)", value, t.goal)), inner, { size = 17, color = UI.GREY })
+            )
+            local pic = got and self:icon("1st_place_medal", UI.px(56)) or UI.center(UI.text("?", { size = 30, color = UI.GREY }), UI.px(56), UI.px(56))
+            table.insert(content, UI.box(HorizontalGroup:new{ align = "center", pic, HorizontalSpan:new{ width = UI.HGAP }, text },
+                w, { padding = UI.px(12) }))
+            table.insert(content, UI.space(UI.px(6)))
+        end
+        table.insert(content, UI.button("⌂  Home", w, function() self:home() end, { size = 20, height = 48 }))
+        return content
+    end)
+end
+
+-- ---------------------------------------------------------------- settings --
+
+function App:settings()
+    local s = self.store.data.settings
+    self:show("Settings (for grown-ups)", function(w)
+        local function count(subject)
+            local n = 0
+            for year = 1, 6 do
+                local bank = Bank.load(self.path, subject, year)
+                n = n + (bank and #bank.questions or 0)
+            end
+            return n
+        end
+        return UI.column(
+            UI.button(string.format("Daily goal: %d questions", s.daily_goal), w, function()
+                for i, g in ipairs(GOALS) do
+                    if g == s.daily_goal then s.daily_goal = GOALS[i % #GOALS + 1] break end
+                end
+                if not s.daily_goal then s.daily_goal = 10 end
+                self.store:save()
+                self:settings()
+            end, { align = "left" }),
+            UI.space(),
+            UI.button("Second try after a mistake: " .. (s.second_try and "On" or "Off"), w, function()
+                s.second_try = not s.second_try
+                self.store:save()
+                self:settings()
+            end, { align = "left" }),
+            UI.space(),
+            UI.para("Year and level are set on each subject's page.", w, { size = 18, color = UI.GREY }),
+            UI.space(),
+            UI.button("About Little Scholar", w, function()
+                UIManager:show(InfoMessage:new{ text = string.format(
+                    "Little Scholar\n\nEnglish: %d questions\nThinking skills: %d questions\nMaths: new questions every time\n48 animal cards to collect\n\nWorks fully offline. Progress is saved only on this Kindle.",
+                    count("english"), count("thinking")) })
+            end, { align = "left" }),
+            UI.space(),
+            UI.button("Reset all progress", w, function()
+                UIManager:show(ConfirmBox:new{
+                    text = "Delete all stars, cards, trophies and streaks?\n\nThis can't be undone.",
+                    ok_text = "Delete everything", cancel_text = "Cancel",
+                    ok_callback = function() self.store:reset(); self:settings() end,
+                })
+            end, { align = "left" }),
+            UI.space(),
+            UI.button("⌂  Home", w, function() self:home() end, { size = 20, height = 48 })
+        )
+    end)
+end
+
+return App

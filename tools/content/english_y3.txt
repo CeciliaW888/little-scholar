@@ -1,0 +1,162 @@
+// Year 3 English. Challenge items lean towards OC Reading style:
+// inference, vocabulary in context, author's purpose.
+
+@sounds normal
+Which word has the prefix "un-"?|unlock|under|uncle|until|Un- means "not" or "undo". Unlock means to undo a lock.
+What does the prefix "re-" mean in "rebuild"?|again|not|before|under|Rebuild means build again.
+Which word has the suffix "-ful"?|helpful|fully|full|fuel|Helpful is help + ful.
+Which word has three syllables?|holiday|happy|hello|hockey|Hol-i-day has three syllables.
+In which word does "ou" sound like "ow" in "cow"?|cloud|could|soup|tough|Cloud has the ow sound.
+Which word rhymes with "flight"?|kite|fit|flat|feet|Flight and kite both have the long i sound with t.
+Which word has the "air" sound, like in "chair"?|stairs|stars|stores|steers|Stairs has the air sound.
+Which letters make the "k" sound at the end of "magic"?|c|g|ic|m|The c makes the k sound.
+
+@sounds medium
+What does the prefix "pre-" mean in "preview"?|before|after|again|not|A preview is a look before.
+Which word means "not possible"?|impossible|unpossible|dispossible|nonpossible|Im- is used before p: impossible.
+What does the suffix "-less" mean in "careless"?|without|full of|again|more|Careless means without care.
+Which word has a suffix that means "a person who"?|teacher|teaching|teaches|teach|The -er in teacher means a person who teaches.
+In which word does "ch" sound like "sh"?|chef|chop|chin|much|Chef comes from French, so ch sounds like sh.
+In which word does "y" sound like long "i"?|fly|yes|happy|yellow|In fly, y sounds like a long i.
+In which word does "y" sound like "ee"?|funny|cry|why|sky|At the end of funny, y sounds like ee.
+Which word has a silent "k"?|knot|kite|kick|kangaroo|The k in knot is silent.
+What does "bi" mean in "bicycle"?|two|one|wheel|ride|Bi- means two: a bicycle has two wheels.
+
+@sounds challenge
+What does the prefix "mis-" mean in "misunderstand"?|wrongly|again|before|very|To misunderstand is to understand wrongly.
+What does "tri" mean in "triangle" and "tricycle"?|three|two|four|many|Tri- means three.
+What does "auto" mean in "autograph"?|self|car|fast|write|Auto- means self: an autograph is your own signature.
+Which word has the root "port", which means "carry"?|transport|portion|portrait|important|Transport means carry across.
+Which suffix turns "kind" into a noun?|-ness|-ly|-er|-est|Kindness is a noun.
+Which word has a "ph" that sounds like "f"?|alphabet|uphill|shepherd|haphazard|In alphabet, ph sounds like f. In the others, p and h are separate sounds.
+Which word is stressed on the second syllable?|giraffe|garden|tiger|monkey|We say gi-RAFFE.
+Which spelling makes the long "e" sound in "receive"?|ei|ie|ee|ea|After c, we often write ei: receive.
+
+@spelling normal
+daughter|dorter|dauter|dawter|Her daughter is five.
+these|theez|theese|thees|These are my shoes.
+special|speshal|spesial|specal|Today is a special day.
+around|arownd|arond|aroond|We walked around the lake.
+Wednesday|Wensday|Wednsday|Wendesday|Sport is on Wednesday.
+earth|erth|urth|eath|We live on planet Earth.
+heard|herd|hurd|heared|I heard a noise.
+quiet|quite|quiette|kwiet|Please be quiet in the library.
+
+@spelling medium
+remember|rember|remeber|remembre|I remember your name.
+breakfast|brekfast|breckfast|brakefast|I eat cereal for breakfast.
+piece|peice|peese|pece|Can I have a piece of cake?
+business|buisness|bizness|busyness|Dad runs a small business.
+medicine|medecine|medisine|meddicine|The doctor gave me some medicine.
+answered|anserd|answerd|arnswered|She answered the question.
+neighbour|nieghbour|naybour|neighbor|Our neighbour has a dog.
+interesting|intresting|interisting|intristing|That is an interesting story.
+guess|gess|guss|gues|Can you guess my age?
+
+@spelling challenge
+Which word is spelled correctly?|necessary|neccessary|necesary|nesessary|Necessary has one c and two s's.
+Which word is spelled correctly?|occasionally|ocasionally|occassionally|occasionaly|Occasion + al + ly = occasionally.
+Which word is spelled correctly?|disappear|dissapear|disapear|dissappear|Dis + appear = disappear.
+Which word is spelled correctly?|government|goverment|govenment|governmint|Govern + ment = government.
+Which word is spelled correctly?|knowledge|knowlege|nowledge|knowledg|Know + ledge = knowledge.
+Which word is spelled correctly?|guard|gaurd|gard|guarde|The u after g keeps the g hard.
+Which word is spelled correctly?|thorough|thurough|thorogh|throrough|Thorough means careful and complete.
+Which word is spelled correctly?|rhythm|rythm|rhythym|rhytm|Rhythm has no normal vowels.
+
+@words normal
+What is the opposite of "generous"?|selfish|kind|giving|happy|Generous people share. Selfish people do not.
+What is the opposite of "shallow"?|deep|wide|wet|narrow|Shallow water is not deep.
+Which word means the same as "difficult"?|hard|easy|soft|simple|Difficult means hard.
+Which word means the same as "correct"?|right|wrong|unsure|careless|Correct means right.
+Which word means the same as "shut"?|close|open|push|break|Shut means close.
+What is the opposite of "arrive"?|leave|come|reach|enter|Leave is the opposite of arrive.
+Which word means the same as "gift"?|present|party|parade|card|A gift is a present.
+Which word means "a very large town"?|city|village|farm|street|A city is a very large town.
+
+@words medium
+What does "cautious" mean?|careful|careless|brave|cheerful|A cautious person is careful.
+What does "cooperate" mean?|work together|argue|compete|leave early|To cooperate is to work together.
+What does "drowsy" mean?|sleepy|thirsty|grumpy|dizzy|Drowsy means sleepy.
+What does "vanish" mean?|disappear|appear|shine|grow|To vanish is to disappear.
+Which word means "to make something better"?|improve|ignore|damage|repeat|To improve is to make better.
+Which word is closest in meaning to "glance"?|a quick look|a long stare|a loud shout|a big smile|A glance is a quick look.
+What does "pause" mean?|stop for a short time|go faster|start again|give up|A pause is a short stop.
+What does "fierce" mean?|wild and frightening|gentle|tiny|clumsy|A fierce dog might bite.
+Which word fits?\nA group of fish is a ___.|school|class|herd|crowd|A group of fish is called a school.
+
+@words challenge
+What does "reluctant" mean?|not wanting to do something|very keen|in a hurry|very proud|A reluctant helper does not really want to help.
+What does "abundant" mean?|plentiful|rare|empty|small|Abundant means there is lots of it.
+What does "fortunate" mean?|lucky|unlucky|famous|rich|Fortunate means lucky.
+What does "it's raining cats and dogs" mean?|It is raining heavily.|Animals are falling.|It is a little wet.|Pets are outside.|This saying means it is raining very hard.
+What does "a piece of cake" mean?|very easy|very tasty|very small|very sweet|If something is a piece of cake, it is easy.
+Which word is the odd one out: sprint, dash, race, stroll?|stroll|sprint|dash|race|A stroll is a slow walk. The others are fast.
+What does "ancient" mean in "ancient ruins"?|very old|very large|very new|very far|Ancient means from long ago.
+What does "transparent" mean?|see-through|very dark|shiny|coloured|You can see through something transparent, like glass.
+Which word is a synonym of "brave"?|courageous|cowardly|careful|curious|Courageous means brave.
+
+@grammar normal
+Choose the right word.\nThey ___ playing outside.|were|was|is|be|They is plural, so use were.
+Which sentence is a command?|Close the door.|The door is closed.|Is the door closed?|I closed the door.|A command tells someone to do something.
+Choose the right word.\nShe is the ___ runner in our class.|fastest|faster|most fast|fastly|Use -est to compare more than two.
+Which word is a pronoun?|they|team|tall|tomorrow|They takes the place of names.
+Choose the right word.\nI have ___ my lunch.|eaten|ate|eat|eated|With have, use eaten.
+Which word is an adverb?|carefully|careful|care|cared|Carefully tells how.
+Choose the right word.\nThe two boys ___ friends.|are|is|am|was|Two boys are.
+Which word is a verb?|explore|explorer|explorers|exploration|Explore is a doing word.
+
+@grammar medium
+Which sentence uses an apostrophe to show ownership?|The dog's bone was buried.|The dogs bone was buried.|The dog's were barking.|The dogs' is barking.|The bone belongs to the dog: dog's.
+Which word is a contraction of "do not"?|don't|dont'|do'nt|didn't|Don't is short for do not.
+Choose the right word.\nNeither Sam nor Ben ___ here.|is|are|were|be|With neither...nor and single people, use is.
+Which sentence is in the future tense?|I will visit Gran.|I visited Gran.|I am visiting Gran.|I visit Gran.|Will shows the future.
+Choose the right word.\nI ___ swimming every Saturday.|go|goes|went|gone|Every Saturday is a habit in the present: I go.
+Which sentence is punctuated correctly?|"Where are you going?" asked Mum.|"Where are you going," asked Mum?|"Where are you going" asked Mum.|Where are you going? "asked Mum."|The question mark goes inside the speech marks.
+Which group of words is a noun group?|the big red kite|ran very fast|under the bed|and then|A noun group is built around a noun: kite.
+Choose the right word.\nThe team ___ won the cup.|has|have|are|were|A team is one group, so we use has.
+
+@grammar challenge
+Choose the right word.\nWho's / Whose bag is this?|Whose|Who's|Who is|Whos|Whose asks who owns something.
+Which sentence is correct?|You're going to love it.|Your going to love it.|Youre going to love it.|You'r going to love it.|You're is short for you are.
+Choose the right word.\nThe children put on ___ hats.|their|there|they're|thier|Their means belonging to them.
+Which word is a preposition?|beneath|beautiful|because|became|Beneath tells where something is.
+Which part of this sentence is the main clause?\nWhen the bell rang, the children lined up.|the children lined up|When the bell rang|the bell rang, the|When the|The main clause makes sense on its own.
+Choose the right word.\nThe cake was shared ___ the three of us.|among|between|beside|beneath|Use among for more than two.
+Which sentence uses a comma correctly after an opening phrase?|After lunch, we played cricket.|After, lunch we played cricket.|After lunch we, played cricket.|After lunch we played, cricket.|The comma comes after the opening phrase.
+Which word is the subject of this sentence?\nThe hungry possum ate the fruit.|possum|ate|fruit|hungry|The possum is doing the eating.
+
+@reading normal
+#Josh found a baby bird on the footpath. It had fallen from its nest. Josh did not touch it. Instead, he ran to get his mum. She called a wildlife carer, who came to collect the bird and look after it.
+Where did Josh find the bird?|on the footpath|in a tree|at school|in the garden shed|He found it on the footpath.
+What did Josh do first?|ran to get his mum|picked up the bird|put it back in the nest|gave it water|Josh did not touch it. He ran to get his mum.
+Who looked after the bird?|a wildlife carer|Josh|Josh's teacher|a vet nurse|A wildlife carer came to collect it.
+#The school fete was on Saturday. Year 3 ran the cake stall. They sold cupcakes, lamingtons and Anzac biscuits. By lunchtime, everything was gone and they had raised $240 for the library.
+What did Year 3 run?|the cake stall|the toy stall|the games|the barbecue|Year 3 ran the cake stall.
+What was the money for?|the library|a school trip|new sports gear|the canteen|They raised $240 for the library.
+When did they run out of food?|by lunchtime|at the end of the day|in the morning|on Sunday|By lunchtime, everything was gone.
+
+@reading medium
+#Uluru is a huge sandstone rock in the Northern Territory. It is a sacred place for the Anangu people, who have lived in the area for tens of thousands of years. At sunset, the rock seems to change colour, glowing orange and then deep red. Since 2019, visitors have not been allowed to climb it, out of respect for the Anangu.
+Why is climbing Uluru no longer allowed?|out of respect for the Anangu people|because it is too slippery|because it is too hot|because the rock is breaking|Climbing stopped out of respect for the Anangu.
+What happens at sunset?|The rock seems to change colour.|The park closes.|The rock gets bigger.|People climb it.|At sunset it glows orange then red.
+What does "sacred" mean?|very special and holy|very old|very dangerous|very large|A sacred place is holy and deeply respected.
+#Grace had practised her speech every night for a week. But when she stood up in front of the class, her mind went blank. She looked at her palm cards, took a slow breath, and began again. By the end, her classmates were clapping.
+What does "her mind went blank" mean?|She could not remember what to say.|She fell asleep.|She felt sick.|She was bored.|Her mind went blank means she forgot everything.
+What helped Grace start again?|looking at her cards and breathing slowly|her teacher speaking for her|leaving the room|a drink of water|She looked at her cards and took a slow breath.
+What does the clapping tell us?|Her speech went well.|The speech was too long.|The class was bored.|It was home time.|Clapping shows they enjoyed it.
+
+@reading challenge
+#The old lighthouse had not been used for years. Its paint was peeling and seagulls nested on the railings. But every night, Mr Harlow still climbed the 112 steps to polish the great lamp. "You never know," he would say, "when a ship might need it."
+What can you tell about Mr Harlow?|He is loyal to his old job.|He is lazy.|He is afraid of the dark.|He does not like ships.|He still cares for the lamp although it is not used.
+Why does the writer mention the peeling paint?|to show the lighthouse has been neglected|to describe the colour|to show it was just painted|to show Mr Harlow is a painter|Peeling paint shows no one looks after the building.
+What does "You never know" suggest Mr Harlow hopes?|The lighthouse might be useful again.|He will find treasure.|Seagulls will leave.|He can sell the lighthouse.|He wants to be ready in case a ship needs the light.
+Which word best describes the mood of the passage?|quiet and a little lonely|loud and exciting|scary|funny|An old man alone in an unused lighthouse feels quiet and lonely.
+#Platypuses are so strange that when the first one was sent to England in 1799, scientists thought it was a joke. They thought someone had sewn a duck's bill onto a beaver's body! The platypus is one of only a few mammals that lay eggs. Males have a poisonous spur on their back legs.
+Why did scientists think the platypus was a joke?|It looked like parts of different animals.|It was very small.|It could talk.|It arrived on April Fools' Day.|It seemed to have a duck's bill on a beaver's body.
+Which fact makes the platypus unusual for a mammal?|It lays eggs.|It has fur.|It swims.|It has legs.|Most mammals give birth to live young.
+What is the main purpose of this passage?|to inform readers about an unusual animal|to persuade people to buy a pet|to tell a funny story about scientists|to explain how to find a platypus|It gives facts about the platypus.
+#"I'm not scared of anything," boasted Kai, as the group walked into the haunted house at the show. A skeleton dropped from the ceiling. Kai grabbed his sister's arm so tightly she squealed. "I was just checking you were okay," he muttered, his cheeks turning pink.
+What does Kai's reaction show?|He was more scared than he admitted.|He was worried about his sister.|He was not scared at all.|He wanted to leave the show.|He grabbed her arm in fright, then made an excuse.
+Why were Kai's cheeks turning pink?|He was embarrassed.|He was cold.|He had been running.|He was sunburnt.|People's cheeks go pink when they are embarrassed.
+What does "boasted" mean?|said proudly to show off|whispered|asked|cried|To boast is to brag.
+Which word best describes Kai at the start?|confident|sleepy|kind|confused|He boasted that nothing scared him.

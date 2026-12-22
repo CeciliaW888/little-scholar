@@ -1,0 +1,161 @@
+// Year 4 English. Challenge items follow OC Reading: inference, tone,
+// vocabulary in context, author's purpose, comparing texts.
+
+@sounds normal
+What does the prefix "dis-" mean in "dislike"?|not|again|very|before|Dislike means not like.
+Which word has the suffix "-ment"?|enjoyment|mention|moment|cement|Enjoy + ment = enjoyment.
+What does the suffix "-able" mean in "washable"?|can be|full of|without|before|Washable means it can be washed.
+Which word has four syllables?|caterpillar|butterfly|ladybird|dragonfly|Cat-er-pil-lar has four syllables. The others have three.
+What does "sub" mean in "submarine"?|under|over|across|around|Sub- means under: a submarine goes under the sea.
+What does "inter" mean in "international"?|between|inside|against|after|International means between nations.
+What does the suffix "-ish" mean in "greenish"?|a bit|very|not|too|Greenish means a bit green.
+Which word is made from "happy" with a suffix?|happiness|unhappy|happen|chapter|Happy + ness = happiness (y changes to i).
+
+@sounds medium
+What does "tele" mean in "telescope" and "telephone"?|far|small|loud|close|Tele- means far.
+What does "micro" mean in "microscope"?|very small|very big|very old|very bright|A microscope lets you see very small things.
+What does the root "graph" mean?|write or draw|hear|see|carry|Graph means write: autograph, paragraph.
+Which word means "the opposite of legal"?|illegal|unlegal|dislegal|inlegal|Il- is used before l: illegal.
+Which word means "not responsible"?|irresponsible|unresponsible|disresponsible|imresponsible|Ir- is used before r.
+What does "aqua" mean in "aquarium"?|water|fish|glass|blue|Aqua means water.
+What does "geo" mean in "geography"?|earth|stone|map|sea|Geo means earth.
+What does "-ology" mean in "biology"?|the study of|fear of|a lover of|against|Biology is the study of living things.
+
+@sounds challenge
+What does "chrono" mean in "chronological"?|time|colour|order|story|Chrono means time: in time order.
+What does "bene" mean in "benefit" and "benevolent"?|good|bad|many|before|Bene means good.
+What does "mal" mean in "malfunction"?|badly|again|many|half|A malfunction is when something works badly.
+What does "phobia" mean in "arachnophobia"?|fear of|love of|study of|food of|Arachnophobia is a fear of spiders.
+What does "omni" mean in "omnivore"?|all|meat|plants|one|An omnivore eats all kinds of food.
+What does "spect" mean in "inspect" and "spectator"?|look|hear|speak|carry|Spect means look.
+Which word has the root "dict", meaning "say"?|predict|direct|district|addict|To predict is to say before it happens.
+What does "circum" mean in "circumference"?|around|across|half|through|The circumference is the distance around a circle.
+
+@spelling normal
+Which word is spelled correctly?|actually|actualy|acctually|actully|Actual + ly = actually.
+Which word is spelled correctly?|probably|probly|probabley|probaly|Probable + ly = probably.
+Which word is spelled correctly?|library|libary|liberry|librery|Say all the sounds: li-brar-y.
+Which word is spelled correctly?|imagine|imagin|immagine|imajine|Imagine ends in -ine.
+Which word is spelled correctly?|important|importent|inportant|importint|Important ends in -ant.
+Which word is spelled correctly?|minute|minit|minnute|minite|A minute is 60 seconds.
+Which word is spelled correctly?|forward|foward|forword|fourward|Forward has two r's.
+Which word is spelled correctly?|natural|nateral|naturel|natral|Nature + al = natural.
+
+@spelling medium
+Which word is spelled correctly?|occasion|ocasion|occassion|ocassion|Occasion has two c's and one s.
+Which word is spelled correctly?|disappoint|dissapoint|disapoint|dissappoint|Dis + appoint = disappoint.
+Which word is spelled correctly?|beginning|begining|beggining|beginnig|Double the n before -ing: beginning.
+Which word is spelled correctly?|definitely|definately|definitly|defenitely|Think of "finite" inside definitely.
+Which word is spelled correctly?|embarrass|embarass|embaress|embbarass|Embarrass has double r and double s.
+Which word is spelled correctly?|tomorrow|tommorow|tomorow|tommorrow|Tomorrow has one m and two r's.
+Which word is spelled correctly?|seize|sieze|seeze|seaze|Seize breaks the "i before e" rule.
+Which word is spelled correctly?|grammar|grammer|gramar|grammor|Grammar ends in -ar.
+Which word is spelled correctly?|address|adress|addres|adres|Address has double d and double s.
+
+@spelling challenge
+Which word is spelled correctly?|accommodation|accomodation|acommodation|accommodasion|Accommodation has double c and double m.
+Which word is spelled correctly?|conscience|conshience|concience|consience|Con + science = conscience.
+Which word is spelled correctly?|mischievous|mischievious|mischevous|mischeivous|It has three syllables: mis-chie-vous.
+Which word is spelled correctly?|privilege|priviledge|privelege|privilige|There is no d in privilege.
+Which word is spelled correctly?|occurrence|occurence|ocurrence|occurrance|Occurrence has double c and double r.
+Which word is spelled correctly?|parliament|parliment|parlament|parlaiment|Parliament has a silent i.
+Which word is spelled correctly?|recommend|reccommend|recomend|reccomend|One c, two m's.
+Which word is spelled incorrectly?|reccieve|believe|achieve|ceiling|It should be receive: e before i after c.
+
+@words normal
+What is the opposite of "victory"?|defeat|win|prize|race|A defeat is a loss.
+What is the opposite of "expand"?|shrink|grow|stretch|spread|To shrink is to get smaller.
+Which word means the same as "purchase"?|buy|sell|borrow|lend|To purchase is to buy.
+Which word means the same as "rapid"?|fast|slow|steady|calm|Rapid means fast.
+Which word means the same as "assist"?|help|ask|stop|watch|To assist is to help.
+What is the opposite of "permanent"?|temporary|lasting|stable|forever|Temporary means for a short time.
+What is the opposite of "accept"?|refuse|agree|receive|allow|To refuse is to say no.
+Which word means "a person who writes books"?|author|editor|reader|printer|An author writes books.
+
+@words medium
+What does "anxious" mean?|worried|excited|bored|calm|Anxious means worried.
+What does "hesitate" mean?|pause before doing something|rush ahead|give up|forget|To hesitate is to pause because you are unsure.
+What does "eager" mean?|keen|tired|nervous|lazy|An eager person really wants to do something.
+What does "drought" mean?|a long time without rain|a big flood|a strong wind|a cold winter|A drought is a long dry spell.
+What does "inspect" mean?|look at closely|walk past|throw out|paint over|To inspect is to look carefully.
+What does "gigantic" mean?|extremely large|very small|very fast|very loud|Gigantic means huge.
+What does "to let the cat out of the bag" mean?|to reveal a secret|to free a pet|to make a mess|to go shopping|It means to give away a secret.
+What does "under the weather" mean?|feeling sick|feeling cold|outside in the rain|very happy|If you are under the weather, you are unwell.
+Which word means the same as "observe"?|watch|ignore|touch|hide|To observe is to watch carefully.
+
+@words challenge
+What does "meticulous" mean?|very careful about details|very messy|very fast|very loud|A meticulous person checks every detail.
+What does "ominous" mean?|suggesting something bad will happen|very happy|very funny|ordinary|Ominous clouds suggest a storm is coming.
+What does "resilient" mean?|able to recover from difficulty|easy to break|always sad|very shy|A resilient person bounces back.
+What does "frugal" mean?|careful with money|wasteful|generous|greedy|A frugal person does not waste money.
+What does "the ball is in your court" mean?|It is your turn to decide.|You are playing tennis.|You lost the ball.|You are in trouble.|It means the next move is yours.
+Which word is closest in meaning to "dilapidated"?|falling apart|brand new|freshly painted|crowded|A dilapidated house is run-down.
+What does "elated" mean?|extremely happy|very sad|very tired|very scared|Elated means overjoyed.
+"Persevere" is to "give up" as "remember" is to ...|forget|recall|repeat|record|Persevere and give up are opposites; so are remember and forget.
+What does "jubilant" mean?|joyful and celebrating|angry|worried|sleepy|The jubilant crowd cheered the win.
+
+@grammar normal
+Choose the right word.\nShe ___ her homework before dinner.|finished|finish|finishing|finishes it|Finished is the simple past.
+Which sentence is correct?|The puppies are playing.|The puppies is playing.|The puppies am playing.|The puppies be playing.|Puppies are.
+Which word is an adjective in this sentence?\nThe ancient tree stood tall.|ancient|tree|stood|the|Ancient describes the tree.
+Choose the right word.\nThis is ___ best day ever!|the|a|an|this|We say "the best".
+Which word is a conjunction?|unless|under|unlock|unkind|Unless joins two ideas: "Unless it rains, we'll go."
+Choose the right word.\nMy dad and I ___ to the footy.|went|goes|gone|going|My dad and I went.
+Which sentence is a question?|Have you seen my keys?|I have seen your keys.|See my keys.|My keys are lost.|It asks something.
+Which word is a noun?|happiness|happy|happily|happier|Happiness is a thing (an idea), so it is a noun.
+
+@grammar medium
+Which sentence uses the apostrophe correctly?|The two boys' bikes were new.|The two boy's bikes were new.|The two boys bike's were new.|The two boys's bikes were new.|For a plural ending in s, put the apostrophe after the s.
+Choose the right word.\nIf I ___ a bird, I would fly.|were|was|am|be|After "if" for an imaginary idea, use were.
+Which sentence is in the present continuous tense?|She is reading.|She read.|She reads.|She will read.|Is reading is happening right now.
+Which word is a modal verb that shows something is certain?|must|might|could|may|Must shows high certainty.
+Choose the correct pair.\nThe dog ___ wagging ___ tail.|is, its|is, it's|its, is|it's, its|The dog is wagging its (belonging to it) tail.
+Which sentence has a relative clause?|The girl who won the race is my friend.|The girl won the race.|My friend won.|She is fast.|"Who won the race" tells us which girl.
+Which word is an adverb of time?|yesterday|yellow|yawn|young|Yesterday tells when.
+Choose the right word.\nThe news ___ good.|is|are|were|be|News is singular.
+
+@grammar challenge
+Which sentence is written in the passive voice?|The window was broken by the ball.|The ball broke the window.|The ball is breaking the window.|The ball will break the window.|In the passive, the thing affected comes first.
+Which word is the verb in this sentence?\nAfter the storm, the creek flooded the road.|flooded|storm|creek|road|Flooded is the action.
+Which sentence uses a colon correctly?|Bring three things: a hat, a drink and a snack.|Bring: three things a hat, a drink and a snack.|Bring three: things a hat, a drink and a snack.|Bring three things a hat: a drink and a snack.|A colon can introduce a list.
+Choose the right word.\nEach of the players ___ a medal.|gets|get|getting|have got|Each means every single one, so use gets.
+Which sentence avoids repeating the noun by using a pronoun?|Mia lost her hat, but she found it.|Mia lost Mia's hat, but Mia found the hat.|Mia lost hat, Mia found hat.|Mia lost a hat, but Mia found Mia's hat.|Her, she and it replace the nouns.
+Which sentence is correct?|Fewer people came this year.|Less people came this year.|Lesser people came this year.|Fewest people came this year than last.|Use fewer for things you can count.
+Choose the right word.\nThe prize will be shared ___ Sam and me.|between|among|within|beside|Use between for two.
+Which is a complex sentence?|While we waited, the rain stopped.|We waited and the rain stopped.|We waited.|The rain stopped suddenly.|It has a main clause and a dependent clause.
+
+@reading normal
+#Every Saturday morning, Ruby and her dad go to the farmers' market. Ruby's job is to choose the fruit. She always picks the reddest strawberries and the biggest mangoes. Dad buys bread and eggs. Afterwards, they share a hot chocolate.
+What is Ruby's job at the market?|choosing the fruit|buying bread|paying|carrying bags|Ruby's job is to choose the fruit.
+What do they do after shopping?|share a hot chocolate|go swimming|cook lunch|visit Gran|Afterwards, they share a hot chocolate.
+How often do they go?|every Saturday|every day|once a month|on holidays|They go every Saturday morning.
+#Bushfires can spread quickly on hot, dry, windy days. Firefighters work hard to stop them, but everyone can help. Families should have a bushfire plan, keep gutters clear of leaves and listen to warnings on the radio.
+Which weather makes bushfires spread quickly?|hot, dry and windy|cold and wet|calm and cool|foggy|Bushfires spread on hot, dry, windy days.
+Why should gutters be kept clear of leaves?|Dry leaves can catch fire.|Leaves block the view.|Leaves are messy.|Birds nest there.|Dry leaves burn easily.
+What is the main message?|Everyone can help prepare for bushfires.|Firefighters are not needed.|Bushfires never spread.|Radios are old-fashioned.|The passage lists ways everyone can help.
+
+@reading medium
+#When Ahmed moved to Australia, he did not speak much English. On his first day, a boy named Charlie sat next to him and drew pictures to explain the rules of handball. By the end of the week, Ahmed was the handball champion of Year 4, and Charlie was his best friend.
+How did Charlie help Ahmed?|He drew pictures to explain a game.|He translated for him.|He gave him a ball.|He told the teacher.|Charlie drew pictures to explain handball.
+What does the ending suggest?|Friendship can grow without many words.|Ahmed did not like handball.|Charlie was unkind.|Ahmed moved schools again.|They became best friends even though Ahmed spoke little English.
+What kind of person is Charlie?|kind and welcoming|bossy|shy and quiet|competitive and mean|He helped a new student feel included.
+#The Great Barrier Reef is the largest coral reef system in the world. It is so big it can be seen from space. Coral is made of tiny animals called polyps. When the sea becomes too warm, corals can lose their colour and turn white. This is called coral bleaching, and it can harm the whole reef.
+What is coral made of?|tiny animals called polyps|rocks|plants|sand|Coral is made of tiny animals called polyps.
+What causes coral bleaching?|the sea becoming too warm|too many fish|cold water|boats|When the sea gets too warm, corals turn white.
+Why does the writer mention space?|to show how big the reef is|to talk about astronauts|to explain bleaching|because coral comes from space|Being visible from space shows its huge size.
+
+@reading challenge
+#Gran's kitchen always smelled of cinnamon. On the shelf above the stove sat a battered tin, its lid dented from years of use. Nobody was allowed to touch it. When Gran passed away, Mum lifted the lid with shaking hands. Inside, instead of biscuits, were hundreds of folded notes: every birthday card and drawing we had ever given her.
+Why were Mum's hands shaking?|She was emotional about Gran.|The tin was heavy.|She was cold.|She was afraid of the tin.|Gran had just died, so Mum was upset.
+What does the tin's contents reveal about Gran?|She treasured her family's cards and drawings.|She loved biscuits.|She was messy.|She did not like visitors.|She kept every card and drawing.
+Why does the writer say "instead of biscuits"?|Readers might expect a tin to hold biscuits.|Gran had eaten them all.|Biscuits are not allowed.|The tin was empty.|It creates surprise by going against what we expect.
+What does "battered" tell us about the tin?|It was old and well used.|It was covered in batter.|It was brand new.|It was very shiny.|Battered and dented show long use.
+#Some people think children should not have homework in primary school. They argue that kids need time to play, rest and be with family. Others believe a little homework builds good habits and helps parents see what their children are learning. Perhaps the answer is not whether to set homework, but how much.
+What does the writer suggest in the last sentence?|The amount of homework matters most.|Homework should be banned.|Kids need more homework.|Parents should do the homework.|The writer says the question is "how much".
+Which reason is given AGAINST homework?|Kids need time to play and rest.|It builds good habits.|Parents see what is learned.|It helps with tests.|Supporters of no homework say kids need time to play.
+How does the writer present the topic?|by giving both sides fairly|by attacking teachers|with a funny story|by listing rules|Both views are explained before a suggestion.
+#Wind whipped the sails as the little boat climbed each grey wave. Ivy gripped the tiller, her knuckles white. "Hold her steady!" her uncle shouted over the roar. Then, as suddenly as it had begun, the squall passed. The sea flattened, the sun broke through, and Ivy realised she had been holding her breath.
+What is a "squall"?|a sudden, short storm|a type of boat|a large fish|a calm sea|The storm began suddenly and passed quickly.
+What does "her knuckles white" show?|She was gripping tightly in fear.|She was cold.|She had paint on her hands.|She was relaxed.|Gripping hard makes knuckles go white.
+How does the mood change in the passage?|from tense to calm|from calm to tense|from happy to sad|it stays the same|The storm is tense, then the sea flattens and the sun comes out.
+Why had Ivy been holding her breath?|She had been so tense during the storm.|She was swimming.|She was hiding.|She was playing a game.|People often hold their breath when anxious.

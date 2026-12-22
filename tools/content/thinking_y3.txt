@@ -1,0 +1,85 @@
+// Year 3 Thinking skills (hand-written). Challenge items are OC-style.
+
+@arguments normal
+The pool rule says: "No running near the pool." Max is running near the pool. Which is true?|Max is breaking the rule.|Max is following the rule.|Max is swimming.|The rule is about diving.|Running near the pool breaks the rule.
+All the tickets for the concert are sold. Lily wants to buy a ticket today. Which is true?|Lily cannot buy a ticket.|Lily can buy a ticket.|The concert is free.|Lily already has a ticket.|There are no tickets left.
+Every student who brings a note can go on the excursion. Kai brought a note. Which is true?|Kai can go on the excursion.|Kai cannot go.|Kai lost the note.|Kai is sick.|A note means he can go.
+Jo: "We need to leave early because the traffic is bad on Fridays." Today is Friday. What is the best conclusion?|They should leave early today.|They should leave late.|There is no traffic today.|They should stay home.|Fridays have bad traffic, and today is Friday.
+Which reason best supports "We should plant more trees in the playground"?|Trees give shade on hot days.|Trees have leaves.|Some trees are tall.|Birds are noisy.|Shade helps students on hot days.
+Mum: "You can have a friend over if your room is tidy." Ella's room is tidy. Which is true?|Ella can have a friend over.|Ella cannot have a friend over.|Ella's room is messy.|Mum is away.|A tidy room meets Mum's condition.
+The weather report says there is a 90% chance of rain today. What is the most sensible thing to do?|Take an umbrella.|Wear sunglasses only.|Go to the beach.|Water the garden.|Rain is very likely.
+Every dog at the show had a ribbon. Rex was at the show. Rex is a dog. Which must be true?|Rex had a ribbon.|Rex won first prize.|Rex was not at the show.|Rex had no ribbon.|Every dog at the show had a ribbon.
+
+@arguments medium
+Omar says: "Our team will win on Saturday because we won last week." Which statement weakens his argument?|Saturday's team has beaten everyone this season.|Omar's team trained on Monday.|Last week was sunny.|The game starts at 9 am.|A much stronger opponent makes winning less likely.
+Ms Patel says: "Students who finish early may help in the library." Ava helped in the library. Which is most likely true?|Ava finished early.|Ava did not finish.|Ava was late.|The library was closed.|Helping in the library is allowed for students who finish early.
+Which statement, if true, would best support "Reading before bed helps children sleep"?|Children who read before bed fell asleep faster in a study.|Some books have pictures.|Many children like stories.|Libraries open at 9 am.|Study results are evidence for the claim.
+Ben: "There are no sharks at this beach because I have never seen one." What is the problem with Ben's reasoning?|Not seeing something does not prove it is not there.|Sharks are big.|Ben is too young.|Beaches are sandy.|Sharks could be there even if he has not seen one.
+If it is a school day, the bus comes at 8 am. The bus did not come at 8 am today. Which is most likely true?|Today is not a school day.|Today is a school day.|The bus came at 8 am.|There is no bus.|The bus always comes on school days.
+Ruby: "Everyone who plays the piano is good at maths. Leo is good at maths, so he plays the piano." What is wrong?|Being good at maths does not mean someone plays piano.|Leo is bad at maths.|Ruby plays violin.|Nothing is wrong.|Ruby reversed the rule.
+Leo: "I always get a headache when I skip breakfast." Leo has a headache. Which is true?|He may have skipped breakfast, but other things can cause headaches.|He definitely skipped breakfast.|He definitely ate breakfast.|Breakfast causes headaches.|Skipping breakfast is one cause, not the only one.
+Mia's class grew beans: one group watered them daily, one group never did. The watered beans grew taller. What can Mia conclude?|Water helps beans grow.|Beans hate sunlight.|Beans grow in the dark.|All plants are the same size.|The only difference was water.
+
+@arguments challenge
+Ella: "If it snows, school will be closed." School is closed today. Ella's brother says, "So it must have snowed." Is he right?|Not necessarily: school could be closed for another reason.|Yes, it must have snowed.|No, it never snows.|Yes, because Ella said so.|Ella's rule only says snow causes closing, not that closing means snow.
+Noah: "Our dog Bella is a good guard dog because she barks at every visitor." Which statement, if true, most weakens this?|Bella also barks at the wind and at birds all day.|Bella is a big dog.|Bella has a loud bark.|Bella sleeps by the door.|If she barks at everything, her barking does not warn of real visitors.
+Sam and Jo talk about a race. Sam: "Everyone who finished got a medal, so Mia got a medal because she finished." Jo: "Leo got a medal, so he must have finished." Who is reasoning correctly?|Sam only|Both|Jo only|Neither|The rule says finishers got medals. It does not say only finishers did, so Leo's medal does not prove he finished.
+A cafe owner says: "Our new cake is popular because we sold 50 pieces today." Which statement most weakens this?|The cafe gave away free cake today.|The cake is chocolate.|The cafe is near a school.|Cakes cost $5.|If the cake was free, sales do not show it is popular.
+Kai: "Plastic straws should be banned because they harm sea animals." Which statement best strengthens Kai's argument?|Thousands of turtles are found with straws in their stomachs.|Straws come in many colours.|Straws are cheap.|Some people use paper straws.|This is evidence of harm to sea animals.
+Grace: "My cousin got sick after eating fish, so fish makes people sick." What is the main problem with Grace's reasoning?|One case is not enough to prove a general rule.|Fish is healthy.|Her cousin is young.|Grace does not like fish.|One person's experience cannot prove fish makes everyone sick.
+All members of the chess club are in Year 3 or Year 4. Zara is in Year 5. Which must be true?|Zara is not in the chess club.|Zara is in the chess club.|Zara plays chess.|Zara is in Year 3.|Club members are only in Years 3 or 4.
+Liam: "If I water the plants, they will grow." The plants did not grow. Which is most likely true?|Liam did not water them, or something else stopped them growing.|Liam watered them.|The plants grew.|Water stops plants growing.|Either they were not watered or another problem stopped growth.
+
+@analogies normal
+Feather is to bird as scale is to ...|fish|weight|cat|tree|Birds have feathers; fish have scales.
+Library is to read as gym is to ...|exercise|sleep|cook|study|You read in a library and exercise in a gym.
+Hour is to day as month is to ...|year|week|minute|second|There are hours in a day and months in a year.
+Bark is to dog as moo is to ...|cow|horse|sheep|owl|Dogs bark; cows moo.
+Which word does not belong: Sydney, Melbourne, Brisbane, Australia?|Australia|Sydney|Melbourne|Brisbane|Australia is a country. The others are cities.
+Which word does not belong: violin, trumpet, flute, saxophone?|violin|trumpet|flute|saxophone|A violin has strings. The others are blown.
+Petal is to flower as wheel is to ...|car|road|round|tyre|A petal is part of a flower; a wheel is part of a car.
+Dentist is to teeth as optometrist is to ...|eyes|ears|feet|hair|An optometrist checks eyes.
+
+@analogies medium
+Cold is to shiver as hot is to ...|sweat|freeze|sneeze|sleep|We shiver when cold and sweat when hot.
+Caterpillar is to butterfly as tadpole is to ...|frog|fish|pond|lizard|A tadpole grows into a frog.
+Which word does not belong: furious, angry, cross, calm?|calm|furious|angry|cross|The others mean angry.
+Which word does not belong: Mercury, Mars, Moon, Venus?|Moon|Mercury|Mars|Venus|The Moon is not a planet.
+Map is to explorer as recipe is to ...|cook|food|kitchen|book|An explorer uses a map; a cook uses a recipe.
+Sentence is to paragraph as chapter is to ...|book|word|page|letter|Sentences make paragraphs; chapters make books.
+Steer is to car as row is to ...|boat|oar|river|bike|You steer a car and row a boat.
+Brave is to coward as generous is to ...|miser|giver|hero|friend|Brave/coward and generous/miser are opposites.
+
+@analogies challenge
+Ink is to pen as paint is to ...|brush|wall|colour|canvas|A pen uses ink; a brush uses paint.
+Which word does not belong: emu, kiwi, ostrich, eagle?|eagle|emu|kiwi|ostrich|Emus, kiwis and ostriches cannot fly.
+Which word does not belong: square, rectangle, rhombus, triangle?|triangle|square|rectangle|rhombus|The others have four sides.
+Seconds is to minute as minutes is to ...|hour|day|clock|week|60 seconds make a minute; 60 minutes make an hour.
+Archive is to records as museum is to ...|artefacts|tickets|visitors|guides|An archive keeps records; a museum keeps artefacts.
+Drought is to rain as famine is to ...|food|water|heat|crops|A drought is a lack of rain; a famine is a lack of food.
+Conductor is to orchestra as coach is to ...|team|bus|whistle|field|A conductor leads an orchestra; a coach leads a team.
+Island is to water as oasis is to ...|desert|palm|camel|well|An island is surrounded by water; an oasis is surrounded by desert.
+
+@logic normal
+Mia, Ben and Tom each have a different coloured bag: red, blue or green. Mia's bag is red. Ben's bag is not blue. What colour is Tom's bag?|blue|red|green|You cannot tell|Mia has red. Ben has green. Tom has blue.
+I am a number. If you double me and add 1, you get 11. What number am I?|5|6|4|10|Work back: 11 - 1 = 10. Half of 10 is 5.
+
+@logic medium
+Ava, Ben, Cara and Dan sit at a square table, one on each side. Ava sits opposite Ben. Cara sits on Ava's left. Who sits on Ava's right?|Dan|Ben|Cara|You cannot tell|Ben is opposite, Cara is on the left, so Dan is on the right.
+All penguins are birds. No birds have fur. Which must be true?|Penguins do not have fur.|Some penguins have fur.|All birds are penguins.|Penguins cannot swim.|Penguins are birds, and no birds have fur.
+
+@logic challenge
+In a class, every student who plays chess also plays soccer. Some students who play soccer play tennis. Lee plays chess. Which must be true?|Lee plays soccer.|Lee plays tennis.|Lee plays all three.|Lee does not play soccer.|Chess players always play soccer.
+Three boxes are labelled "Apples", "Oranges" and "Mixed". All three labels are wrong. You take one fruit from the box labelled "Mixed" and it is an apple. What is in the box labelled "Oranges"?|mixed fruit|apples|oranges|You cannot tell|The "Mixed" box is wrong so it holds only apples. "Oranges" cannot hold oranges, so it is mixed.
+
+@problems normal
+A book has 48 pages. Lily reads 6 pages a day. How many days will it take?|8|6|7|9|48 ÷ 6 = 8.
+Pencils cost 30c each. How much do 4 pencils cost?|$1.20|$1.00|$1.30|$0.34|4 × 30c = 120c = $1.20.
+
+@problems medium
+Train A leaves at 9:15 am and takes 45 minutes. Train B leaves at 9:30 am and takes 25 minutes. Which train arrives first?|Train B|Train A|They arrive together|You cannot tell|A arrives at 10:00, B arrives at 9:55.
+There are 30 students. 18 have a pet dog. 5 of those also have a cat. 2 others have only a cat. How many have no pet?|10|12|7|13|18 have dogs and 2 more have cats: 20 have pets. 30 - 20 = 10.
+
+@problems challenge
+Sam is 4 years older than Lee. In 3 years, the sum of their ages will be 24. How old is Sam now?|11|9|7|13|Now the sum is 24 - 6 = 18. Lee is (18 - 4) ÷ 2 = 7, so Sam is 11.
+A snail climbs 3 metres up a wall each day and slides 2 metres down each night. The wall is 6 metres high. On which day does it reach the top?|day 4|day 6|day 3|day 5|After 3 nights it is at 3 m. On day 4 it climbs 3 m to reach 6 m.

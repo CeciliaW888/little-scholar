@@ -1,0 +1,159 @@
+// Year 5 English. Challenge items are pitched at the Selective test.
+
+@sounds normal
+What does "trans" mean in "transport"?|across|under|before|against|Transport means carry across.
+What does "anti" mean in "antiseptic"?|against|before|after|with|Antiseptic works against germs.
+What does "semi" mean in "semicircle"?|half|whole|small|around|A semicircle is half a circle.
+What does "multi" mean in "multicoloured"?|many|one|no|two|Multicoloured means having many colours.
+What does "post" mean in "postpone"?|after|before|above|again|To postpone is to put after: delay.
+What does "mono" mean in "monorail"?|one|many|high|fast|A monorail runs on one rail.
+Which suffix turns "create" into an adjective?|-ive|-ion|-or|-ed|Creative is an adjective.
+Which word is formed with the suffix "-ous"?|dangerous|danger|endanger|dangers|Danger + ous = dangerous.
+
+@sounds medium
+What does "bio" mean in "biography"?|life|book|self|earth|A biography is the story of someone's life.
+What does "audi" mean in "audience" and "audible"?|hear|see|speak|move|Audi means hear.
+What does "vis" mean in "visible" and "vision"?|see|hear|touch|feel|Vis means see.
+What does "struct" mean in "construct"?|build|break|write|throw|To construct is to build.
+What does "rupt" mean in "erupt" and "interrupt"?|break|join|pour|shout|Rupt means break.
+What does "photo" mean in "photograph"?|light|picture|camera|colour|Photo means light.
+What does "hydro" mean in "hydroelectric"?|water|air|fire|power|Hydroelectric power comes from moving water.
+What does "manu" mean in "manual"?|hand|man|many|machine|Manual work is done by hand.
+
+@sounds challenge
+What does "ped" mean in "pedestrian" and "pedal"?|foot|walk|road|child|Ped means foot.
+What does "terr" mean in "terrain" and "territory"?|land|fear|stone|water|Terr means land or earth.
+What does "magn" mean in "magnify" and "magnificent"?|great|small|metal|bright|Magn means great or large.
+What does "vor" mean in "carnivore" and "herbivore"?|eat|meat|plant|animal|Vor means eat.
+What does "cred" mean in "incredible" and "credit"?|believe|break|grow|give|Incredible means hard to believe.
+What does "mort" mean in "mortal"?|death|life|war|age|A mortal being will one day die.
+What does "ject" mean in "eject" and "project"?|throw|pull|look|speak|Ject means throw.
+What does "sym" or "syn" mean in "sympathy" and "synchronise"?|together|apart|against|before|Syn/sym means together or with.
+
+@spelling normal
+Which word is spelled correctly?|environment|enviroment|enviromnent|environmint|There is an n before the m: environ + ment.
+Which word is spelled correctly?|thermometer|thermomiter|thermometre|thermamoter|Thermo (heat) + meter (measure).
+Which word is spelled correctly?|vegetable|vegtable|vegetible|vegatable|Veg-e-ta-ble.
+Which word is spelled correctly?|science|sience|scince|sciense|Science has sc at the start.
+Which word is spelled correctly?|bicycle|bycicle|bicicle|bysicle|Bi + cycle.
+Which word is spelled correctly?|average|averige|avarage|averege|Average ends in -age.
+Which word is spelled correctly?|curious|curiuos|curios|cureous|Curious ends in -ous.
+Which word is spelled correctly?|opposite|oposite|opposit|oppersite|Opposite has double p.
+
+@spelling medium
+Which word is spelled correctly?|conscious|concious|consious|conscous|Conscious has sc in the middle.
+Which word is spelled correctly?|appreciate|apreciate|appreshiate|apprecaite|Appreciate has double p.
+Which word is spelled correctly?|especially|especialy|expecially|espesially|Especial + ly.
+Which word is spelled correctly?|cupboard|cubboard|cupbord|cubbard|Cup + board, even though the p is silent.
+Which word is spelled correctly?|foreign|foriegn|forein|forreign|Foreign breaks the "i before e" rule.
+Which word is spelled correctly?|sincerely|sincerly|sinserely|sincerelly|Sincere + ly keeps the e.
+Which word is spelled correctly?|equipment|equiptment|equipmant|eqipment|Equip + ment, no t in the middle.
+Which word is spelled correctly?|achievement|acheivement|achievment|acheivment|Achieve + ment keeps the e.
+
+@spelling challenge
+Which word is spelled correctly?|questionnaire|questionaire|questionnare|questionairre|Questionnaire has double n.
+Which word is spelled correctly?|miniature|miniture|minature|minuture|Min-i-a-ture.
+Which word is spelled correctly?|pronunciation|pronounciation|pronunsiation|pronunciasion|Pronounce becomes pronunciation (no o).
+Which word is spelled correctly?|liaison|liason|liaision|laison|Liaison has i on both sides of the a.
+Which word is spelled correctly?|exaggerate|exagerate|exxagerate|exaggarate|Exaggerate has double g.
+Which word is spelled correctly?|millennium|millenium|milennium|millenniem|Millennium has double l and double n.
+Which word is spelled correctly?|harass|harrass|haras|harasss|Harass has one r and double s.
+Which sentence has a spelling mistake?|The weather was unpredictible.|The weather was unpredictable.|The forecast was accurate.|It was definitely windy.|It should be unpredictable.
+
+@words normal
+What is the opposite of "majority"?|minority|most|many|plenty|A minority is the smaller part.
+What is the opposite of "maximum"?|minimum|most|largest|average|The minimum is the smallest amount.
+Which word means the same as "conceal"?|hide|reveal|show|find|To conceal is to hide.
+Which word means the same as "vacant"?|empty|full|busy|crowded|A vacant seat is empty.
+What is the opposite of "humble"?|arrogant|modest|quiet|polite|An arrogant person thinks they are better than others.
+Which word means the same as "accurate"?|correct|careless|rough|unclear|Accurate means correct and exact.
+What is the opposite of "ascend"?|descend|climb|rise|lift|To descend is to go down.
+Which word means the same as "vast"?|huge|tiny|narrow|crowded|Vast means very large.
+
+@words medium
+What does "ambiguous" mean?|having more than one meaning|very clear|very large|very old|An ambiguous sentence could be understood in two ways.
+What does "persuade" mean?|convince someone|confuse someone|ignore someone|copy someone|To persuade is to convince.
+What does "obstacle" mean?|something in the way|a type of race|a reward|a map|An obstacle blocks your path.
+What does "contradict" mean?|say the opposite|agree completely|repeat|whisper|To contradict is to say the opposite.
+What does "sceptical" mean?|doubtful|certain|cheerful|careless|A sceptical person needs proof before believing.
+What does "bite off more than you can chew" mean?|take on too much|eat too quickly|be rude|lose your teeth|It means trying to do more than you can manage.
+What does "spill the beans" mean?|reveal a secret|make a mess|cook dinner|waste food|It means to tell a secret.
+What does "indifferent" mean?|not caring either way|very different|very angry|extremely keen|An indifferent person has no strong feelings about it.
+What does "vivid" mean?|bright and clear|dull|faded|silent|A vivid dream feels very real.
+
+@words challenge
+What does "benevolent" mean?|kind and generous|cruel|lazy|clever|A benevolent person wants to do good.
+What does "candid" mean?|honest and direct|secretive|sweet|careless|A candid answer is frank.
+What does "diligent" mean?|hardworking and careful|lazy|forgetful|noisy|A diligent student works steadily.
+What does "lethargic" mean?|sluggish and lacking energy|lively|angry|cheerful|Lethargic means tired and slow.
+What does "a blessing in disguise" mean?|something good that seemed bad at first|a secret present|a costume|bad luck|It looked like bad luck but turned out well.
+Which word is closest in meaning to "scrutinise"?|examine closely|ignore|praise|destroy|To scrutinise is to inspect in detail.
+"Timid" is to "bold" as "generous" is to ...|stingy|kind|giving|wealthy|Timid and bold are opposites; so are generous and stingy.
+What does "notorious" mean?|famous for something bad|famous for something good|unknown|shy|A notorious criminal is well known for bad deeds.
+What does "tentative" mean?|uncertain or not final|very confident|angry|enormous|A tentative plan may change.
+
+@grammar normal
+Which sentence is correct?|Neither of the answers is right.|Neither of the answers are right.|Neither of the answer is right.|Neither of the answers be right.|Neither means not either one, so use is.
+Choose the right word.\nShe sings ___ than her brother.|better|gooder|more good|best|Better compares two people.
+Which word is an abstract noun?|friendship|friend|friendly|befriend|Friendship is an idea you cannot touch.
+Choose the right word.\nI ___ that book twice.|have read|have red|had reading|has read|I have read (past participle of read).
+Which sentence uses brackets correctly?|Our dog (a kelpie) loves to run.|Our dog a (kelpie loves) to run.|Our (dog a kelpie) loves to run.|Our dog a kelpie (loves to run.|Brackets hold extra information.
+Choose the right word.\nThis is the girl ___ helped me.|who|which|whose|whom|Use who for people as the subject.
+Which word is a determiner?|several|swim|softly|surprise|Several tells how many.
+Choose the right word.\nWe ___ to go now.|need|needs|needing|needed to|We need.
+
+@grammar medium
+Which sentence uses a semicolon correctly?|I love the beach; my sister prefers the bush.|I love; the beach my sister prefers the bush.|I love the beach my; sister prefers the bush.|I; love the beach my sister prefers the bush.|A semicolon joins two related sentences.
+Choose the right word.\nIf she had studied, she ___ passed.|would have|would of|will have|has|It is always "would have", never "would of".
+Which sentence is in the past perfect tense?|They had left before we arrived.|They left.|They are leaving.|They will leave.|Had left shows an earlier past action.
+Choose the right word.\nThe committee ___ meeting on Monday.|is|are|were being|have|A committee as one group takes is.
+Which sentence has correct direct speech?|"I'm ready," said Lee, "let's go."|"I'm ready, said Lee, let's go."|"I'm ready" said Lee "let's go".|I'm ready, said Lee, "let's go."|Each spoken part has its own speech marks.
+Which word is a subordinating conjunction?|whereas|and|but|or|Whereas starts a dependent clause.
+Which sentence uses a hyphen correctly?|She is a well-known author.|She is a well known-author.|She-is a well known author.|She is a-well known author.|Well-known is a compound adjective.
+Choose the right word.\nNone of the cake ___ left.|was|were|are|have been|None of the cake (one thing) was left.
+
+@grammar challenge
+Which sentence is grammatically correct?|Whom did you invite?|Who did you invited?|Whom invited you to?|Who you did invite?|Whom is the object of invite.
+Which sentence contains a dangling modifier?|Walking to school, the rain started.|Walking to school, I got wet.|As I walked to school, it rained.|The rain started as I walked.|It sounds like the rain was walking.
+Which sentence uses the subjunctive correctly?|I suggest that he be on time.|I suggest that he is being on time.|I suggest that he were on time.|I suggest he been on time.|After suggest, the subjunctive uses be.
+Which sentence is correct?|Between you and me, it was easy.|Between you and I, it was easy.|Between I and you, it was easy.|Between yourself and I, it was easy.|After a preposition use me.
+Which word is a verb form (participle) used as an adjective?\nThe running water was cold.|running|water|was|cold|Running comes from the verb run, but here it describes the water.
+Which sentence has parallel structure?|She likes reading, swimming and cooking.|She likes reading, to swim and cooking.|She likes to read, swimming and cook.|She likes read, swim and cooking.|All three use the same -ing form.
+Choose the right word.\nThe effect / affect of the rain was huge.|effect|affect|effected|affects|Effect is usually a noun; affect is usually a verb.
+Which is a nominalisation of "decide"?|decision|decided|decisive|deciding|Decision is the noun form.
+
+@reading normal
+#Mount Kosciuszko is the highest mountain in mainland Australia, at 2228 metres. It was named by the explorer Paul Strzelecki after a Polish hero. In winter it is covered in snow, and in summer thousands of people walk to the top on a well-made track.
+How high is Mount Kosciuszko?|2228 metres|2228 kilometres|228 metres|22 metres|It is 2228 metres high.
+Who was the mountain named after?|a Polish hero|Paul Strzelecki|an Aboriginal elder|a British king|Strzelecki named it after a Polish hero.
+What do people do there in summer?|walk to the top|ski|swim|go fishing|In summer thousands walk to the top.
+#Ms Chen asked the class to design a new playground. Isla's group wanted a flying fox. Jaxon's group wanted a climbing wall. In the end, they agreed to combine the ideas: a climbing wall with a flying fox at the top.
+What did Isla's group want?|a flying fox|a climbing wall|a sandpit|a slide|Isla's group wanted a flying fox.
+How did the class solve the disagreement?|They combined both ideas.|They had a vote.|The teacher chose.|They gave up.|They combined both ideas into one design.
+What lesson does the story show?|Working together can lead to better ideas.|You should always get your own way.|Playgrounds are boring.|Teachers decide everything.|The combined design was a compromise.
+
+@reading medium
+#At first, the scientists were puzzled. The penguin colony was growing, even though food was scarce. Then they noticed something strange: some penguins were travelling far further than expected, swimming over 100 kilometres to reach new fishing grounds. The colony had adapted.
+Why were scientists puzzled?|The colony grew while food was scarce.|Penguins disappeared.|The ice melted.|The penguins stopped swimming.|They did not expect growth when food was scarce.
+What explained the mystery?|Penguins travelled further to find food.|Scientists fed the penguins.|New penguins arrived by boat.|Food suddenly increased.|Some swam over 100 km to new fishing grounds.
+What does "adapted" mean here?|changed their behaviour to survive|moved to a zoo|stopped eating|grew bigger|The penguins changed how they found food.
+#Dear Councillors, I am writing to ask you to keep our local pool open. It is the only place in town where children can learn to swim, and every summer it is packed. Closing it would save money now, but it may cost far more later if fewer people learn water safety. Yours faithfully, Priya Nair (Year 5)
+What is the purpose of the letter?|to persuade the council to keep the pool open|to complain about swimming lessons|to ask for a job|to thank the council|Priya asks them to keep the pool open.
+Which argument does Priya use?|Closing it could cost more later if fewer people learn water safety.|The pool is too crowded.|Swimming is boring.|The pool needs repainting.|She argues it may cost more later.
+Why does she mention it is "packed" every summer?|to show the pool is popular and used|to complain it is too busy|to suggest building a second pool|to say she cannot get in|It shows many people need it.
+
+@reading challenge
+#The fox paused at the edge of the clearing, one paw raised. Something was wrong. The forest, usually alive with birdsong, had fallen utterly silent. A twig snapped somewhere behind her. She did not wait to discover its cause; in a flash of rust-coloured fur, she was gone.
+Why did the fox sense danger?|The forest had gone silent.|She saw a hunter.|It started to rain.|She smelt smoke.|The usual birdsong had stopped.
+What does "she did not wait to discover its cause" show?|She trusted her instincts and fled.|She was curious.|She was lazy.|She did not hear the twig.|She ran without finding out what snapped the twig.
+What effect does the short sentence "Something was wrong." have?|It builds suspense.|It makes the story funny.|It describes the weather.|It slows the reader down to relax.|Short sentences create tension.
+What does "rust-coloured" describe?|the colour of the fox's fur|a metal gate|autumn leaves|the sunset|It describes her reddish-brown fur.
+#Text 1: Zoos protect endangered species. Breeding programs have saved animals such as the Tasmanian devil from disease, and zoos teach millions of visitors about conservation.\nText 2: Even the best zoo enclosure is tiny compared to a wild habitat. Some animals, like elephants, may suffer stress in captivity. Money might be better spent protecting habitats in the wild.
+What do both texts mention?|ways to help animals|the cost of zoo tickets|the history of zoos|how to build enclosures|Both discuss how best to protect animals.
+Which statement would the writer of Text 2 most likely agree with?|Protecting wild habitats is more important.|Every animal should live in a zoo.|Zoos never cause stress.|Elephants love small spaces.|Text 2 says money is better spent on wild habitats.
+Which detail from Text 1 supports zoos?|Breeding programs helped the Tasmanian devil.|Enclosures are small.|Elephants may suffer stress.|Habitats need money.|This is evidence zoos help endangered animals.
+How do the two texts differ?|They take opposite views on zoos.|They are both against zoos.|They are both for zoos.|They are about different animals only.|Text 1 supports zoos; Text 2 questions them.
+#In 1880, the bushranger Ned Kelly made his last stand at Glenrowan, wearing homemade armour of iron. Some people see him as a villain who killed police officers. Others see him as a symbol of resistance against unfair treatment of poor Irish settlers. More than a century later, Australians still argue about which description is more accurate.
+Why do people still argue about Ned Kelly?|People see him in very different ways.|No one knows his name.|He is still alive.|His armour was lost.|Some see a villain, others a symbol of resistance.
+What does "symbol of resistance" mean?|someone who stands for fighting back against unfairness|a type of armour|a police badge|a famous painting|He represents standing up against unfair treatment.
+What is the writer's point of view?|The writer presents both views without choosing.|The writer thinks Kelly was a hero.|The writer thinks Kelly was a villain.|The writer is not interested.|Both opinions are explained neutrally.
