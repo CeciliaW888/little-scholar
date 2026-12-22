@@ -85,7 +85,12 @@ local function run()
     app.result = { right = true, can_retry = false, stars = 8, run = 5, question = money }; app:feedback(); shot("correct")
     app.result = { right = false, can_retry = true, stars = 0, run = 0, question = money }; app:feedback(); shot("try-again")
 
-    while d.packs.ready > 0 do app:pack(); check("pack"); app:reveal(); check("reveal") end
+    while d.packs.ready > 0 do
+        d.packs.last_open = nil -- the walkthrough skips ahead a day per card
+        app:pack(); check("pack"); app:reveal(); check("reveal")
+    end
+    d.packs.ready = 2; app:home(); check("home with saved packs"); shot("home-saved")
+    app:pack(); assert(app.store.data.packs.ready == 2, "second card opened on the same day")
     shot("reveal")
     d.buddy = next(d.cards)
     for p = 1, 4 do app:album(p); check("album " .. p) end

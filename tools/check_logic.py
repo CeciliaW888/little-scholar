@@ -116,6 +116,16 @@ note(string.format("%d rounds ok; Normal easy %.2f hard %.2f; Challenge hard %.2
     rounds, share("normal", 1), share("normal", 3), share("challenge", 3), share("challenge", 1)))
 assert(share("normal", 3) == 0 and share("challenge", 1) == 0 and share("challenge", 3) > 0.65)
 
+-- Harder questions pay more stars on a first try.
+for diff, want in ipairs({ 3, 4, 5 }) do
+    d.packs.progress = 0
+    local q = Quiz.new({ store = store, path = ROOT }, "puzzles")
+    local cur = q:current()
+    cur.difficulty, q.run = diff, 0
+    local r = q:answer(cur.answer_mode == "number" and tostring(cur.answer) or cur.answer)
+    assert(r.right and r.stars == want, "difficulty " .. diff .. " paid " .. r.stars)
+end
+
 -- Fractions and decimals typed on the keypad are marked by value.
 assert(Quiz.is_right({ answer_mode = "number", answer = "0.5" }, "1/2"))
 assert(Quiz.is_right({ answer_mode = "number", answer = "3.50" }, "3.5"))
@@ -124,6 +134,9 @@ assert(not Quiz.is_right({ answer_mode = "number", answer = "3" }, "1/0"))
 -- Mistakes: each round above got one wrong, so the list fills; fixing twice clears.
 local before = #store:mistakes()
 assert(before > 0, "mistakes recorded")
+-- Imported mistakes may already be half fixed, so count the right answers still owed.
+local owed = 0
+for _, m in ipairs(store:mistakes()) do owed = owed + 2 - (m.fixed or 0) end
 local fixed_before, practice = d.fixed_mistakes, 0
 while #store:mistakes() > 0 and practice < 100 do
     local q = Quiz.new({ store = store, path = ROOT }, "mistakes")
@@ -133,13 +146,21 @@ while #store:mistakes() > 0 and practice < 100 do
 end
 note(string.format("%d mistakes cleared in %d practice rounds (each needs 2 right answers)", before, practice))
 assert(#store:mistakes() == 0 and d.fixed_mistakes - fixed_before == before)
-assert(practice >= math.ceil(2 * before / 10), "a mistake left after only one right answer")
+assert(practice >= math.ceil(owed / 10), "a mistake left before getting its right answers")
 
 -- Packs, cards and trophies.
-local opened, new = 0, 0
+-- One card a day: a second open on the same day is refused; a new day allows one more.
+local opened, new, saved = 0, 0, d.packs.ready
+assert(saved >= 2, "need two packs to test the daily limit")
+d.packs.last_open = nil
+local card, is_new = Rewards.open_pack(store)
+assert(card and Rewards.opened_today(store) and not Rewards.can_open(store), "first card of the day")
+assert(Rewards.open_pack(store) == nil and d.packs.ready == saved - 1, "second card the same day refused")
+opened, new = 1, is_new and 1 or 0
 while d.packs.ready > 0 do
-    local card, is_new = Rewards.open_pack(store)
-    opened = opened + 1; if is_new then new = new + 1 end
+    d.packs.last_open = "2000-01-01" -- pretend it is a new day
+    local c, n = Rewards.open_pack(store)
+    opened = opened + 1; if n then new = new + 1 end
 end
 local trophies = Rewards.check_trophies(store)
 note(string.format("opened %d packs (%d new cards, %d collected); %d trophies; %d stars; rank %s",

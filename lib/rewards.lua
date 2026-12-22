@@ -29,11 +29,20 @@ function Rewards.rarity_stars(card)
     return string.rep("★", Rewards.RARITY[card.rarity].stars)
 end
 
---- Spend one pack. Returns the card and whether it is new, or nil with no pack ready.
+-- One card a day keeps the album a daily treat; earned packs wait, never lost.
+function Rewards.opened_today(store)
+    return store.data.packs.last_open == os.date("%Y-%m-%d")
+end
+
+function Rewards.can_open(store)
+    return store.data.packs.ready > 0 and not Rewards.opened_today(store)
+end
+
+--- Spend one pack. Returns the card and whether it is new, or nil when none may be opened.
 function Rewards.open_pack(store, rng)
     rng = rng or math.random
     local packs = store.data.packs
-    if packs.ready <= 0 then return nil end
+    if not Rewards.can_open(store) then return nil end
     local roll, total, rarity = rng(100), 0, "common"
     for _, r in ipairs(Rewards.RARITY_ORDER) do
         total = total + Rewards.RARITY[r].chance
@@ -46,6 +55,7 @@ function Rewards.open_pack(store, rng)
     cards[card.id] = (cards[card.id] or 0) + 1
     if not is_new then store:add_stars(Rewards.DUPLICATE_STARS) end
     packs.ready, packs.opened = packs.ready - 1, packs.opened + 1
+    packs.last_open = os.date("%Y-%m-%d")
     store:save()
     return card, is_new
 end

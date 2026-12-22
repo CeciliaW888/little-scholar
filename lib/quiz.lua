@@ -10,9 +10,10 @@ local Quiz = {}
 Quiz.__index = Quiz
 
 Quiz.SIZE = 10
--- Stars: right first time, right on the second try, every 5 right in a row,
--- finishing a round, and a perfect round.
-Quiz.STARS = { first = 3, second = 1, run = 5, round = 5, perfect = 10 }
+-- Stars: right first time (more for harder questions, so stretching pays
+-- better than farming easy ones), right on the second try, every 5 right in
+-- a row, finishing a round, and a perfect round.
+Quiz.STARS = { first = { 3, 4, 5 }, second = 1, run = 5, round = 5, perfect = 10 }
 
 -- Each level leans on one difficulty and borrows a little from its
 -- neighbour, so moving up a level is a step, not a cliff.
@@ -148,7 +149,8 @@ function Quiz:answer(value)
             self.right_first = self.right_first + 1
             self.run = self.run + 1
             self.best_run = math.max(self.best_run, self.run)
-            gained = Quiz.STARS.first + (self.run % 5 == 0 and Quiz.STARS.run or 0)
+            local level = math.max(1, math.min(3, tonumber(q.difficulty) or 1))
+            gained = Quiz.STARS.first[level] + (self.run % 5 == 0 and Quiz.STARS.run or 0)
         else
             self.run = 0
         end

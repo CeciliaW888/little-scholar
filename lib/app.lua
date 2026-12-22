@@ -36,9 +36,9 @@ local SUBJECT = {
     thinking = { name = "Thinking", icon = "brain" },
 }
 local LEVEL = {
-    normal = { name = "Normal", hint = "Just right for everyday practice." },
-    medium = { name = "Medium", hint = "A bit harder. Ready to stretch?" },
-    challenge = { name = "Challenge yourself", hint = "Tough questions in the style of the OC and selective tests." },
+    normal = { name = "Normal", hint = "Just right for everyday practice. 3 stars a question." },
+    medium = { name = "Medium", hint = "A bit harder. Ready to stretch? 4 stars a question." },
+    challenge = { name = "Challenge yourself", hint = "Tough questions in the style of the OC and selective tests. 5 stars a question." },
 }
 local PRAISE = { "Brilliant!", "Great job!", "You got it!", "Super smart!", "Awesome!", "Nailed it!", "Fantastic!", "Way to go!" }
 local PRAISE_ICON = { "party_popper", "glowing_star", "thumbs_up", "hundred_points", "sparkling_heart" }
@@ -144,8 +144,8 @@ end
 function App:hoot_says()
     local d, today = self.store.data, self.store:today()
     local goal = d.settings.daily_goal
-    if d.packs.ready > 0 then
-        return "Hoot! You have a card pack waiting. Open it!"
+    if Rewards.can_open(self.store) then
+        return "Hoot! Today's card is waiting for you. Open it!"
     elseif today.answered == 0 then
         return "Hoot hoot! Ready to learn something new today?"
     elseif today.answered < goal then
@@ -187,8 +187,14 @@ function App:home()
             UI.text(to_next, { size = 16, color = UI.GREY })
         ), w, { padding = UI.px(12) })
 
-        local pack_label = d.packs.ready > 0 and string.format("Open a card pack! (%d)", d.packs.ready)
-            or string.format("Next card: %d to go", Store.PACK_EVERY - d.packs.progress)
+        local pack_label
+        if Rewards.can_open(self.store) then
+            pack_label = "Open today's card!"
+        elseif d.packs.ready > 0 then
+            pack_label = string.format("Next card tomorrow (%d saved)", d.packs.ready)
+        else
+            pack_label = string.format("Next card: %d to go", Store.PACK_EVERY - d.packs.progress)
+        end
         local buddy = d.buddy and Rewards.card(d.buddy) and self:card_image(d.buddy, UI.px(50))
         return UI.column(
             hoot, UI.space(),
@@ -234,7 +240,7 @@ function App:subject(name)
             HorizontalGroup:new{ align = "center",
                 self:icon(SUBJECT[name].icon, UI.px(56)), HorizontalSpan:new{ width = UI.HGAP },
                 UI.text(string.format("Year %d · %s", year, LEVEL[level].name), { size = 26, bold = true }) },
-            UI.text(LEVEL[level].hint, { size = 18, color = UI.GREY, max_width = w }),
+            UI.para(LEVEL[level].hint, w, { size = 17, color = UI.GREY, align = "center" }),
             UI.space(),
             UI.row(w, {
                 function(cw) return UI.button("Change year", cw, function() self:pick_year(name) end, { size = 20 }) end,
@@ -496,8 +502,8 @@ function App:results()
                 w, { padding = UI.px(12) }))
             table.insert(content, UI.space())
         end
-        if self.store.data.packs.ready > 0 then
-            table.insert(content, UI.button("Open my card pack  ▶", w, function() self:pack() end, { height = 66, size = 23 }))
+        if Rewards.can_open(self.store) then
+            table.insert(content, UI.button("Open today's card  ▶", w, function() self:pack() end, { height = 66, size = 23 }))
             table.insert(content, UI.space())
         end
         table.insert(content, UI.row(w, {
@@ -515,9 +521,12 @@ end
 -- ------------------------------------------------------------------- cards --
 
 function App:pack()
-    local ready = self.store.data.packs.ready
-    if ready <= 0 then
-        return self:tell(string.format("Answer %d more questions to earn your next card pack!", Store.PACK_EVERY - self.store.data.packs.progress))
+    local packs = self.store.data.packs
+    if packs.ready <= 0 then
+        return self:tell(string.format("Answer %d more questions to earn your next card pack!", Store.PACK_EVERY - packs.progress))
+    end
+    if Rewards.opened_today(self.store) then
+        return self:tell(string.format("You've opened today's card! Come back tomorrow for the next one.\n\nCard packs saved: %d", packs.ready))
     end
     self:show("Card pack", function(w)
         return UI.column(
@@ -559,10 +568,11 @@ function App:reveal()
             table.insert(content, UI.text("New trophy: " .. t.name .. "!", { size = 22, bold = true }))
             table.insert(content, UI.space())
         end
+        local saved = self.store.data.packs.ready
+        table.insert(content, UI.text(saved > 0 and string.format("Come back tomorrow for your next card! (%d saved)", saved)
+            or "Come back tomorrow for your next card!", { size = 19, color = UI.GREY, max_width = w }))
+        table.insert(content, UI.space())
         local buttons = {}
-        if self.store.data.packs.ready > 0 then
-            table.insert(buttons, function(cw) return UI.button(string.format("Open another (%d)", self.store.data.packs.ready), cw, function() self:pack() end, { height = 60 }) end)
-        end
         table.insert(buttons, function(cw) return UI.button("My cards", cw, function() self:album(1) end, { height = 60 }) end)
         table.insert(buttons, function(cw) return UI.button("⌂  Home", cw, function() self:home() end, { height = 60 }) end)
         table.insert(content, UI.row(w, buttons))
