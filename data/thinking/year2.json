@@ -1042,9 +1042,9 @@
    "stem": "Lily: \"We should walk to school because it is good exercise.\" Which statement best supports Lily?",
    "options": [
     "Walking keeps our hearts healthy.",
-    "The car is red.",
-    "School starts at 9.",
-    "Some kids ride scooters."
+    "The walk to school is quite short.",
+    "Some kids ride scooters to school.",
+    "The school gate opens at half past 8."
    ],
    "answer": 1,
    "explain": "This shows walking is good exercise."
@@ -1084,9 +1084,9 @@
    "stem": "Which reason best explains why ice cream melts on a hot day?",
    "options": [
     "Heat turns it from solid to liquid.",
-    "It is sad.",
-    "The cone is too small.",
-    "The shop is far away."
+    "Heat makes the cone much bigger.",
+    "Sunlight changes its flavour.",
+    "Warm air pushes it out of the cone."
    ],
    "answer": 1,
    "explain": "Heat melts ice cream."
@@ -1112,9 +1112,9 @@
    "stem": "Aisha: \"Cats are better than dogs because they are quieter.\" Which statement weakens Aisha's argument?",
    "options": [
     "Some cats meow loudly all night.",
-    "Cats like to sleep.",
-    "Dogs need walks.",
-    "Cats are soft."
+    "Some dogs sleep quietly all day.",
+    "Most cats like to sit in the sun.",
+    "Many people keep a cat and a dog."
    ],
    "answer": 1,
    "explain": "If some cats are loud, quietness is not a strong reason."
@@ -1140,9 +1140,9 @@
    "stem": "Kai says: \"My sister must be home because her bike is here.\" Which fact would show Kai might be wrong?",
    "options": [
     "His sister walked to her friend's house today.",
-    "The bike is blue.",
-    "His sister likes biking.",
-    "The bike has a bell."
+    "His sister rode her bike home from school today.",
+    "His sister likes her bike more than her scooter.",
+    "His sister always locks her bike at the front."
    ],
    "answer": 1,
    "explain": "She might be out without the bike."
@@ -1154,9 +1154,9 @@
    "stem": "Zoe thinks bananas make her run faster. Which test would best check her idea?",
    "options": [
     "Run races on days with and without bananas and compare the times.",
-    "Eat ten bananas at once.",
-    "Ask friends if they like bananas.",
-    "Run once with a banana."
+    "Eat a banana before every race and write down all of the times.",
+    "Ask the fastest runners at school if they like to eat bananas.",
+    "Run one race after eating a banana and see if she wins it."
    ],
    "answer": 1,
    "explain": "Comparing with and without is a fair test."
@@ -1196,9 +1196,9 @@
    "stem": "Sam says: \"Everyone in my class likes pizza.\" Which fact would prove Sam wrong?",
    "options": [
     "Jo is in Sam's class and does not like pizza.",
-    "Sam's dad does not like pizza.",
-    "Pizza can be very hot.",
-    "Most people like pizza."
+    "Jo is in another class and does not like pizza.",
+    "Sam's teacher has never tasted any pizza.",
+    "Most people in Sam's class like pasta as well."
    ],
    "answer": 1,
    "explain": "One classmate who dislikes pizza proves \"everyone\" is wrong."
@@ -1238,9 +1238,9 @@
    "stem": "Mum says: \"Every time I bake, the kitchen smells of cinnamon.\" The kitchen smells of cinnamon. Which is true?",
    "options": [
     "Mum might be baking, but something else could cause the smell.",
-    "Mum is definitely baking.",
-    "Mum is not baking.",
-    "There is no cinnamon."
+    "Mum must be baking, because nothing else could cause the smell.",
+    "Mum cannot be baking, because the smell came from the kitchen.",
+    "Mum has finished baking, because the smell is always there after."
    ],
    "answer": 1,
    "explain": "The rule goes one way: baking causes the smell."
@@ -1280,9 +1280,9 @@
    "stem": "Tim: \"We should have a longer lunch because kids play better games.\" Which statement weakens Tim's argument?",
    "options": [
     "Longer lunches mean school finishes later.",
-    "Kids love games.",
-    "Lunch is fun.",
-    "Handball is popular."
+    "Longer lunches mean more time for games.",
+    "Kids play handball best in small groups.",
+    "Some kids bring their lunch from home."
    ],
    "answer": 1,
    "explain": "A cost of the idea makes it weaker."
@@ -1308,9 +1308,9 @@
    "stem": "A survey asked 5 children if they like broccoli. 4 said no. Lily says: \"Most children in Australia hate broccoli.\" What is wrong with Lily's idea?",
    "options": [
     "Five children is too few to tell about all children.",
-    "She asked too many children.",
-    "Broccoli is green.",
-    "Nothing is wrong."
+    "She should have asked the children about carrots.",
+    "Four out of five is less than half of the children.",
+    "Children should not be asked about their food."
    ],
    "answer": 1,
    "explain": "A tiny survey cannot show what all children think."
@@ -1322,9 +1322,9 @@
    "stem": "\"The road is wet, so it must have rained.\" Which fact best shows this might be wrong?",
    "options": [
     "A street sweeper just washed the road.",
-    "The road is black.",
-    "Rain is common in winter.",
-    "Cars drive on roads."
+    "There were dark clouds this morning.",
+    "The footpath next to it is wet as well.",
+    "It often rains here at this time of year."
    ],
    "answer": 1,
    "explain": "Something else could have made the road wet."

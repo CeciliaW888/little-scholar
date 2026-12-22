@@ -15,6 +15,11 @@ Store.__index = Store
 Store.SUBJECTS = { "english", "math", "thinking" }
 Store.LEVELS = { "normal", "medium", "challenge" }
 Store.PACK_EVERY = 15
+-- Mastery: this many right out of the last MASTERY_WINDOW first tries at one
+-- step. A mastered step, and every easier one, then pays a single star, so
+-- racing through easy questions stops being the quickest way to earn.
+Store.MASTERY_WINDOW, Store.MASTERY_RIGHT = 20, 18
+Store.TOP_STEP = 18 -- the hardest step always pays in full
 local KEEP_DAYS = 60
 local MAX_MISTAKES = 150
 local MAX_RECENT = 40
@@ -139,6 +144,7 @@ function Store:tidy()
     packs.ready, packs.progress, packs.opened = num(packs.ready, 0), num(packs.progress, 0), num(packs.opened, 0)
     tbl(d, "cards")
     tbl(d, "trophies")
+    tbl(d, "mastered")
     tbl(d, "mistakes")
     if type(d.recent) ~= "table" then d.recent = {} end
     local cutoff = os.time() - KEEP_DAYS * 86400
@@ -160,6 +166,32 @@ function Store:level(subject) return self.data.settings.levels[subject] end
 function Store:set_year(subject, year)
     self.data.settings.years[subject] = year
     self:save()
+end
+
+--- Year and level as one ladder: 1 is the easiest step, TOP_STEP the hardest.
+function Store:step(subject, level)
+    level = level or self:level(subject)
+    for i, l in ipairs(Store.LEVELS) do
+        if l == level then return (self:year(subject) - 1) * #Store.LEVELS + i end
+    end
+end
+
+function Store:is_mastered(subject, level)
+    local step = self:step(subject, level)
+    return step < Store.TOP_STEP and step <= num(self.data.mastered[subject], 0)
+end
+
+--- Track accuracy at the current step. Returns true when it has just been mastered.
+function Store:track_mastery(subject, right)
+    if self:is_mastered(subject) then return false end
+    local step = self:step(subject)
+    local marks = tbl(tbl(self.data, "marks"), subject)
+    marks[step] = ((marks[step] or "") .. (right and "1" or "0")):sub(-Store.MASTERY_WINDOW)
+    local _, good = marks[step]:gsub("1", "")
+    if #marks[step] < Store.MASTERY_WINDOW or good < Store.MASTERY_RIGHT or step >= Store.TOP_STEP then return false end
+    self.data.mastered[subject] = step
+    marks[step] = nil
+    return true
 end
 
 function Store:set_level(subject, level)
@@ -187,8 +219,9 @@ local function update_streak(streak, today)
     streak.best = math.max(streak.best, streak.current)
 end
 
---- Record a first attempt. Returns true when it earned a new card pack.
-function Store:record_first_try(q, correct)
+--- Record a first attempt. Returns true when it earned a new card pack;
+-- questions at a mastered step don't count towards packs.
+function Store:record_first_try(q, correct, no_pack)
     local d = self.data
     local today = self:today()
     local subject = tbl(d.subjects, q.subject or "english")
@@ -204,6 +237,7 @@ function Store:record_first_try(q, correct)
         table.insert(d.recent, q.id)
         while #d.recent > MAX_RECENT do table.remove(d.recent, 1) end
     end
+    if no_pack then return false end
     local packs = d.packs
     packs.progress = packs.progress + 1
     if packs.progress >= Store.PACK_EVERY then

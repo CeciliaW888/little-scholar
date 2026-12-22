@@ -240,7 +240,7 @@ function App:subject(name)
             HorizontalGroup:new{ align = "center",
                 self:icon(SUBJECT[name].icon, UI.px(56)), HorizontalSpan:new{ width = UI.HGAP },
                 UI.text(string.format("Year %d · %s", year, LEVEL[level].name), { size = 26, bold = true }) },
-            UI.para(LEVEL[level].hint, w, { size = 17, color = UI.GREY, align = "center" }),
+            UI.para(self:level_hint(name, level), w, { size = 17, color = UI.GREY, align = "center" }),
             UI.space(),
             UI.row(w, {
                 function(cw) return UI.button("Change year", cw, function() self:pick_year(name) end, { size = 20 }) end,
@@ -267,6 +267,13 @@ function App:subject(name)
     end)
 end
 
+function App:level_hint(name, level)
+    if self.store:is_mastered(name, level) then
+        return "Mastered! 1 star a question now. Move up to earn more."
+    end
+    return LEVEL[level].hint
+end
+
 function App:pick_level(name)
     self:show(SUBJECT[name].name .. ": choose a level", function(w)
         local content = UI.column()
@@ -276,7 +283,7 @@ function App:pick_level(name)
             local option = UI.box(UI.column(
                 UI.text((current and "✓  " or "") .. LEVEL[level].name, { size = 26, bold = true, max_width = inner }),
                 UI.space(UI.px(4)),
-                UI.para(LEVEL[level].hint, inner, { size = 19, align = "center" })
+                UI.para(self:level_hint(name, level), inner, { size = 19, align = "center" })
             ), w, { padding = UI.px(16), border = UI.px(current and 4 or 2) })
             table.insert(content, UI.tappable(option, function()
                 self.store:set_level(name, level)
@@ -494,12 +501,19 @@ function App:results()
         local extras = {}
         if rank ~= self.rank_before then table.insert(extras, { "glowing_star", "New rank: " .. rank .. "!" }) end
         if s.packs > 0 then table.insert(extras, { "wrapped_gift", s.packs == 1 and "You earned a card pack!" or string.format("You earned %d card packs!", s.packs) }) end
+        for _, m in ipairs(s.mastered) do
+            table.insert(extras, { "trophy", "Mastered: " .. string.format("Year %d %s %s", m.year, SUBJECT[m.subject].name, LEVEL[m.level].name) .. "! Move up to keep earning full stars." })
+        end
         if s.fixed > 0 then table.insert(extras, { "flexed_biceps", string.format("You fixed %d mistake%s for good!", s.fixed, s.fixed == 1 and "" or "s") }) end
-        for _, t in ipairs(trophies) do table.insert(extras, { "1st_place_medal", "New trophy: " .. t.name }) end
+        if #trophies > 0 then
+            local names = {}
+            for _, t in ipairs(trophies) do table.insert(names, t.name) end
+            table.insert(extras, { "1st_place_medal", (#names == 1 and "New trophy: " or "New trophies: ") .. table.concat(names, ", ") })
+        end
         for _, e in ipairs(extras) do
-            table.insert(content, UI.box(HorizontalGroup:new{ align = "center", self:icon(e[1], UI.px(56)),
-                HorizontalSpan:new{ width = UI.HGAP }, UI.para(e[2], w - UI.px(56) - UI.HGAP - 2 * UI.px(12), { size = 21, bold = true }) },
-                w, { padding = UI.px(12) }))
+            table.insert(content, UI.box(HorizontalGroup:new{ align = "center", self:icon(e[1], UI.px(46)),
+                HorizontalSpan:new{ width = UI.HGAP }, UI.para(e[2], w - UI.px(46) - UI.HGAP - 2 * UI.px(8), { size = 19, bold = true }) },
+                w, { padding = UI.px(8) }))
             table.insert(content, UI.space())
         end
         if Rewards.can_open(self.store) then

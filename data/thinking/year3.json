@@ -1056,9 +1056,9 @@
    "stem": "Which reason best supports \"We should plant more trees in the playground\"?",
    "options": [
     "Trees give shade on hot days.",
-    "Trees have leaves.",
-    "Some trees are tall.",
-    "Birds are noisy."
+    "Trees lose leaves in autumn.",
+    "Trees can take years to grow.",
+    "Trees need water in summer."
    ],
    "answer": 1,
    "explain": "Shade helps students on hot days."
@@ -1112,9 +1112,9 @@
    "stem": "Omar says: \"Our team will win on Saturday because we won last week.\" Which statement weakens his argument?",
    "options": [
     "Saturday's team has beaten everyone this season.",
-    "Omar's team trained on Monday.",
-    "Last week was sunny.",
-    "The game starts at 9 am."
+    "Saturday's team lost to everyone last season.",
+    "Omar's team has the same players as last week.",
+    "Omar's team also trained hard on Monday."
    ],
    "answer": 1,
    "explain": "A much stronger opponent makes winning less likely."
@@ -1140,9 +1140,9 @@
    "stem": "Which statement, if true, would best support \"Reading before bed helps children sleep\"?",
    "options": [
     "Children who read before bed fell asleep faster in a study.",
-    "Some books have pictures.",
-    "Many children like stories.",
-    "Libraries open at 9 am."
+    "Children who read before bed had more books in a study.",
+    "Children in a study said that they enjoyed bedtime stories.",
+    "Children who slept well did better at sport in a study."
    ],
    "answer": 1,
    "explain": "Study results are evidence for the claim."
@@ -1154,9 +1154,9 @@
    "stem": "Ben: \"There are no sharks at this beach because I have never seen one.\" What is the problem with Ben's reasoning?",
    "options": [
     "Not seeing something does not prove it is not there.",
-    "Sharks are big.",
-    "Ben is too young.",
-    "Beaches are sandy."
+    "Sharks are too big to come close to a sandy beach.",
+    "Ben should have asked his friends if they like sharks.",
+    "Seeing one shark would prove that there are many."
    ],
    "answer": 1,
    "explain": "Sharks could be there even if he has not seen one."
@@ -1182,9 +1182,9 @@
    "stem": "Ruby: \"Everyone who plays the piano is good at maths. Leo is good at maths, so he plays the piano.\" What is wrong?",
    "options": [
     "Being good at maths does not mean someone plays piano.",
-    "Leo is bad at maths.",
-    "Ruby plays violin.",
-    "Nothing is wrong."
+    "Playing the piano does not make anyone good at maths.",
+    "Leo might be better at maths than everyone else.",
+    "People who play piano are never good at maths."
    ],
    "answer": 1,
    "explain": "Ruby reversed the rule."
@@ -1196,9 +1196,9 @@
    "stem": "Leo: \"I always get a headache when I skip breakfast.\" Leo has a headache. Which is true?",
    "options": [
     "He may have skipped breakfast, but other things can cause headaches.",
-    "He definitely skipped breakfast.",
-    "He definitely ate breakfast.",
-    "Breakfast causes headaches."
+    "He must have skipped breakfast, because nothing else causes headaches.",
+    "He must have eaten breakfast, because skipping it causes headaches.",
+    "He will not have a headache tomorrow if he eats his breakfast."
    ],
    "answer": 1,
    "explain": "Skipping breakfast is one cause, not the only one."
@@ -1224,9 +1224,9 @@
    "stem": "Ella: \"If it snows, school will be closed.\" School is closed today. Ella's brother says, \"So it must have snowed.\" Is he right?",
    "options": [
     "Not necessarily: school could be closed for another reason.",
-    "Yes, it must have snowed.",
-    "No, it never snows.",
-    "Yes, because Ella said so."
+    "Yes: snow is the only reason a school would ever be closed.",
+    "No: if school is closed, then it cannot have snowed today.",
+    "Yes: Ella said that school would be closed if it snowed."
    ],
    "answer": 1,
    "explain": "Ella's rule only says snow causes closing, not that closing means snow."
@@ -1238,9 +1238,9 @@
    "stem": "Noah: \"Our dog Bella is a good guard dog because she barks at every visitor.\" Which statement, if true, most weakens this?",
    "options": [
     "Bella also barks at the wind and at birds all day.",
-    "Bella is a big dog.",
-    "Bella has a loud bark.",
-    "Bella sleeps by the door."
+    "Bella barks louder than any other dog in the street.",
+    "Bella barks at people that she has never met before.",
+    "Bella stops barking when Noah tells her to be quiet."
    ],
    "answer": 1,
    "explain": "If she barks at everything, her barking does not warn of real visitors."
@@ -1280,9 +1280,9 @@
    "stem": "Kai: \"Plastic straws should be banned because they harm sea animals.\" Which statement best strengthens Kai's argument?",
    "options": [
     "Thousands of turtles are found with straws in their stomachs.",
-    "Straws come in many colours.",
-    "Straws are cheap.",
-    "Some people use paper straws."
+    "Thousands of plastic straws are sold in shops every single day.",
+    "Paper straws go soft if they are left in a drink for too long.",
+    "Many people say they would rather drink without using a straw."
    ],
    "answer": 1,
    "explain": "This is evidence of harm to sea animals."
@@ -1294,9 +1294,9 @@
    "stem": "Grace: \"My cousin got sick after eating fish, so fish makes people sick.\" What is the main problem with Grace's reasoning?",
    "options": [
     "One case is not enough to prove a general rule.",
-    "Fish is healthy.",
-    "Her cousin is young.",
-    "Grace does not like fish."
+    "She should have asked what kind of fish it was.",
+    "Her cousin may not have liked the taste of it.",
+    "Fish is one of the healthiest foods to eat."
    ],
    "answer": 1,
    "explain": "One person's experience cannot prove fish makes everyone sick."
@@ -1322,9 +1322,9 @@
    "stem": "Liam: \"If I water the plants, they will grow.\" The plants did not grow. Which is most likely true?",
    "options": [
     "Liam did not water them, or something else stopped them growing.",
-    "Liam watered them.",
-    "The plants grew.",
-    "Water stops plants growing."
+    "Liam watered them, and that is the reason they did not grow.",
+    "Liam watered them every day, and they grew when he was away.",
+    "Liam did not water them, but they still grew a little taller."
    ],
    "answer": 1,
    "explain": "Either they were not watered or another problem stopped growth."

@@ -1014,9 +1014,9 @@
    "stem": "All members of the band must attend Tuesday practice. Josh is in the band. Which must be true?",
    "options": [
     "Josh must attend Tuesday practice.",
-    "Josh plays drums.",
-    "Josh can skip practice.",
-    "Josh is the leader."
+    "Josh must be the leader of the band.",
+    "Josh practises on every other day.",
+    "Josh may choose which day to attend."
    ],
    "answer": 1,
    "explain": "Every member must attend."
@@ -1028,9 +1028,9 @@
    "stem": "Which statement is a fact?",
    "options": [
     "Water boils at 100 degrees Celsius at sea level.",
-    "Swimming is the best sport.",
-    "Winter is the nicest season.",
-    "Summer holidays are too short."
+    "Swimming is the best way for people to keep fit.",
+    "Winter is the nicest season for a family holiday.",
+    "Summer holidays should be two weeks longer."
    ],
    "answer": 1,
    "explain": "This can be tested and proven."
@@ -1042,9 +1042,9 @@
    "stem": "\"Our library needs more computers because students wait 20 minutes to use one.\" What is the evidence given?",
    "options": [
     "Students wait 20 minutes to use a computer.",
-    "Computers are fast.",
-    "The library is big.",
-    "Students like reading."
+    "The library needs to have more computers.",
+    "Computers help students to finish homework.",
+    "The library is the best place for computers."
    ],
    "answer": 1,
    "explain": "The waiting time is the evidence."
@@ -1084,9 +1084,9 @@
    "stem": "Which reason best supports building a skate park in town?",
    "options": [
     "Teenagers currently skate on busy roads, which is dangerous.",
-    "Skateboards have four wheels.",
-    "Skate parks are made of concrete.",
-    "Some adults skate too."
+    "Teenagers in other towns say that they enjoy their skate parks.",
+    "Skate parks are usually built from concrete, wood and steel.",
+    "A skate park would use some of the space beside the oval."
    ],
    "answer": 1,
    "explain": "It shows a safety need."
@@ -1098,9 +1098,9 @@
    "stem": "\"Since the supermarket closes at 5 pm, we cannot buy milk after work at 6 pm.\" Which is assumed?",
    "options": [
     "No other shop sells milk after 5 pm.",
-    "Milk is expensive.",
-    "Work finishes at 3 pm.",
-    "They do not like milk."
+    "The supermarket has run out of milk.",
+    "Milk is cheaper at the supermarket.",
+    "Work always finishes later than 5 pm."
    ],
    "answer": 1,
    "explain": "The argument assumes no shop is open later."
@@ -1112,9 +1112,9 @@
    "stem": "Mia: \"Electric cars are better for the environment because they produce no exhaust fumes.\" Which statement, if true, weakens Mia's argument the most?",
    "options": [
     "The electricity used to charge them mostly comes from burning coal.",
-    "Electric cars are quiet.",
-    "Some electric cars are expensive.",
-    "Electric cars need charging stations."
+    "The batteries in electric cars take several hours to charge fully.",
+    "The price of electric cars has been falling for the past ten years.",
+    "The first electric cars were built more than one hundred years ago."
    ],
    "answer": 1,
    "explain": "If charging uses coal, they still cause pollution."
@@ -1126,9 +1126,9 @@
    "stem": "A survey at a gym found that 90% of people there exercise weekly. Leo concludes that 90% of Australians exercise weekly. What is the flaw?",
    "options": [
     "People at a gym are not typical of all Australians.",
-    "90% is too high.",
-    "The survey was too long.",
-    "Gyms are expensive."
+    "People at a gym may exercise more than once a week.",
+    "People at a gym should not be asked about exercise.",
+    "People in Australia do many different kinds of sport."
    ],
    "answer": 1,
    "explain": "The sample is biased."
@@ -1154,9 +1154,9 @@
    "stem": "Sam: \"We should ban homework because students are stressed.\" Which statement best strengthens this?",
    "options": [
     "A study showed homework was the main cause of student stress.",
-    "Some students like homework.",
-    "Homework is given on Mondays.",
-    "Teachers mark homework."
+    "A study showed most teachers set homework four times a week.",
+    "A study showed that some students finish homework at school.",
+    "A study showed that students feel less stress in the holidays."
    ],
    "answer": 1,
    "explain": "It links homework to stress directly."
@@ -1168,9 +1168,9 @@
    "stem": "\"Ice cream sales and shark attacks both rise in summer, so ice cream causes shark attacks.\" What is wrong with this reasoning?",
    "options": [
     "Both are caused by hot weather, not by each other.",
-    "Sharks like ice cream.",
-    "There are no sharks in summer.",
-    "Nothing is wrong."
+    "Shark attacks cause people to buy more ice cream.",
+    "Ice cream sales rise more than shark attacks do.",
+    "Both of them happen at the beach, not in the city."
    ],
    "answer": 1,
    "explain": "A third factor, summer heat, explains both."
@@ -1182,9 +1182,9 @@
    "stem": "Which of these is an assumption in: \"Jack will get the job because he is the most qualified.\"?",
    "options": [
     "The most qualified person always gets the job.",
-    "Jack applied for the job.",
-    "Jack is qualified.",
-    "There is a job."
+    "Jack has more experience than his friends do.",
+    "Jack would enjoy the job if he was offered it.",
+    "Several other people have applied for the job."
    ],
    "answer": 1,
    "explain": "The argument assumes qualifications alone decide."
@@ -1196,9 +1196,9 @@
    "stem": "Ava says the new school canteen menu is healthier. Which evidence best supports her claim?",
    "options": [
     "The new menu has less sugar and more vegetables than the old one.",
-    "The menu is printed in colour.",
-    "The canteen opens at 8 am.",
-    "Students like the pies."
+    "The new menu has more choices and lower prices than the old one.",
+    "The new menu was chosen by students, teachers and some parents.",
+    "The new menu has sold more lunches each day than the old one did."
    ],
    "answer": 1,
    "explain": "Less sugar and more veg makes it healthier."
@@ -1210,9 +1210,9 @@
    "stem": "\"If the alarm rings, everyone must leave the building.\" Everyone left the building. Which is true?",
    "options": [
     "The alarm may have rung, but people could have left for another reason.",
-    "The alarm definitely rang.",
-    "The alarm did not ring.",
-    "Nobody left."
+    "The alarm must have rung, because everyone was seen leaving the building.",
+    "The alarm cannot have rung, because nobody said that they had heard it.",
+    "The alarm rang after everyone had left, because the building was empty."
    ],
    "answer": 1,
    "explain": "Leaving does not prove the alarm rang."
@@ -1238,9 +1238,9 @@
    "stem": "Zoe: \"The tree in our yard died after the council sprayed weed killer nearby. So the spray killed it.\" Which piece of information would most strengthen Zoe's claim?",
    "options": [
     "Trees near other sprayed areas also died, while unsprayed trees nearby stayed healthy.",
-    "The tree was old.",
-    "It was a gum tree.",
-    "The council sprays every year."
+    "Trees in the same street are usually watered by the council during the summer months.",
+    "Trees of the same kind can live for more than eighty years when they are cared for.",
+    "Trees near the sprayed area had been planted at about the same time as Zoe's tree."
    ],
    "answer": 1,
    "explain": "A comparison with unsprayed trees supports the spray as the cause."
@@ -1266,9 +1266,9 @@
    "stem": "A newspaper claims: \"Our town is the happiest in Australia: 95% of people who answered our online survey said they were happy.\" Which is the biggest weakness of this claim?",
    "options": [
     "Only people who chose to answer were counted, and they may not represent everyone.",
-    "95% is a high number.",
-    "The survey was online.",
-    "Happiness is important."
+    "People in other towns were not asked whether they had ever visited this town before.",
+    "The survey should have asked people how happy they were when they were children.",
+    "The newspaper may have printed the story on the front page to sell more copies."
    ],
    "answer": 1,
    "explain": "Self-selected samples can be biased."
@@ -1294,9 +1294,9 @@
    "stem": "Tom argues the school should buy tablets instead of textbooks because tablets are cheaper. Which statement most weakens his argument?",
    "options": [
     "Tablets need replacing every two years, while textbooks last for six.",
-    "Tablets are light.",
-    "Students enjoy tablets.",
-    "Textbooks are heavy."
+    "Tablets can hold many more books than a student could ever carry.",
+    "Tablets are already used by several other schools in the same area.",
+    "Tablets are lighter than textbooks, so school bags would be lighter."
    ],
    "answer": 1,
    "explain": "Over time, tablets may cost more."
@@ -1308,9 +1308,9 @@
    "stem": "\"Every time the school band plays, the crowd claps. The crowd is clapping now.\" Which conclusion is valid?",
    "options": [
     "We cannot be sure the band is playing.",
-    "The band is playing.",
-    "The band is not playing.",
-    "The crowd dislikes the band."
+    "The band must be playing right now.",
+    "The band cannot be playing right now.",
+    "The band has only just stopped playing."
    ],
    "answer": 1,
    "explain": "The crowd might clap for other reasons."

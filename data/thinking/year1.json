@@ -1182,9 +1182,9 @@
    "stem": "All the red apples are sweet. This apple is sweet. Which is true?",
    "options": [
     "It might be red, but we cannot be sure.",
-    "It must be red.",
-    "It must be green.",
-    "It cannot be red."
+    "It must be red, because it is sweet.",
+    "It must be green, because it is sweet.",
+    "It cannot be red if it tastes sweet."
    ],
    "answer": 1,
    "explain": "Other apples can be sweet too, so we cannot be sure."
@@ -1196,9 +1196,9 @@
    "stem": "Ruby wants to prove that her plant grows faster in the sun. What should she do?",
    "options": [
     "put one plant in the sun and one in the shade",
-    "give it lots of water",
-    "paint the pot",
-    "plant it at night"
+    "put both of her plants in the sunny garden",
+    "put one plant in the sun and water it a lot",
+    "ask her friends which plant looks the best"
    ],
    "answer": 1,
    "explain": "Comparing sun and shade tests her idea."
@@ -1210,9 +1210,9 @@
    "stem": "Jack says the pool will be cold because it is winter. Which fact makes Jack's idea stronger?",
    "options": [
     "The pool is outdoors with no heater.",
-    "The pool is heated.",
-    "The pool is blue.",
-    "The pool has a slide."
+    "The pool is indoors and has a heater.",
+    "The pool was very busy last summer.",
+    "The pool is close to Jack's house."
    ],
    "answer": 1,
    "explain": "An unheated outdoor pool is cold in winter."
@@ -1280,9 +1280,9 @@
    "stem": "At the party, everyone who had cake also had juice. Ella had juice. Which is true?",
    "options": [
     "Ella may or may not have had cake.",
-    "Ella had cake.",
-    "Ella had no cake.",
-    "Ella had no juice."
+    "Ella must have had some cake too.",
+    "Ella cannot have had any cake.",
+    "Ella had juice instead of cake."
    ],
    "answer": 1,
    "explain": "People without cake might have had juice too."
@@ -1294,9 +1294,9 @@
    "stem": "Kai: \"My dog barks at every stranger.\" The dog did not bark at the man at the door. Which is most likely?",
    "options": [
     "The man is not a stranger to the dog.",
-    "The dog is asleep forever.",
-    "The man is a stranger.",
-    "Kai has no dog."
+    "The man is a stranger to the dog.",
+    "The man does not like dogs at all.",
+    "The dog has never barked at anyone."
    ],
    "answer": 1,
    "explain": "If the dog barks at all strangers, the man is probably known."

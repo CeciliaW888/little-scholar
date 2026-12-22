@@ -1042,9 +1042,9 @@
    "stem": "\"We should reduce screen time because it affects sleep.\" What is the conclusion?",
    "options": [
     "We should reduce screen time.",
-    "Screens affect sleep.",
-    "Sleep is important.",
-    "Screens are bright."
+    "Screen time affects our sleep.",
+    "Sleep affects our screen time.",
+    "We should all get more sleep."
    ],
    "answer": 1,
    "explain": "The conclusion is what the speaker wants us to accept."
@@ -1084,9 +1084,9 @@
    "stem": "Which statement best supports: \"The school should have a vegetable garden\"?",
    "options": [
     "Students who grow vegetables are more willing to eat them.",
-    "Vegetables are green.",
-    "Gardens need water.",
-    "Some students dislike dirt."
+    "Students who have a garden at home can help to look after it.",
+    "Students would need to water the garden during the holidays.",
+    "Students at another school have a garden with fruit trees."
    ],
    "answer": 1,
    "explain": "It links the garden to healthier eating."
@@ -1112,9 +1112,9 @@
    "stem": "Harper: \"Our team lost because the referee was unfair.\" Which statement most weakens Harper's claim?",
    "options": [
     "The other team scored five more goals, and the referee's decisions were reviewed and found correct.",
-    "The referee wore black.",
-    "The game was on Sunday.",
-    "Harper's team trained hard."
+    "The other team had travelled for three hours that morning, and its players went straight home afterwards.",
+    "The referee had worked at more than fifty games, and both teams had met that referee once before.",
+    "The crowd was louder than usual that day, and many of the people there were cheering for Harper's team."
    ],
    "answer": 1,
    "explain": "It shows the loss was not due to the referee."
@@ -1126,9 +1126,9 @@
    "stem": "\"Most people who live to 100 drink tea daily, so drinking tea helps you live longer.\" What is the main flaw?",
    "options": [
     "Many other factors could explain long life; tea drinking may just be common.",
-    "Tea is hot.",
-    "Some people prefer coffee.",
-    "100 is a big number."
+    "Tea is healthy only when it is drunk without any milk or sugar added to it.",
+    "People who live to 100 often say that they enjoy a cup of tea with friends.",
+    "Living to 100 may cause people to start drinking tea more often than before."
    ],
    "answer": 1,
    "explain": "A shared habit does not prove cause."
@@ -1154,9 +1154,9 @@
    "stem": "The council says the new bike path will reduce traffic. Which evidence best supports this?",
    "options": [
     "In a similar town, car trips fell by 15% after a bike path opened.",
-    "Bike paths are painted green.",
-    "Bikes are cheaper than cars.",
-    "Some people do not ride bikes."
+    "In a similar town, the bike path took two years longer to build.",
+    "In this town, more people bought a new car last year than a bike.",
+    "In this town, most people said that they liked the colour of the path."
    ],
    "answer": 1,
    "explain": "Evidence from a similar town supports the prediction."
@@ -1182,9 +1182,9 @@
    "stem": "Which assumption does this argument rely on? \"Ms Lee's class got the best results, so she must be the best teacher.\"",
    "options": [
     "Results depend mainly on the teacher.",
-    "Ms Lee has a class.",
-    "Results were measured.",
-    "Students sat a test."
+    "Results should be shared with parents.",
+    "Results were better than last year's.",
+    "Results matter more than enjoyment."
    ],
    "answer": 1,
    "explain": "It ignores other causes of good results."
@@ -1196,9 +1196,9 @@
    "stem": "A product claims \"9 out of 10 dentists recommend our toothpaste.\" Which detail would most weaken this claim?",
    "options": [
     "Only 10 dentists were asked, all paid by the company.",
-    "Toothpaste is minty.",
-    "Dentists like toothpaste.",
-    "The tube is blue."
+    "Many of the dentists have used the toothpaste at home.",
+    "The toothpaste costs more than most of the others do.",
+    "One dentist out of the ten did not recommend it at all."
    ],
    "answer": 1,
    "explain": "A tiny, paid sample is unreliable."
@@ -1210,9 +1210,9 @@
    "stem": "\"Most students who play an instrument get good grades, so learning music improves grades.\" Which statement best weakens this?",
    "options": [
     "Families who pay for music lessons may also pay for tutoring.",
-    "Music is fun.",
-    "Pianos are big.",
-    "Some students sing."
+    "Students who learn an instrument often enjoy performing.",
+    "Schools with an orchestra usually have a music teacher.",
+    "Learning an instrument takes many years of regular practice."
    ],
    "answer": 1,
    "explain": "Another factor could explain the grades."
@@ -1224,9 +1224,9 @@
    "stem": "\"Every student who enters the science fair must submit a report. Every report must include a hypothesis. Some entries won prizes.\" Which must be true?",
    "options": [
     "Every prize-winning entry included a hypothesis.",
-    "Every entry won a prize.",
-    "Some reports had no hypothesis.",
-    "All hypotheses won prizes."
+    "Every entry with a hypothesis won a prize.",
+    "Some of the entries had no hypothesis at all.",
+    "Only the prize winners submitted a report."
    ],
    "answer": 1,
    "explain": "Prize winners entered, so they submitted reports, which all include hypotheses."
@@ -1238,9 +1238,9 @@
    "stem": "Noah argues: \"Students should be allowed phones in class because phones can be used for research.\" Which statement, if true, most weakens Noah's argument?",
    "options": [
     "The school provides laptops in every classroom for research.",
-    "Phones are expensive.",
-    "Some phones are old.",
-    "Students like phones."
+    "The school library has many books that students can borrow.",
+    "Some students already know how to do research on a phone.",
+    "Most students would like to use their phones during class."
    ],
    "answer": 1,
    "explain": "If research tools already exist, phones are not needed for that reason."
@@ -1266,9 +1266,9 @@
    "stem": "A study found that cities with more police officers have more crime. Which is the most reasonable explanation?",
    "options": [
     "Cities with more crime hire more police officers.",
-    "Police officers cause crime.",
-    "Crime is random.",
-    "Police officers live in cities."
+    "Cities with more police officers cause more crime.",
+    "Cities with more police officers have fewer people.",
+    "Cities with less crime hire more police officers."
    ],
    "answer": 1,
    "explain": "The cause may run the other way."
@@ -1294,9 +1294,9 @@
    "stem": "A school wants to know if a new reading program works. Which method gives the most reliable answer?",
    "options": [
     "Randomly split students into two similar groups, use the program with one, and compare results.",
-    "Ask students if they enjoyed it.",
-    "Use it with the best readers and see if they do well.",
-    "Compare this year's scores to a different school's."
+    "Use the program with every student for a year, then ask the teachers whether it seemed to help.",
+    "Let the students who want to use the program join in, then compare them with the students who don't.",
+    "Use the program with the strongest readers, then compare their results with those of the class."
    ],
    "answer": 1,
    "explain": "Random, similar groups make a fair comparison."
@@ -1308,9 +1308,9 @@
    "stem": "Grace: \"All my friends love the new movie, so it must be the best movie of the year.\" Which is the strongest criticism?",
    "options": [
     "Her friends' views are not a fair sample of all viewers or of all movies.",
-    "The movie is long.",
-    "Grace has many friends.",
-    "Movies are expensive."
+    "Her friends may have watched the movie together on the same evening.",
+    "Her friends would enjoy the movie even more if they watched it twice.",
+    "Her friends might change their minds when next year's movies come out."
    ],
    "answer": 1,
    "explain": "A small, similar group cannot judge \"best of the year\"."
@@ -1322,9 +1322,9 @@
    "stem": "If the shop has the shoes in stock, Ava will buy them. If Ava buys the shoes, she will wear them to the party. Ava did not wear the shoes to the party. Which must be true?",
    "options": [
     "The shop did not have the shoes in stock.",
-    "The shop had the shoes.",
-    "Ava bought the shoes.",
-    "Ava did not go to the party."
+    "The shop had the shoes in stock on that day.",
+    "Ava bought the shoes but forgot to wear them.",
+    "Ava did not go to the party after all."
    ],
    "answer": 1,
    "explain": "Not wearing them means she did not buy them, and not buying them means they were not in stock."

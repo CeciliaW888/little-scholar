@@ -174,6 +174,31 @@ assert(again.data.stars == d.stars and again.data.answered == d.answered, "save 
 again:reset()
 assert(again.data.stars == 0 and again:year("english") == 6 and again.data.imported, "reset keeps settings")
 note("save, reopen and reset ok")
+-- Farming one easy step: it pays in full until mastered, then 1 star, no packs, no bonus.
+do
+    local s = Store.open(WORK); s:reset()
+    local x, top = s.data, Store.SUBJECTS[1]
+    x.settings.levels[top] = Store.LEVELS[1]; x.settings.years[top] = 1
+    local function round()
+        local q = assert(Quiz.new({ store = s, path = ROOT }, "subject", top, "all"))
+        repeat q:answer(q:current().answer) until not q:next()
+        return q:finish()
+    end
+    local a, b = round(), round(); assert(a.stars > 40 and #b.mastered == 1 and s:is_mastered(top))
+    local packs, before = x.packs.ready * 100 + x.packs.progress, x.stars
+    local c = round(); assert(c.stars == 10, "farmed round paid " .. c.stars)
+    assert(x.packs.ready * 100 + x.packs.progress == packs, "farming earned pack progress")
+    x.settings.levels[top] = Store.LEVELS[2]; assert(not s:is_mastered(top) and round().stars > 40, "moving up pays again")
+    -- "Always pick the longest option" must do no better than about guessing.
+    local hit, n = 0, 0
+    for _, l in ipairs(Store.LEVELS) do for _, sub in ipairs({ Store.SUBJECTS[1], Store.SUBJECTS[3] }) do
+        for year = 1, 6 do x.settings.levels[sub], x.settings.years[sub] = l, year
+            for _ = 1, 10 do for _, q in ipairs(Quiz.new({ store = s, path = ROOT }, "subject", sub, "all").questions) do
+                local best = 1; for i, o in ipairs(q.options) do if #o > #q.options[best] then best = i end end
+                n = n + 1; if best == q.answer then hit = hit + 1 end
+            end end end end end
+    print(string.format("picking the longest answer scores %d%%", 100 * hit / n)); assert(hit / n < 0.36)
+end
 return table.concat(report, "\n")
 '''))
 print("LOGIC OK")

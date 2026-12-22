@@ -1028,9 +1028,9 @@
    "stem": "\"Our class should get a class pet because it teaches responsibility.\" Which statement best supports this?",
    "options": [
     "Caring for a pet means feeding and cleaning it every day.",
-    "Pets are cute.",
-    "Some pets are expensive.",
-    "Fish can live for years."
+    "Many students in the class already have a pet at home.",
+    "A class pet would make the classroom more fun to visit.",
+    "Some pets, such as fish, can live for several years."
    ],
    "answer": 1,
    "explain": "Daily care is what teaches responsibility."
@@ -1112,9 +1112,9 @@
    "stem": "Jack: \"Our school should start at 10 am because students would be less tired.\" Which statement most weakens Jack's argument?",
    "options": [
     "Starting later means finishing later, so students would get home in the dark.",
-    "Some students like mornings.",
-    "School starts at 9 am now.",
-    "Students eat lunch at 12."
+    "Starting later means that students could have a bigger breakfast at home.",
+    "Some students already wake up early because they enjoy quiet mornings.",
+    "Students who feel tired often find it harder to listen to the teacher."
    ],
    "answer": 1,
    "explain": "This gives a serious downside."
@@ -1126,9 +1126,9 @@
    "stem": "Zoe: \"The new playground is unsafe because two students fell over this week.\" Which statement most strengthens Zoe's argument?",
    "options": [
     "Both falls were caused by a loose step on the new equipment.",
-    "The playground is colourful.",
-    "Students like the slide.",
-    "It rained this week."
+    "Both students were running while playing a chasing game.",
+    "Both students went back to play there on the next day.",
+    "Both falls happened on the same rainy Tuesday morning."
    ],
    "answer": 1,
    "explain": "A loose step shows a real safety problem."
@@ -1168,9 +1168,9 @@
    "stem": "Omar: \"Carrots help you see in the dark. My grandpa eats carrots and drives at night.\" What is wrong with Omar's reasoning?",
    "options": [
     "One example does not prove that carrots cause better night vision.",
-    "Grandpa does not drive.",
-    "Carrots are orange.",
-    "Nothing is wrong."
+    "Grandpa should drive during the day if he wants to see better.",
+    "Omar should have asked how many carrots Grandpa eats a day.",
+    "Seeing in the dark is less important than seeing in daylight."
    ],
    "answer": 1,
    "explain": "One person's habits do not prove cause and effect."
@@ -1182,9 +1182,9 @@
    "stem": "\"If you practise every day, you will improve.\" Kai improved. His sister says: \"So Kai practised every day.\" Why is her reasoning weak?",
    "options": [
     "Kai could have improved another way.",
-    "Kai did not improve.",
-    "Practice never helps.",
-    "Kai's sister is younger."
+    "Kai might not have improved at all.",
+    "Kai should have practised even more.",
+    "Kai may improve again next month."
    ],
    "answer": 1,
    "explain": "Improving does not prove daily practice."
@@ -1196,9 +1196,9 @@
    "stem": "A bakery claims: \"Our bread is the freshest in town.\" Which evidence would best support this?",
    "options": [
     "They bake every morning and sell out by noon.",
-    "Their shop is painted blue.",
-    "They sell cakes too.",
-    "They have been open for 20 years."
+    "They have been baking bread for 20 years.",
+    "They sell more kinds of bread than others.",
+    "They have the lowest bread prices in town."
    ],
    "answer": 1,
    "explain": "Baking daily and selling out means the bread is fresh."
@@ -1210,9 +1210,9 @@
    "stem": "Liam says the town needs a new bridge. Which fact would best support his argument?",
    "options": [
     "The old bridge has cracks and is closed half the year for repairs.",
-    "Bridges are expensive.",
-    "The river is wide.",
-    "Liam likes bridges."
+    "The old bridge was built by the same people who built the school.",
+    "The new bridge would cost more than any other project in town.",
+    "The river under the old bridge is a popular place to go fishing."
    ],
    "answer": 1,
    "explain": "A damaged, often-closed bridge shows a real need."
@@ -1238,9 +1238,9 @@
    "stem": "Tom: \"Every time I wear my red shirt, my team wins. So my red shirt makes the team win.\" Which statement best shows the flaw?",
    "options": [
     "Two things happening together does not mean one causes the other.",
-    "Red is a bright colour.",
-    "Tom's team trains hard.",
-    "Tom should buy more shirts."
+    "A shirt can only bring luck to the player who is wearing it.",
+    "Tom's team would win more often if everybody wore red shirts.",
+    "Winning many games in a row means that the next will be lost."
    ],
    "answer": 1,
    "explain": "This is mixing up correlation with cause."
@@ -1266,9 +1266,9 @@
    "stem": "A council wants to reduce traffic jams near the school. Which plan would most likely work?",
    "options": [
     "Create a walking bus so students walk to school in groups.",
-    "Paint the road a new colour.",
-    "Build a taller school fence.",
-    "Start school 5 minutes earlier."
+    "Build a bigger car park so more parents can drive in.",
+    "Put up a sign asking drivers to be patient and polite.",
+    "Ask all the parents to arrive at exactly the same time."
    ],
    "answer": 1,
    "explain": "Fewer cars on the road reduces jams."
@@ -1294,9 +1294,9 @@
    "stem": "\"Students who eat breakfast do better in tests, so breakfast makes students smarter.\" Which statement most weakens this claim?",
    "options": [
     "Students who eat breakfast also tend to get more sleep.",
-    "Breakfast is the first meal.",
-    "Cereal is popular.",
-    "Tests are on Fridays."
+    "Students who eat breakfast say that they enjoy it.",
+    "Students who skip breakfast get hungry before lunch.",
+    "Students who eat breakfast do better in sport as well."
    ],
    "answer": 1,
    "explain": "Sleep could be the real reason, not breakfast."
@@ -1322,9 +1322,9 @@
    "stem": "Leah: \"We should not have a school uniform because students should express themselves.\" Which statement would most weaken Leah's argument?",
    "options": [
     "Students can express themselves through their art, writing and hobbies.",
-    "Uniforms are blue.",
-    "Some uniforms are expensive.",
-    "Leah dislikes her uniform."
+    "Students at other schools are allowed to choose what they wear.",
+    "Students often say that their uniform is not very comfortable.",
+    "Students feel happier on days when they can wear their own clothes."
    ],
    "answer": 1,
    "explain": "It shows students can express themselves without choosing clothes."

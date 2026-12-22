@@ -13,7 +13,7 @@ Quiz.SIZE = 10
 -- Stars: right first time (more for harder questions, so stretching pays
 -- better than farming easy ones), right on the second try, every 5 right in
 -- a row, finishing a round, and a perfect round.
-Quiz.STARS = { first = { 3, 4, 5 }, second = 1, run = 5, round = 5, perfect = 10 }
+Quiz.STARS = { first = { 3, 4, 5 }, mastered = 1, second = 1, run = 5, round = 5, perfect = 10 }
 
 -- Each level leans on one difficulty and borrows a little from its
 -- neighbour, so moving up a level is a step, not a cliff.
@@ -30,11 +30,21 @@ local function difficulty(rng, level)
     return 3
 end
 
+-- Clever kids notice when the longest option tends to be right, so at most
+-- about three in ten questions of a round may reward that trick.
+local function longest_is_right(q)
+    for i, option in ipairs(q.options) do
+        if i ~= q.answer and #option >= #q.options[q.answer] then return false end
+    end
+    return true
+end
+
 local function from_bank(ctx, subject, unit, count)
     local year = ctx.store:year(subject)
     local bank, err = Bank.load(ctx.path, subject, year)
     if not bank then return nil, err end
     local recent, used, out = {}, {}, {}
+    local tells, max_tells = 0, math.ceil(count * 0.3)
     for _, id in ipairs(ctx.store.data.recent) do recent[id] = true end
     local start = ctx.rng(#bank.units)
     for i = 1, count do
@@ -43,8 +53,10 @@ local function from_bank(ctx, subject, unit, count)
         local q = Bank.pick(bank, {
             unit = target, difficulty = difficulty(ctx.rng, ctx.store:level(subject)),
             recent = recent, used = used, rng = ctx.rng,
+            avoid = tells >= max_tells and longest_is_right or nil,
         })
         if q then
+            if longest_is_right(q) then tells = tells + 1 end
             used[q.id] = true
             table.insert(out, Bank.shuffled(q, ctx.rng))
         end
@@ -115,6 +127,7 @@ function Quiz.new(ctx, kind, subject, unit)
         kind = kind, subject = subject, unit = unit, store = ctx.store,
         questions = questions, index = 1, attempt = 1,
         run = 0, best_run = 0, right_first = 0, stars = 0, packs = 0, fixed = 0,
+        easy = 0, mastered = {},
         second_try = ctx.store.data.settings.second_try,
     }, Quiz)
 end
@@ -144,13 +157,19 @@ function Quiz:answer(value)
     local right = Quiz.is_right(q, value)
     local store, gained = self.store, 0
     if self.attempt == 1 then
-        if store:record_first_try(q, right) then self.packs = self.packs + 1 end
+        local easy = not q.from_mistakes and store:is_mastered(q.subject)
+        if store:record_first_try(q, right, easy) then self.packs = self.packs + 1 end
+        if not q.from_mistakes and store:track_mastery(q.subject, right) then
+            table.insert(self.mastered, { subject = q.subject, year = store:year(q.subject), level = store:level(q.subject) })
+        end
         if right then
             self.right_first = self.right_first + 1
             self.run = self.run + 1
             self.best_run = math.max(self.best_run, self.run)
             local level = math.max(1, math.min(3, tonumber(q.difficulty) or 1))
-            gained = Quiz.STARS.first[level] + (self.run % 5 == 0 and Quiz.STARS.run or 0)
+            gained = easy and Quiz.STARS.mastered
+                or Quiz.STARS.first[level] + (self.run % 5 == 0 and Quiz.STARS.run or 0)
+            if easy then self.easy = self.easy + 1 end
         else
             self.run = 0
         end
@@ -180,7 +199,8 @@ end
 function Quiz:finish()
     local d = self.store.data
     local perfect = self.right_first == #self.questions
-    local bonus = Quiz.STARS.round + (perfect and Quiz.STARS.perfect or 0)
+    -- Round bonuses would otherwise make mastered rounds worth farming.
+    local bonus = self.easy * 2 > #self.questions and 0 or Quiz.STARS.round + (perfect and Quiz.STARS.perfect or 0)
     self.store:add_stars(bonus)
     self.stars = self.stars + bonus
     d.rounds = d.rounds + 1
@@ -191,7 +211,8 @@ function Quiz:finish()
     end
     self.store:save()
     return { right = self.right_first, total = #self.questions, stars = self.stars, perfect = perfect,
-        packs = self.packs, fixed = self.fixed, best_run = self.best_run }
+        packs = self.packs, fixed = self.fixed, best_run = self.best_run,
+        mastered = self.mastered }
 end
 
 return Quiz

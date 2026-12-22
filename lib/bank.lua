@@ -51,7 +51,7 @@ function Bank.pick(bank, opts)
     local tiers = { {}, {}, {}, {} }
     for _, q in ipairs(pool) do
         if not opts.used[q.id] then
-            if opts.recent[q.id] then table.insert(tiers[4], q)
+            if opts.recent[q.id] or (opts.avoid and opts.avoid(q)) then table.insert(tiers[4], q)
             else table.insert(tiers[math.min(3, math.abs((q.difficulty or 2) - opts.difficulty) + 1)], q) end
         end
     end

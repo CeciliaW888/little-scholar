@@ -28,6 +28,7 @@ An old Kindle makes a surprisingly good study buddy: no videos, no notifications
 | 🧠 **Thinking skills** | ~140 questions per year: patterns, codes, logic, arguments (strengthen, weaken, "what must be true"), analogies and problem solving |
 | 🎯 **Three levels** | Each subject has its own year level and a level: **Normal**, **Medium** or **Challenge yourself** |
 | ⭐ **Rewards** | Stars (harder levels earn more), day streaks, scholar ranks from *Little Learner* to *Grand Scholar*, 20 trophies, and 48 animal cards to collect (one new card a day), each with a real animal fact |
+| 🪜 **Rewards moving up** | Get 18 of your last 20 right and a level is *mastered*: it then pays 1 star, so racing through easy questions stops paying off |
 | 🔁 **Learns from mistakes** | Missed questions go to a practice list and leave only after being answered right twice |
 | 🔒 **Private** | Works fully offline. Progress stays on the Kindle |
 
