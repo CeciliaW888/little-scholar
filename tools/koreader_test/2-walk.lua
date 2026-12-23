@@ -101,6 +101,34 @@ local function run()
     app:pick_year("math"); check("year picker")
     app:pick_level("thinking"); check("level picker"); shot("levels")
     app:home(); check("home after"); shot("home")
+    -- Looking back is read-only and coming forward returns to the same place.
+    app:start("mix")
+    local function wrong(q)
+        if q.answer_mode == "number" then return "99999" end
+        return q.answer % #q.options + 1
+    end
+    for i = 1, app.quiz:count() - 1 do
+        local q = app.quiz:current()
+        app:mark(i % 2 == 0 and q.answer or wrong(q))
+        if app.result.can_retry then app.quiz:give_up(); app.result.can_retry = false end
+        app:next_question()
+    end
+    app.choice = 2; app:draw_question("ui")
+    local stars, answered, at = d.stars, d.answered, app.quiz.index
+    for i = at - 1, 1, -1 do
+        app:look_back(i); check("look back"); shot(i % 2 == 0 and "look-back-right" or "look-back-wrong")
+    end
+    for i = 2, at do app:look_back(i) end
+    assert(d.stars == stars and d.answered == answered and app.quiz.index == at, "looking back changed the round")
+    assert(app.choice == 2 and app.result == nil, "came forward to the wrong place"); shot("came-forward")
+    app:mark(app.quiz:current().answer); app:look_back(1); app:resume()
+    assert(app.result and d.answered == answered + 1, "answer screen lost after looking back")
+    -- Leaving a round halfway keeps the stars earned so far, even without closing the app.
+    app:start("mistakes"); if not app.quiz or app.quiz.kind ~= "mistakes" then app:start("mix") end
+    local before = d.stars
+    app:mark(app.quiz:current().answer); shot("leave-round")
+    assert(d.stars > before, "no stars for a right answer")
+    app:leave_round(); assert(app[1] and Store.open().data.stars == d.stars, "stars lost when leaving a round")
     app.store:save()
     local again = Store.open()
     assert(again.data.answered == d.answered and again.data.answered > 800, "progress not saved")

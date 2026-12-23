@@ -56,7 +56,7 @@ function UI.button(text, width, callback, o)
     o = o or {}
     return Button:new{
         text = text, width = width, callback = callback,
-        height = math.max(Size.item.height_large, UI.px(o.height or 56)),
+        height = UI.px(o.height or 56),
         text_font_face = "cfont", text_font_size = o.size or 22, text_font_bold = o.bold ~= false,
         align = o.align or "center", background = o.background, enabled = o.enabled ~= false,
         bordersize = o.border or Size.border.button, radius = Size.radius.button,

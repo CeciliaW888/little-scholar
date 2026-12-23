@@ -314,7 +314,7 @@ end
 function App:start(kind, subject, unit)
     local quiz, err = Quiz.new({ store = self.store, path = self.path }, kind, subject, unit)
     if not quiz then return self:tell("Can't start: " .. tostring(err)) end
-    self.quiz, self.round = quiz, { kind = kind, subject = subject, unit = unit }
+    self.quiz, self.answered, self.round = quiz, {}, { kind = kind, subject = subject, unit = unit }
     self.rank_before = Rewards.rank(self.store.data.stars).name
     self:question()
 end
@@ -327,15 +327,51 @@ function App:round_title()
     return SUBJECT[q.subject].name
 end
 
-function App:quiz_header(w)
+-- A round is otherwise only saved when it finishes.
+function App:leave_round()
+    self.store:save()
+    self:home()
+end
+
+-- Back to the question in play, exactly as it was left.
+function App:resume()
+    if self.result then self:feedback() else self:draw_question("flashui") end
+end
+
+--- Look at an answered question again. Read-only, so a round can't be replayed for stars.
+function App:look_back(index)
+    if index >= self.quiz.index then return self:resume() end
+    self:feedback(index)
+end
+
+function App:next_question()
+    if self.quiz:next() then self:question() else self:results() end
+end
+
+--- `past` is the number of an earlier question being looked at, if any.
+function App:quiz_header(w, past)
     local q = self.quiz
-    local third = math.floor(w / 3)
+    local shown = past or q.index
+    local function part(share) return math.floor(w * share) end
+    local forward
+    if past then
+        forward = function() self:look_back(past + 1) end
+    elseif self.result and not self.result.can_retry and q.index < q:count() then
+        forward = function() self:next_question() end
+    end
+    local function step(text, callback)
+        return UI.button(text, part(0.09), callback, { size = 18, height = 40, enabled = callback ~= nil })
+    end
     return UI.column(
         HorizontalGroup:new{ align = "center",
-            UI.center(UI.text(string.format("Question %d of %d", q.index, q:count()), { size = 19, bold = true }), third),
+            UI.button("⌂  Home", part(0.2), function() self:leave_round() end, { size = 18, height = 40 }),
+            HorizontalSpan:new{ width = part(0.01) },
+            step("◀", shown > 1 and function() self:look_back(shown - 1) end or nil),
+            UI.center(UI.text(string.format("Question %d of %d", shown, q:count()), { size = 19, bold = true }), part(0.3)),
+            step("▶", forward),
             UI.center(HorizontalGroup:new{ align = "center", self:icon("fire", UI.px(28)),
-                UI.text(" " .. q.run .. " in a row", { size = 19, color = UI.GREY }) }, third),
-            UI.center(UI.text(string.format("★ %d", self.store.data.stars), { size = 19, bold = true }), third),
+                UI.text(" " .. q.run, { size = 19, bold = true }) }, part(0.11)),
+            UI.center(UI.text(string.format("★ %d", self.store.data.stars), { size = 19, bold = true }), part(0.2)),
         },
         UI.space(UI.px(6)),
         UI.bar((q.index - 1) / q:count(), w)
@@ -358,7 +394,7 @@ function App:question_box(q, w)
 end
 
 function App:question()
-    self.choice, self.typed = nil, ""
+    self.choice, self.typed, self.result = nil, "", nil
     self:draw_question("flashui")
 end
 
@@ -374,11 +410,11 @@ function App:draw_question(refresh)
                 table.insert(content, UI.button((chosen and "▶ " or "") .. LETTERS[i] .. ".  " .. option, w, function()
                     self.choice = i
                     self:draw_question("ui")
-                end, { align = "left", height = 62, background = chosen and UI.LIGHT or nil }))
+                end, { align = "left", height = 58, background = chosen and UI.LIGHT or nil }))
                 table.insert(content, UI.space())
             end
             table.insert(content, UI.button("Check my answer", w, function() self:mark(self.choice) end,
-                { height = 62, size = 24, enabled = self.choice ~= nil }))
+                { height = 58, size = 24, enabled = self.choice ~= nil }))
         end
         return content
     end, refresh)
@@ -407,34 +443,38 @@ function App:keypad(q, w)
             table.insert(row, function(cw)
                 local label = key == "del" and "⌫" or key
                 return UI.button(label == "" and " " or label, cw, label ~= "" and press(key) or nil,
-                    { size = 28, height = 62, enabled = label ~= "" })
+                    { size = 28, height = 58, enabled = label ~= "" })
             end)
         end
         table.insert(pad, UI.row(w, row))
         table.insert(pad, UI.space(UI.px(6)))
     end
     table.insert(pad, UI.button("Check my answer", w, function() self:mark(self.typed) end,
-        { height = 62, size = 24, enabled = self.typed ~= "" }))
+        { height = 58, size = 24, enabled = self.typed ~= "" }))
     return pad
 end
 
-local function answer_text(q)
+local function answer_text(q, value)
+    value = value or q.answer
     if q.answer_mode == "number" then
-        local a = tostring(q.answer)
+        local a = tostring(value)
         if q.unit_hint == "$" then return "$" .. a end
         return a .. (q.unit_hint and (" " .. q.unit_hint) or "")
     end
-    return LETTERS[q.answer] .. ". " .. (q.options[q.answer] or "")
+    return LETTERS[value] .. ". " .. (q.options[value] or "")
 end
 
 function App:mark(value)
     if value == nil then return end
     self.result = self.quiz:answer(value)
+    self.result.chosen = value
+    self.answered[self.quiz.index] = self.result
     self:feedback()
 end
 
-function App:feedback()
-    local r, q = self.result, self.result.question
+function App:feedback(past)
+    local r = past and self.answered[past] or self.result
+    local q = r.question
     self:show(self:round_title(), function(w)
         local inner = w - UI.px(110) - UI.HGAP - 2 * UI.px(16)
         local icon, title, lines
@@ -449,6 +489,7 @@ function App:feedback()
             icon, title, lines = "thinking_face", NUDGE[math.random(#NUDGE)], { "Read it again slowly. You can do it!" }
         else
             icon, title, lines = "light_bulb", "Let's learn this one", { "The answer is:  " .. answer_text(q) }
+            if past then table.insert(lines, "You said:  " .. answer_text(q, r.chosen)) end
         end
         local text = UI.column(UI.text(title, { size = 30, bold = true, max_width = inner }))
         for _, line in ipairs(lines) do
@@ -461,8 +502,11 @@ function App:feedback()
         end
         local message = UI.box(HorizontalGroup:new{ align = "center",
             self:icon(icon, UI.px(110)), HorizontalSpan:new{ width = UI.HGAP }, text }, w, { padding = UI.px(16), border = UI.px(3) })
-        local content = UI.column(self:quiz_header(w), UI.space(), self:question_box(q, w), UI.space(), message, UI.space())
-        if r.can_retry then
+        local content = UI.column(self:quiz_header(w, past), UI.space(), self:question_box(q, w), UI.space(), message, UI.space())
+        if past then
+            table.insert(content, UI.button("Continue where I was  ▶", w,
+                function() self:resume() end, { height = 62, size = 24 }))
+        elseif r.can_retry then
             table.insert(content, UI.row(w, {
                 function(cw) return UI.button("Try again", cw, function() self.quiz:retry(); self:question() end, { height = 62, size = 23 }) end,
                 function(cw) return UI.button("Show me", cw, function()
@@ -473,9 +517,8 @@ function App:feedback()
             }))
         else
             local last = self.quiz.index >= self.quiz:count()
-            table.insert(content, UI.button(last and "See my results  ▶" or "Next question  ▶", w, function()
-                if self.quiz:next() then self:question() else self:results() end
-            end, { height = 62, size = 24 }))
+            table.insert(content, UI.button(last and "See my results  ▶" or "Next question  ▶", w,
+                function() self:next_question() end, { height = 62, size = 24 }))
         end
         return content
     end)
