@@ -43,14 +43,14 @@ function Bank.units(plugin_path, subject, grade)
 end
 
 --- Pick a question, preferring unused ones at the requested difficulty.
--- `used` is never relaxed, so a round cannot repeat a question; `recent` is.
+-- `used` and `known` are never relaxed; `recent` and `avoid` are.
 function Bank.pick(bank, opts)
     local pool = bank.questions
     if opts.unit and opts.unit ~= "all" then pool = bank.by_unit[opts.unit] or {} end
     -- Nearest difficulty first, so Challenge falls back to Medium before Normal.
     local tiers = { {}, {}, {}, {} }
     for _, q in ipairs(pool) do
-        if not opts.used[q.id] then
+        if not opts.used[q.id] and not opts.known(q) then
             if opts.recent[q.id] or (opts.avoid and opts.avoid(q)) then table.insert(tiers[4], q)
             else table.insert(tiers[math.min(3, math.abs((q.difficulty or 2) - opts.difficulty) + 1)], q) end
         end
@@ -59,6 +59,13 @@ function Bank.pick(bank, opts)
         if #tier > 0 then return tier[(opts.rng or math.random)(#tier)] end
     end
     return nil
+end
+
+--- The questions of a topic (or all of them), and how many are not known yet.
+function Bank.questions(bank, unit, known)
+    local pool, left = unit and unit ~= "all" and bank.by_unit[unit] or bank.questions, 0
+    for _, q in ipairs(pool) do if not known(q) then left = left + 1 end end
+    return pool, left
 end
 
 --- Copy a question with its options in a new order.

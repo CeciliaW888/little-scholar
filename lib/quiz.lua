@@ -13,7 +13,12 @@ Quiz.SIZE = 10
 -- Stars: right first time (more for harder questions, so stretching pays
 -- better than farming easy ones), right on the second try, every 5 right in
 -- a row, finishing a round, and a perfect round.
-Quiz.STARS = { first = { 3, 4, 5 }, mastered = 1, second = 1, run = 5, round = 5, perfect = 10 }
+Quiz.ALL_DONE = "all done"
+-- Levels not mastered yet pay `stretch` times as much and more for a second try.
+-- A hard round has more slips and no perfect bonus, so without this it paid less
+-- than an easy one. `clear` is paid once per step, so skipping ahead earns the lot.
+Quiz.STARS = { first = { 3, 4, 5 }, mastered = 1, second = 1, run = 5, round = 5, perfect = 10,
+    stretch = 2, stretch_second = 3, clear = 50 }
 
 -- Each level leans on one difficulty and borrows a little from its
 -- neighbour, so moving up a level is a step, not a cliff.
@@ -50,11 +55,17 @@ local function from_bank(ctx, subject, unit, count)
     for i = 1, count do
         local target = unit
         if not target or target == "all" then target = bank.units[(start + i - 2) % #bank.units + 1].id end
-        local q = Bank.pick(bank, {
+        local opts = {
             unit = target, difficulty = difficulty(ctx.rng, ctx.store:level(subject)),
             recent = recent, used = used, rng = ctx.rng,
-            avoid = tells >= max_tells and longest_is_right or nil,
-        })
+            known = function(x) return ctx.store:is_known(x) end,
+            avoid = function(x) return ctx.store:right_today(x) or (tells >= max_tells and longest_is_right(x)) end,
+        }
+        local q = Bank.pick(bank, opts)
+        if not q and (not unit or unit == "all") then
+            opts.unit = "all" -- this topic is used up, so borrow from the others
+            q = Bank.pick(bank, opts)
+        end
         if q then
             if longest_is_right(q) then tells = tells + 1 end
             used[q.id] = true
@@ -122,7 +133,7 @@ function Quiz.new(ctx, kind, subject, unit)
         questions, err = subject_questions(ctx, subject, unit, Quiz.SIZE)
     end
     if not questions then return nil, err end
-    if #questions == 0 then return nil, "there are no questions here yet" end
+    if #questions == 0 then return nil, Quiz.ALL_DONE end
     return setmetatable({
         kind = kind, subject = subject, unit = unit, store = ctx.store,
         questions = questions, index = 1, attempt = 1,
@@ -158,9 +169,15 @@ function Quiz:answer(value)
     local store, gained = self.store, 0
     if self.attempt == 1 then
         local easy = not q.from_mistakes and store:is_mastered(q.subject)
+        self.stretch = not q.from_mistakes and not easy
         if store:record_first_try(q, right, easy) then self.packs = self.packs + 1 end
-        if not q.from_mistakes and store:track_mastery(q.subject, right) then
-            table.insert(self.mastered, { subject = q.subject, year = store:year(q.subject), level = store:level(q.subject) })
+        local cleared = not q.from_mistakes and store:track_mastery(q.subject, right)
+        if cleared then
+            local prize = cleared * Quiz.STARS.clear
+            store:add_stars(prize)
+            store.data.packs.ready = store.data.packs.ready + 1
+            self.stars, self.packs = self.stars + prize, self.packs + 1
+            table.insert(self.mastered, { subject = q.subject, year = store:year(q.subject), level = store:level(q.subject), prize = prize })
         end
         if right then
             self.right_first = self.right_first + 1
@@ -168,13 +185,13 @@ function Quiz:answer(value)
             self.best_run = math.max(self.best_run, self.run)
             local level = math.max(1, math.min(3, tonumber(q.difficulty) or 1))
             gained = easy and Quiz.STARS.mastered
-                or Quiz.STARS.first[level] + (self.run % 5 == 0 and Quiz.STARS.run or 0)
+                or Quiz.STARS.first[level] * (self.stretch and Quiz.STARS.stretch or 1) + (self.run % 5 == 0 and Quiz.STARS.run or 0)
             if easy then self.easy = self.easy + 1 end
         else
             self.run = 0
         end
     elseif right then
-        gained = Quiz.STARS.second
+        gained = self.stretch and Quiz.STARS.stretch_second or Quiz.STARS.second
     end
     if right then
         if q.from_mistakes and store:note_fixed(q) then self.fixed = self.fixed + 1 end

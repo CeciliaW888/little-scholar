@@ -36,9 +36,9 @@ local SUBJECT = {
     thinking = { name = "Thinking", icon = "brain" },
 }
 local LEVEL = {
-    normal = { name = "Normal", hint = "Just right for everyday practice. 3 stars a question." },
-    medium = { name = "Medium", hint = "A bit harder. Ready to stretch? 4 stars a question." },
-    challenge = { name = "Challenge yourself", hint = "Tough questions in the style of the OC and selective tests. 5 stars a question." },
+    normal = { name = "Normal", hint = "Just right for everyday practice." },
+    medium = { name = "Medium", hint = "A bit harder. Ready to stretch?" },
+    challenge = { name = "Challenge yourself", hint = "Tough questions in the style of the OC and selective tests." },
 }
 local PRAISE = { "Brilliant!", "Great job!", "You got it!", "Super smart!", "Awesome!", "Nailed it!", "Fantastic!", "Way to go!" }
 local PRAISE_ICON = { "party_popper", "glowing_star", "thumbs_up", "hundred_points", "sparkling_heart" }
@@ -234,6 +234,10 @@ function App:subject(name)
     local topics, err
     if name == "math" then topics = MathGen.units(year) else topics, err = Bank.units(self.path, name, year) end
     if not topics then return self:tell("Could not load the questions: " .. tostring(err)) end
+    local pool, left
+    if name ~= "math" then
+        pool, left = Bank.questions(Bank.load(self.path, name, year), "all", function(q) return store:is_known(q) end)
+    end
     self:show(SUBJECT[name].name, function(w)
         local half = math.floor((w - UI.HGAP) / 2)
         local content = UI.column(
@@ -241,6 +245,7 @@ function App:subject(name)
                 self:icon(SUBJECT[name].icon, UI.px(56)), HorizontalSpan:new{ width = UI.HGAP },
                 UI.text(string.format("Year %d · %s", year, LEVEL[level].name), { size = 26, bold = true }) },
             UI.para(self:level_hint(name, level), w, { size = 17, color = UI.GREY, align = "center" }),
+            pool and UI.text(string.format("Year %d: you know %d of %d questions", year, #pool - left, #pool), { size = 17, bold = true, max_width = w }) or UI.space(0),
             UI.space(),
             UI.row(w, {
                 function(cw) return UI.button("Change year", cw, function() self:pick_year(name) end, { size = 20 }) end,
@@ -271,7 +276,9 @@ function App:level_hint(name, level)
     if self.store:is_mastered(name, level) then
         return "Mastered! 1 star a question now. Move up to earn more."
     end
-    return LEVEL[level].hint
+    local prize = self.store:step(name, level) < Store.TOP_STEP
+        and string.format(" Master it for %d bonus stars and a card pack!", self.store:steps_to_clear(name, level) * Quiz.STARS.clear) or ""
+    return LEVEL[level].hint .. " ★ Double stars!" .. prize
 end
 
 function App:pick_level(name)
@@ -300,7 +307,10 @@ function App:pick_year(name)
     self:show(SUBJECT[name].name .. ": choose a year", function(w)
         local content = UI.column()
         for year = 1, 6 do
+            local step = (year - 1) * #Store.LEVELS + (self.store:step(name) - 1) % #Store.LEVELS + 1
+            local done = step < Store.TOP_STEP and step <= (self.store.data.mastered[name] or 0)
             local label = (self.store:year(name) == year and "✓  " or "") .. "Year " .. year
+                .. (done and "   (mastered: 1 star)" or "   ★ Double stars")
             table.insert(content, UI.button(label, w, function() self.store:set_year(name, year); self:subject(name) end, { align = "left" }))
             table.insert(content, UI.space())
         end
@@ -313,24 +323,57 @@ end
 
 function App:start(kind, subject, unit)
     local quiz, err = Quiz.new({ store = self.store, path = self.path }, kind, subject, unit)
+    if err == Quiz.ALL_DONE then return self:finished(subject, unit) end
     if not quiz then return self:tell("Can't start: " .. tostring(err)) end
     self.quiz, self.answered, self.round = quiz, {}, { kind = kind, subject = subject, unit = unit }
     self.rank_before = Rewards.rank(self.store.data.stars).name
     self:question()
 end
 
-function App:round_title()
-    local q = self.quiz
-    if q.kind == "mix" then return "Today's mix" end
-    if q.kind == "puzzles" then return "Brain teasers" end
-    if q.kind == "mistakes" then return "Fix my mistakes" end
-    return SUBJECT[q.subject].name
+--- Every question here is known. After a whole year, suggest the next one.
+function App:finished(subject, unit)
+    local year, whole = self.store:year(subject), not unit or unit == "all"
+    local function again()
+        self.store:forget((Bank.questions(Bank.load(self.path, subject, year), unit, function() end)))
+        self:start("subject", subject, unit)
+    end
+    if whole and year < 6 then
+        UIManager:show(ConfirmBox:new{
+            text = string.format("Wow! You know every Year %d %s question!\n\nReady for Year %d?", year, SUBJECT[subject].name, year + 1),
+            ok_text = string.format("Go to Year %d", year + 1), cancel_text = "Not yet",
+            ok_callback = function() self.store:set_year(subject, year + 1); self:subject(subject) end,
+            other_buttons = { { { text = "Do them again", callback = again } } },
+        })
+    else
+        UIManager:show(ConfirmBox:new{
+            text = "Wow! You know every question here!\n\nWould you like to do them again?",
+            ok_text = "Do them again", cancel_text = "Not now", ok_callback = again,
+        })
+    end
+end
+
+-- Mistakes come from any earlier level and brain teasers ignore it, so those show only the year.
+function App:round_title(q)
+    local kind, name = self.quiz.kind, SUBJECT[q.subject].name
+    local year = string.format("Year %d", q.grade or self.store:year(q.subject))
+    local level = LEVEL[self.store:level(q.subject)].name:match("%S+")
+    if kind == "mix" then return string.format("Today's mix · %s · %s %s", name, year, level) end
+    if kind == "puzzles" then return "Brain teasers · " .. year end
+    if kind == "mistakes" then return string.format("Fix my mistakes · %s · %s", name, year) end
+    return string.format("%s · %s %s", name, year, level)
 end
 
 -- A round is otherwise only saved when it finishes.
 function App:leave_round()
     self.store:save()
     self:home()
+end
+
+--- To the page the round was started from.
+function App:back_from_round()
+    local q = self.quiz
+    self.store:save()
+    if q.kind == "subject" or q.kind == "puzzles" then self:subject(q.subject) else self:home() end
 end
 
 -- Back to the question in play, exactly as it was left.
@@ -360,18 +403,20 @@ function App:quiz_header(w, past)
         forward = function() self:next_question() end
     end
     local function step(text, callback)
-        return UI.button(text, part(0.09), callback, { size = 18, height = 40, enabled = callback ~= nil })
+        return UI.button(text, part(0.08), callback, { size = 18, height = 40, enabled = callback ~= nil })
     end
     return UI.column(
         HorizontalGroup:new{ align = "center",
-            UI.button("⌂  Home", part(0.2), function() self:leave_round() end, { size = 18, height = 40 }),
+            UI.button("↩ Back", part(0.15), function() self:back_from_round() end, { size = 17, height = 40 }),
             HorizontalSpan:new{ width = part(0.01) },
+            UI.button("⌂ Home", part(0.16), function() self:leave_round() end, { size = 17, height = 40 }),
+            HorizontalSpan:new{ width = part(0.02) },
             step("◀", shown > 1 and function() self:look_back(shown - 1) end or nil),
-            UI.center(UI.text(string.format("Question %d of %d", shown, q:count()), { size = 19, bold = true }), part(0.3)),
+            UI.center(UI.text(string.format("%d of %d", shown, q:count()), { size = 19, bold = true }), part(0.18)),
             step("▶", forward),
             UI.center(HorizontalGroup:new{ align = "center", self:icon("fire", UI.px(28)),
-                UI.text(" " .. q.run, { size = 19, bold = true }) }, part(0.11)),
-            UI.center(UI.text(string.format("★ %d", self.store.data.stars), { size = 19, bold = true }), part(0.2)),
+                UI.text(" " .. q.run, { size = 19, bold = true }) }, part(0.13)),
+            UI.center(UI.text(string.format("★ %d", self.store.data.stars), { size = 19, bold = true }), part(0.19)),
         },
         UI.space(UI.px(6)),
         UI.bar((q.index - 1) / q:count(), w)
@@ -400,7 +445,7 @@ end
 
 function App:draw_question(refresh)
     local q = self.quiz:current()
-    self:show(self:round_title(), function(w)
+    self:show(self:round_title(q), function(w)
         local content = UI.column(self:quiz_header(w), UI.space(), self:question_box(q, w), UI.space())
         if q.answer_mode == "number" then
             table.insert(content, self:keypad(q, w))
@@ -476,7 +521,7 @@ end
 function App:review(past)
     local r = self.answered[past]
     local q = r.question
-    self:show(self:round_title(), function(w)
+    self:show(self:round_title(q), function(w)
         local inner = w - 2 * UI.px(12)
         local answers = VerticalGroup:new{ align = "left" }
         if q.answer_mode == "number" then
@@ -504,7 +549,7 @@ end
 
 function App:feedback()
     local r, q = self.result, self.result.question
-    self:show(self:round_title(), function(w)
+    self:show(self:round_title(q), function(w)
         local inner = w - UI.px(110) - UI.HGAP - 2 * UI.px(16)
         local icon, title, lines
         if r.right then
@@ -570,7 +615,7 @@ function App:results()
         if rank ~= self.rank_before then table.insert(extras, { "glowing_star", "New rank: " .. rank .. "!" }) end
         if s.packs > 0 then table.insert(extras, { "wrapped_gift", s.packs == 1 and "You earned a card pack!" or string.format("You earned %d card packs!", s.packs) }) end
         for _, m in ipairs(s.mastered) do
-            table.insert(extras, { "trophy", "Mastered: " .. string.format("Year %d %s %s", m.year, SUBJECT[m.subject].name, LEVEL[m.level].name) .. "! Move up to keep earning full stars." })
+            table.insert(extras, { "trophy", "Mastered: " .. string.format("Year %d %s %s", m.year, SUBJECT[m.subject].name, LEVEL[m.level].name) .. string.format("! +%d stars and a card pack. Move up for more!", m.prize) })
         end
         if s.fixed > 0 then table.insert(extras, { "flexed_biceps", string.format("You fixed %d mistake%s for good!", s.fixed, s.fixed == 1 and "" or "s") }) end
         if #trophies > 0 then

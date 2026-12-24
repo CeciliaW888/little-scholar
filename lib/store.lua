@@ -145,6 +145,7 @@ function Store:tidy()
     tbl(d, "cards")
     tbl(d, "trophies")
     tbl(d, "mastered")
+    tbl(d, "known")
     tbl(d, "mistakes")
     if type(d.recent) ~= "table" then d.recent = {} end
     local cutoff = os.time() - KEEP_DAYS * 86400
@@ -181,7 +182,12 @@ function Store:is_mastered(subject, level)
     return step < Store.TOP_STEP and step <= num(self.data.mastered[subject], 0)
 end
 
---- Track accuracy at the current step. Returns true when it has just been mastered.
+--- How many steps mastering this level would clear; 0 once it is mastered.
+function Store:steps_to_clear(subject, level)
+    return math.max(0, self:step(subject, level) - num(self.data.mastered[subject], 0))
+end
+
+--- Track accuracy at the current step. Returns the number of steps cleared when it has just been mastered.
 function Store:track_mastery(subject, right)
     if self:is_mastered(subject) then return false end
     local step = self:step(subject)
@@ -189,9 +195,10 @@ function Store:track_mastery(subject, right)
     marks[step] = ((marks[step] or "") .. (right and "1" or "0")):sub(-Store.MASTERY_WINDOW)
     local _, good = marks[step]:gsub("1", "")
     if #marks[step] < Store.MASTERY_WINDOW or good < Store.MASTERY_RIGHT or step >= Store.TOP_STEP then return false end
+    local cleared = self:steps_to_clear(subject)
     self.data.mastered[subject] = step
     marks[step] = nil
-    return true
+    return cleared
 end
 
 function Store:set_level(subject, level)
@@ -219,12 +226,32 @@ local function update_streak(streak, today)
     streak.best = math.max(streak.best, streak.current)
 end
 
+-- One right answer may be a lucky guess, so a question only counts as known after
+-- first-try right answers on two different days. Until then `known` holds the day
+-- of the first one; a wrong answer starts again. Maths is generated, so it never runs out.
+local function track_known(known, q, correct)
+    if not q.id or q.subject == "math" then return end
+    if not correct then known[q.id] = nil
+    elseif not known[q.id] then known[q.id] = Store.day()
+    elseif known[q.id] ~= Store.day() then known[q.id] = true end
+end
+
+function Store:is_known(q) return self.data.known[q.id] == true end
+function Store:right_today(q) return self.data.known[q.id] == Store.day() end
+
+--- Let these questions be asked again.
+function Store:forget(questions)
+    for _, q in ipairs(questions) do self.data.known[q.id] = nil end
+    self:save()
+end
+
 --- Record a first attempt. Returns true when it earned a new card pack;
 -- questions at a mastered step don't count towards packs.
 function Store:record_first_try(q, correct, no_pack)
     local d = self.data
     local today = self:today()
     local subject = tbl(d.subjects, q.subject or "english")
+    track_known(d.known, q, correct)
     d.answered, today.answered = d.answered + 1, today.answered + 1
     subject.answered = num(subject.answered, 0) + 1
     if correct then

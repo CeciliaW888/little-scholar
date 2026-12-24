@@ -100,9 +100,21 @@ local function run()
     app:card(d.buddy, 1); check("card"); shot("card")
     app:trophies(); check("trophies"); shot("trophies")
     app:settings(); check("settings"); shot("settings")
-    app:pick_year("math"); check("year picker")
+    app:pick_year("math"); check("year picker"); shot("years")
     app:pick_level("thinking"); check("level picker"); shot("levels")
     app:home(); check("home after"); shot("home")
+    -- Knowing a whole year suggests the next one; a single topic offers another go.
+    d.settings.years.english = 4
+    local bank = Bank.load(path, "english", 4)
+    for _, q in ipairs(bank.questions) do d.known[q.id] = true end
+    app:subject("english"); check("subject known"); shot("subject-known")
+    app:start("subject", "english", "all")
+    local ask = UIManager:getTopmostVisibleWidget(); assert(ask ~= app and ask.ok_callback, "no next-year offer")
+    UIManager:forceRePaint(); Screen:shot("/out/finished.png"); UIManager:close(ask); ask.ok_callback()
+    assert(app.store:year("english") == 5, "did not move up a year")
+    d.settings.years.english = 4; app:start("subject", "english", bank.units[1].id)
+    ask = UIManager:getTopmostVisibleWidget(); UIManager:close(ask); ask.ok_callback(); assert(app.quiz:count() == 10)
+    d.known = {}
     -- Looking back is read-only and coming forward returns to the same place.
     app:start("mix")
     local function wrong(q)
@@ -125,6 +137,25 @@ local function run()
     assert(app.choice == 2 and app.result == nil, "came forward to the wrong place"); shot("came-forward")
     app:mark(app.quiz:current().answer); app:look_back(1); app:resume()
     assert(app.result and d.answered == answered + 1, "answer screen lost after looking back")
+    -- The top bar says which year and level is on screen.
+    d.settings.years.thinking, d.settings.levels.thinking = 6, "challenge"
+    app:start("subject", "thinking", "all"); shot("title-subject")
+    assert(app:round_title(app.quiz:current()) == "Thinking · Year 6 Challenge", app:round_title(app.quiz:current()))
+    app:start("mix"); app.quiz.index = 3; app:draw_question("ui"); shot("title-mix")
+    assert(app:round_title(app.quiz:current()) == "Today's mix · Thinking · Year 6 Challenge", app:round_title(app.quiz:current()))
+    app:start("puzzles"); shot("title-puzzles")
+    app.store:note_mistake(Bank.load(path, "english", 2).questions[1]); app:start("mistakes"); shot("title-mistakes")
+    -- Back goes to the page the round was started from, with its stars saved.
+    local went; local subject_page, home_page = app.subject, app.home
+    app.subject = function(self, name) went = name; return subject_page(self, name) end
+    app.home = function(self) went = "home"; return home_page(self) end
+    for kind, page in pairs({ subject = "thinking", puzzles = "math", mix = "home", mistakes = "home" }) do
+        app:start(kind, kind == "subject" and "thinking" or nil, "all"); went = nil
+        app:mark(app.quiz:current().answer); app:back_from_round()
+        assert(went == page, "back from " .. kind .. " went to " .. tostring(went))
+        assert(Store.open().data.stars == d.stars, "stars lost going back")
+    end
+    app.subject, app.home = nil, nil
     -- Leaving a round halfway keeps the stars earned so far, even without closing the app.
     app:start("mistakes"); if not app.quiz or app.quiz.kind ~= "mistakes" then app:start("mix") end
     local before = d.stars

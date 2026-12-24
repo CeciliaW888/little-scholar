@@ -116,8 +116,9 @@ note(string.format("%d rounds ok; Normal easy %.2f hard %.2f; Challenge hard %.2
     rounds, share("normal", 1), share("normal", 3), share("challenge", 3), share("challenge", 1)))
 assert(share("normal", 3) == 0 and share("challenge", 1) == 0 and share("challenge", 3) > 0.65)
 
--- Harder questions pay more stars on a first try.
-for diff, want in ipairs({ 3, 4, 5 }) do
+-- Harder questions pay more stars on a first try, doubled at a level not mastered yet.
+assert(d.settings.years.math == 6 and d.settings.levels.math == "challenge")
+for diff, want in ipairs({ 6, 8, 10 }) do
     d.packs.progress = 0
     local q = Quiz.new({ store = store, path = ROOT }, "puzzles")
     local cur = q:current()
@@ -188,7 +189,64 @@ do
     local packs, before = x.packs.ready * 100 + x.packs.progress, x.stars
     local c = round(); assert(c.stars == 10, "farmed round paid " .. c.stars)
     assert(x.packs.ready * 100 + x.packs.progress == packs, "farming earned pack progress")
+    -- A hard round with four slips must beat a perfect round at a mastered level, and
+    -- roughly match what a perfect round paid before stretching was rewarded (about 60).
+    x.settings.levels[top], x.settings.years[top] = "challenge", 4
+    local hard = Quiz.new({ store = s, path = ROOT }, "subject", top, "all")
+    for i = 1, 10 do
+        local q = hard:current()
+        if i % 3 == 0 or i == 10 then hard:answer(q.answer % #q.options + 1); hard:retry() end
+        hard:answer(q.answer); hard:next()
+    end
+    local h = hard:finish(); assert(h.right == 6 and h.stars >= 60, "hard round paid " .. h.stars)
+    print("hard round, 6 of 10 right first time: " .. h.stars .. " stars; mastered level, 10 of 10: " .. c.stars)
+    -- The prize is paid once for each step cleared, so skipping ahead is worth more.
+    local other = Store.SUBJECTS[3]; x.settings.levels[other], x.settings.years[other] = "normal", 4
+    local had, ready, won = x.stars, x.packs.ready, nil
+    for _ = 1, 2 do
+        local q = Quiz.new({ store = s, path = ROOT }, "subject", other, "all")
+        repeat q:answer(q:current().answer) until not q:next()
+        won = q:finish().mastered[1] or won
+    end
+    assert(won and won.prize == 500 and x.packs.ready >= ready + 1 and x.stars > had + 500, "prize for clearing 10 steps")
+    x.settings.levels[other], x.settings.years[other] = "challenge", 3; assert(s:is_mastered(other) and s:steps_to_clear(other) == 0)
+    x.settings.years[top] = 1
     x.settings.levels[top] = Store.LEVELS[2]; assert(not s:is_mastered(top) and round().stars > 40, "moving up pays again")
+    -- A question is only retired after right answers on two different days; a miss starts again.
+    x.known, x.recent = {}, {}
+    local Bank = require("lib.bank")
+    local real_day, day = Store.day, "2026-01-01"
+    Store.day = function(t) return t and real_day(t) or day end
+    local one = { id = "t1", subject = "english" }
+    s:record_first_try(one, true); s:record_first_try(one, true); assert(not s:is_known(one), "twice in one day isn't enough")
+    day = "2026-01-02"; s:record_first_try(one, false); s:record_first_try(one, true); assert(not s:is_known(one), "a miss starts again")
+    day = "2026-01-03"; s:record_first_try(one, true); assert(s:is_known(one))
+    s:record_first_try({ id = "m1", subject = "math" }, true); assert(x.known.m1 == nil)
+    -- Play a whole year to the end, a few rounds a day, with some slips.
+    x.known, x.settings.years.english = {}, 4
+    local bank, days, rights, asked = Bank.load(ROOT, "english", 4), 0, {}, 0
+    while true do
+        days = days + 1; day = real_day(os.time{ year = 2026, month = 1, day = 3 + days, hour = 12 })
+        local q, err
+        for _ = 1, 4 do
+            q, err = Quiz.new({ store = s, path = ROOT }, "subject", "english", "all")
+            if not q then break end
+            repeat
+                local c = q:current(); asked = asked + 1; assert(not s:is_known(c), "known question asked")
+                if math.random(6) == 1 then rights[c.id] = nil; q:answer(c.answer % #c.options + 1)
+                else rights[c.id] = rights[c.id] or {}; rights[c.id][day] = true; q:answer(c.answer) end
+            until not q:next()
+        end
+        if not q then assert(err == Quiz.ALL_DONE); break end
+        assert(days < 200, "never finishes")
+    end
+    for _, c in ipairs(bank.questions) do
+        local n = 0; for _ in pairs(rights[c.id]) do n = n + 1 end; assert(n >= 2, c.id .. " retired too early")
+    end
+    print(string.format("whole year known after %d questions over %d days", asked, days))
+    local mix = assert(Quiz.new({ store = s, path = ROOT }, "mix")); assert(mix:count() >= 6, "mix still works")
+    s:forget((Bank.questions(bank, "all", function() end))); assert(Quiz.new({ store = s, path = ROOT }, "subject", "english", "all"):count() == 10)
+    Store.day = real_day; x.known = {}
     -- "Always pick the longest option" must do no better than about guessing.
     local hit, n = 0, 0
     for _, l in ipairs(Store.LEVELS) do for _, sub in ipairs({ Store.SUBJECTS[1], Store.SUBJECTS[3] }) do
