@@ -341,7 +341,7 @@ end
 --- Look at an answered question again. Read-only, so a round can't be replayed for stars.
 function App:look_back(index)
     if index >= self.quiz.index then return self:resume() end
-    self:feedback(index)
+    self:review(index)
 end
 
 function App:next_question()
@@ -472,9 +472,38 @@ function App:mark(value)
     self:feedback()
 end
 
-function App:feedback(past)
-    local r = past and self.answered[past] or self.result
+--- An answered question with every option, the right one and the one picked both marked.
+function App:review(past)
+    local r = self.answered[past]
     local q = r.question
+    self:show(self:round_title(), function(w)
+        local inner = w - 2 * UI.px(12)
+        local answers = VerticalGroup:new{ align = "left" }
+        if q.answer_mode == "number" then
+            table.insert(answers, UI.para((r.right and "✓  " or "✗  ") .. "You said:  " .. answer_text(q, r.chosen), inner, { size = 22, bold = true }))
+            if not r.right then
+                table.insert(answers, UI.space(UI.px(8)))
+                table.insert(answers, UI.para("✓  The answer is:  " .. answer_text(q), inner, { size = 22, bold = true }))
+            end
+        end
+        for i, option in ipairs(q.options or {}) do
+            local right, picked = i == q.answer, i == r.chosen
+            if i > 1 then table.insert(answers, UI.space(UI.px(5))) end
+            table.insert(answers, UI.para(string.format("%s%s.  %s%s", right and "✓  " or (picked and "✗  " or ""), LETTERS[i], option,
+                picked and "  (you)" or ""), inner, { size = 21, bold = right or picked }))
+        end
+        if q.explain and q.explain ~= "" then
+            table.insert(answers, UI.space(UI.px(8)))
+            table.insert(answers, UI.para(q.explain, inner, { size = 19 }))
+        end
+        return UI.column(self:quiz_header(w, past), UI.space(), self:question_box(q, w), UI.space(),
+            UI.box(answers, w, { padding = UI.px(12), border = UI.px(3) }), UI.space(),
+            UI.button("Continue where I was  ▶", w, function() self:resume() end, { height = 56, size = 24 }))
+    end)
+end
+
+function App:feedback()
+    local r, q = self.result, self.result.question
     self:show(self:round_title(), function(w)
         local inner = w - UI.px(110) - UI.HGAP - 2 * UI.px(16)
         local icon, title, lines
@@ -489,7 +518,6 @@ function App:feedback(past)
             icon, title, lines = "thinking_face", NUDGE[math.random(#NUDGE)], { "Read it again slowly. You can do it!" }
         else
             icon, title, lines = "light_bulb", "Let's learn this one", { "The answer is:  " .. answer_text(q) }
-            if past then table.insert(lines, "You said:  " .. answer_text(q, r.chosen)) end
         end
         local text = UI.column(UI.text(title, { size = 30, bold = true, max_width = inner }))
         for _, line in ipairs(lines) do
@@ -502,11 +530,8 @@ function App:feedback(past)
         end
         local message = UI.box(HorizontalGroup:new{ align = "center",
             self:icon(icon, UI.px(110)), HorizontalSpan:new{ width = UI.HGAP }, text }, w, { padding = UI.px(16), border = UI.px(3) })
-        local content = UI.column(self:quiz_header(w, past), UI.space(), self:question_box(q, w), UI.space(), message, UI.space())
-        if past then
-            table.insert(content, UI.button("Continue where I was  ▶", w,
-                function() self:resume() end, { height = 62, size = 24 }))
-        elseif r.can_retry then
+        local content = UI.column(self:quiz_header(w), UI.space(), self:question_box(q, w), UI.space(), message, UI.space())
+        if r.can_retry then
             table.insert(content, UI.row(w, {
                 function(cw) return UI.button("Try again", cw, function() self.quiz:retry(); self:question() end, { height = 62, size = 23 }) end,
                 function(cw) return UI.button("Show me", cw, function()

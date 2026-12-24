@@ -77,6 +77,8 @@ local function run()
                 if shots[q.id] then app.choice = q.answer; app:draw_question("ui"); shot(shots[q.id]) end
                 app.result = { right = false, can_retry = false, stars = 0, run = 0, question = q }
                 app:feedback(); check("answer " .. q.id)
+                app.answered[1], app.quiz.index = { right = false, stars = 0, run = 0, question = q, chosen = q.answer % 4 + 1 }, 2; app.quiz.questions[2] = q
+                app:review(1); check("answer review " .. q.id); app.quiz.index = 1
             end
         end
     end
